@@ -1,0 +1,5 @@
+functions:
+  - name: "alarm"
+    description: "Set an alarm."
+  - name: "timer"
+    description: "Set a timer."

@@ -1,0 +1,2017 @@
+
+🎧 Đang xử lý: streaming_test_audio.wav (Rate: 16000Hz)
+--------------------------------------------------------------------------------
+TIME         | TYPE            | CONF       | VOLUME   | DETAIL
+--------------------------------------------------------------------------------
+[00m 01s] | 🔇 SILENCE       | 81.0% (N) | 80       | Im lặng
+[00m 01s] | 🔇 SILENCE       | 43.8% (N) | 8        | Im lặng
+[00m 02s] | 🔇 SILENCE       | 85.3% (N) | 0        | Im lặng
+[00m 02s] | 🔇 SILENCE       | 84.8% (N) | 95       | Im lặng
+[00m 03s] | ⚡ DETECTED!    | 94.2%     | 298      | BẮT ĐƯỢC LỆNH!
+[00m 04s] | 🔇 SILENCE       | 88.6% (N) | 0        | Im lặng
+[00m 04s] | 🔇 SILENCE       | 81.1% (N) | 7        | Im lặng
+[00m 05s] | 🔊 NOISE/OTHER   | 90.8% (N) | 4129     | Tiếng ồn/Nói khác
+[00m 05s] | 🔇 SILENCE       | 91.0% (N) | 0        | Im lặng
+[00m 06s] | 🔇 SILENCE       | 82.3% (N) | 0        | Im lặng
+[00m 06s] | 🔊 NOISE/OTHER   | 6.3% (N) | 644      | Tiếng ồn/Nói khác
+[00m 07s] | 🔊 NOISE/OTHER   | 81.7% (N) | 2908     | Tiếng ồn/Nói khác
+[00m 07s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[00m 08s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[00m 08s] | 🔊 NOISE/OTHER   | 77.1% (N) | 2563     | Tiếng ồn/Nói khác
+[00m 09s] | 🔇 SILENCE       | 69.4% (N) | 0        | Im lặng
+[00m 09s] | 🔇 SILENCE       | 86.1% (N) | 0        | Im lặng
+[00m 10s] | 🔇 SILENCE       | 89.6% (N) | 1        | Im lặng
+[00m 10s] | 🔊 NOISE/OTHER   | 66.0% (N) | 2484     | Tiếng ồn/Nói khác
+[00m 11s] | 🔇 SILENCE       | 87.0% (N) | 0        | Im lặng
+[00m 11s] | 🔇 SILENCE       | 87.6% (N) | 0        | Im lặng
+[00m 12s] | 🔊 NOISE/OTHER   | 15.5% (N) | 1640     | Tiếng ồn/Nói khác
+[00m 12s] | ⚡ DETECTED!    | 93.9%     | 472      | BẮT ĐƯỢC LỆNH!
+[00m 13s] | 🔇 SILENCE       | 77.6% (N) | 0        | Im lặng
+[00m 14s] | 🔇 SILENCE       | 42.7% (N) | 27       | Im lặng
+[00m 14s] | 🔊 NOISE/OTHER   | 21.0% (N) | 1390     | Tiếng ồn/Nói khác
+[00m 15s] | 🔇 SILENCE       | 79.7% (N) | 0        | Im lặng
+[00m 16s] | 🔊 NOISE/OTHER   | 30.5% (N) | 884      | Tiếng ồn/Nói khác
+[00m 16s] | 🔊 NOISE/OTHER   | 57.8% (N) | 772      | Tiếng ồn/Nói khác
+[00m 17s] | 🔇 SILENCE       | 89.7% (N) | 0        | Im lặng
+[00m 17s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[00m 18s] | 🔇 SILENCE       | 82.8% (N) | 135      | Im lặng
+[00m 18s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[00m 19s] | 🔇 SILENCE       | 82.9% (N) | 0        | Im lặng
+[00m 19s] | 🔇 SILENCE       | 80.4% (N) | 0        | Im lặng
+[00m 20s] | 🔇 SILENCE       | 30.6% (N) | 393      | Im lặng
+[00m 20s] | ⚡ DETECTED!    | 91.5%     | 372      | BẮT ĐƯỢC LỆNH!
+[00m 21s] | 🔇 SILENCE       | 93.9% (N) | 0        | Im lặng
+[00m 22s] | 🔊 NOISE/OTHER   | 84.9% (N) | 1874     | Tiếng ồn/Nói khác
+[00m 23s] | 🔇 SILENCE       | 85.2% (N) | 0        | Im lặng
+[00m 23s] | 🔇 SILENCE       | 80.0% (N) | 0        | Im lặng
+[00m 24s] | 🔇 SILENCE       | 82.7% (N) | 9        | Im lặng
+[00m 24s] | ⚡ DETECTED!    | 96.6%     | 265      | BẮT ĐƯỢC LỆNH!
+[00m 25s] | 🔇 SILENCE       | 93.0% (N) | 0        | Im lặng
+[00m 26s] | 🔊 NOISE/OTHER   | 24.0% (N) | 1275     | Tiếng ồn/Nói khác
+[00m 27s] | 🔇 SILENCE       | 86.2% (N) | 0        | Im lặng
+[00m 27s] | 🔇 SILENCE       | 88.6% (N) | 13       | Im lặng
+[00m 28s] | 🔊 NOISE/OTHER   | 13.7% (N) | 3207     | Tiếng ồn/Nói khác
+[00m 28s] | 🔇 SILENCE       | 80.8% (N) | 0        | Im lặng
+[00m 29s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[00m 29s] | 🔇 SILENCE       | 88.0% (N) | 40       | Im lặng
+[00m 30s] | 🔊 NOISE/OTHER   | 9.1% (N) | 4188     | Tiếng ồn/Nói khác
+[00m 30s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[00m 31s] | 🔇 SILENCE       | 92.9% (N) | 0        | Im lặng
+[00m 31s] | 🔇 SILENCE       | 88.1% (N) | 114      | Im lặng
+[00m 32s] | ⚡ DETECTED!    | 95.5%     | 2332     | BẮT ĐƯỢC LỆNH!
+[00m 33s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[00m 33s] | 🔊 NOISE/OTHER   | 77.3% (N) | 543      | Tiếng ồn/Nói khác
+[00m 34s] | 🔊 NOISE/OTHER   | 27.1% (N) | 7011     | Tiếng ồn/Nói khác
+[00m 34s] | ⚡ DETECTED!    | 97.4%     | 0        | BẮT ĐƯỢC LỆNH!
+[00m 35s] | 🔇 SILENCE       | 36.5% (N) | 4        | Im lặng
+[00m 36s] | 🔊 NOISE/OTHER   | 6.6% (N) | 1099     | Tiếng ồn/Nói khác
+[00m 37s] | 🔇 SILENCE       | 88.3% (N) | 31       | Im lặng
+[00m 37s] | 🔊 NOISE/OTHER   | 49.5% (N) | 1469     | Tiếng ồn/Nói khác
+[00m 38s] | 🔇 SILENCE       | 92.1% (N) | 34       | Im lặng
+[00m 38s] | 🔇 SILENCE       | 86.4% (N) | 0        | Im lặng
+[00m 39s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[00m 39s] | 🔊 NOISE/OTHER   | 91.5% (N) | 3475     | Tiếng ồn/Nói khác
+[00m 40s] | 🔇 SILENCE       | 88.3% (N) | 1        | Im lặng
+[00m 40s] | 🔇 SILENCE       | 74.4% (N) | 0        | Im lặng
+[00m 41s] | 🔇 SILENCE       | 89.0% (N) | 0        | Im lặng
+[00m 41s] | 🔊 NOISE/OTHER   | 73.1% (N) | 687      | Tiếng ồn/Nói khác
+[00m 42s] | 🔇 SILENCE       | 88.3% (N) | 0        | Im lặng
+[00m 42s] | 🔇 SILENCE       | 77.6% (N) | 0        | Im lặng
+[00m 43s] | 🔇 SILENCE       | 89.3% (N) | 8        | Im lặng
+[00m 43s] | ⚡ DETECTED!    | 91.1%     | 36       | BẮT ĐƯỢC LỆNH!
+[00m 44s] | 🔇 SILENCE       | 80.4% (N) | 0        | Im lặng
+[00m 45s] | 🔇 SILENCE       | 86.6% (N) | 100      | Im lặng
+[00m 46s] | ⚡ DETECTED!    | 96.7%     | 0        | BẮT ĐƯỢC LỆNH!
+[00m 47s] | 🔊 NOISE/OTHER   | 92.2% (N) | 2911     | Tiếng ồn/Nói khác
+[00m 48s] | 🔇 SILENCE       | 88.4% (N) | 21       | Im lặng
+[00m 48s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[00m 49s] | 🔇 SILENCE       | 86.6% (N) | 0        | Im lặng
+[00m 49s] | 🔇 SILENCE       | 23.2% (N) | 30       | Im lặng
+[00m 50s] | 🔊 NOISE/OTHER   | 86.7% (N) | 6722     | Tiếng ồn/Nói khác
+[00m 50s] | 🔇 SILENCE       | 86.4% (N) | 0        | Im lặng
+[00m 51s] | 🔇 SILENCE       | 74.9% (N) | 0        | Im lặng
+[00m 51s] | 🔊 NOISE/OTHER   | 70.9% (N) | 1425     | Tiếng ồn/Nói khác
+[00m 52s] | 🔇 SILENCE       | 90.6% (N) | 10       | Im lặng
+[00m 52s] | 🔇 SILENCE       | 78.5% (N) | 0        | Im lặng
+[00m 53s] | 🔇 SILENCE       | 82.3% (N) | 0        | Im lặng
+[00m 53s] | 🔇 SILENCE       | 34.5% (N) | 22       | Im lặng
+[00m 54s] | 🔊 NOISE/OTHER   | 41.7% (N) | 964      | Tiếng ồn/Nói khác
+[00m 54s] | 🔇 SILENCE       | 68.2% (N) | 0        | Im lặng
+[00m 55s] | 🔇 SILENCE       | 88.4% (N) | 38       | Im lặng
+[00m 55s] | ⚡ DETECTED!    | 92.6%     | 638      | BẮT ĐƯỢC LỆNH!
+[00m 56s] | 🔇 SILENCE       | 67.6% (N) | 0        | Im lặng
+[00m 57s] | 🔇 SILENCE       | 83.4% (N) | 134      | Im lặng
+[00m 58s] | ⚡ DETECTED!    | 92.9%     | 0        | BẮT ĐƯỢC LỆNH!
+[00m 59s] | 🔇 SILENCE       | 86.9% (N) | 0        | Im lặng
+[00m 59s] | 🔊 NOISE/OTHER   | 7.1% (N) | 1192     | Tiếng ồn/Nói khác
+[01m 00s] | 🔇 SILENCE       | 71.7% (N) | 0        | Im lặng
+[01m 00s] | 🔇 SILENCE       | 90.0% (N) | 0        | Im lặng
+[01m 01s] | 🔇 SILENCE       | 82.2% (N) | 2        | Im lặng
+[01m 01s] | 🔇 SILENCE       | 82.7% (N) | 429      | Im lặng
+[01m 02s] | 🔇 SILENCE       | 93.7% (N) | 0        | Im lặng
+[01m 02s] | 🔇 SILENCE       | 86.8% (N) | 0        | Im lặng
+[01m 03s] | 🔇 SILENCE       | 41.6% (N) | 388      | Im lặng
+[01m 03s] | ⚡ DETECTED!    | 94.0%     | 4041     | BẮT ĐƯỢC LỆNH!
+[01m 04s] | 🔇 SILENCE       | 93.2% (N) | 0        | Im lặng
+[01m 05s] | 🔇 SILENCE       | 87.2% (N) | 9        | Im lặng
+[01m 06s] | ⚡ DETECTED!    | 92.1%     | 0        | BẮT ĐƯỢC LỆNH!
+[01m 07s] | 🔇 SILENCE       | 50.1% (N) | 78       | Im lặng
+[01m 08s] | 🔇 SILENCE       | 74.8% (N) | 0        | Im lặng
+[01m 09s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[01m 09s] | 🔇 SILENCE       | 65.4% (N) | 484      | Im lặng
+[01m 10s] | 🔇 SILENCE       | 37.3% (N) | 0        | Im lặng
+[01m 10s] | 🔇 SILENCE       | 85.7% (N) | 0        | Im lặng
+[01m 11s] | 🔇 SILENCE       | 71.3% (N) | 218      | Im lặng
+[01m 11s] | ⚡ DETECTED!    | 95.4%     | 556      | BẮT ĐƯỢC LỆNH!
+[01m 12s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[01m 13s] | 🔇 SILENCE       | 75.7% (N) | 41       | Im lặng
+[01m 13s] | 🔇 SILENCE       | 79.9% (N) | 464      | Im lặng
+[01m 14s] | 🔇 SILENCE       | 86.8% (N) | 0        | Im lặng
+[01m 14s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[01m 15s] | 🔇 SILENCE       | 65.0% (N) | 57       | Im lặng
+[01m 15s] | 🔊 NOISE/OTHER   | 76.3% (N) | 961      | Tiếng ồn/Nói khác
+[01m 16s] | 🔇 SILENCE       | 90.7% (N) | 0        | Im lặng
+[01m 16s] | 🔇 SILENCE       | 85.1% (N) | 0        | Im lặng
+[01m 17s] | 🔇 SILENCE       | 72.3% (N) | 6        | Im lặng
+[01m 17s] | ⚡ DETECTED!    | 94.3%     | 168      | BẮT ĐƯỢC LỆNH!
+[01m 18s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[01m 19s] | 🔇 SILENCE       | 8.8% (N) | 13       | Im lặng
+[01m 19s] | 🔇 SILENCE       | 90.9% (N) | 76       | Im lặng
+[01m 20s] | 🔇 SILENCE       | 83.9% (N) | 0        | Im lặng
+[01m 20s] | 🔇 SILENCE       | 83.7% (N) | 0        | Im lặng
+[01m 21s] | 🔇 SILENCE       | 5.1% (N) | 316      | Im lặng
+[01m 21s] | ⚡ DETECTED!    | 93.6%     | 1923     | BẮT ĐƯỢC LỆNH!
+[01m 22s] | 🔇 SILENCE       | 77.2% (N) | 0        | Im lặng
+[01m 23s] | 🔇 SILENCE       | 66.2% (N) | 27       | Im lặng
+[01m 23s] | 🔊 NOISE/OTHER   | 85.5% (N) | 3362     | Tiếng ồn/Nói khác
+[01m 24s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[01m 24s] | 🔇 SILENCE       | 88.3% (N) | 0        | Im lặng
+[01m 25s] | 🔊 NOISE/OTHER   | 59.6% (N) | 759      | Tiếng ồn/Nói khác
+[01m 25s] | ⚡ DETECTED!    | 97.4%     | 188      | BẮT ĐƯỢC LỆNH!
+[01m 26s] | 🔇 SILENCE       | 85.5% (N) | 0        | Im lặng
+[01m 27s] | 🔇 SILENCE       | 92.3% (N) | 208      | Im lặng
+[01m 27s] | 🔇 SILENCE       | 82.7% (N) | 5        | Im lặng
+[01m 28s] | 🔇 SILENCE       | 77.7% (N) | 0        | Im lặng
+[01m 28s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[01m 29s] | 🔊 NOISE/OTHER   | 37.0% (N) | 3175     | Tiếng ồn/Nói khác
+[01m 29s] | ⚡ DETECTED!    | 95.5%     | 2462     | BẮT ĐƯỢC LỆNH!
+[01m 30s] | 🔇 SILENCE       | 78.8% (N) | 0        | Im lặng
+[01m 31s] | 🔊 NOISE/OTHER   | 80.8% (N) | 723      | Tiếng ồn/Nói khác
+[01m 32s] | 🔇 SILENCE       | 74.4% (N) | 0        | Im lặng
+[01m 32s] | 🔇 SILENCE       | 83.1% (N) | 0        | Im lặng
+[01m 33s] | 🔇 SILENCE       | 87.3% (N) | 83       | Im lặng
+[01m 33s] | 🔊 NOISE/OTHER   | 91.2% (N) | 7248     | Tiếng ồn/Nói khác
+[01m 34s] | 🔇 SILENCE       | 91.0% (N) | 0        | Im lặng
+[01m 34s] | 🔇 SILENCE       | 70.5% (N) | 0        | Im lặng
+[01m 35s] | 🔇 SILENCE       | 84.9% (N) | 40       | Im lặng
+[01m 35s] | ⚡ DETECTED!    | 93.1%     | 201      | BẮT ĐƯỢC LỆNH!
+[01m 36s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[01m 37s] | 🔇 SILENCE       | 60.4% (N) | 49       | Im lặng
+[01m 37s] | 🔇 SILENCE       | 85.7% (N) | 85       | Im lặng
+[01m 38s] | 🔇 SILENCE       | 88.9% (N) | 0        | Im lặng
+[01m 38s] | 🔇 SILENCE       | 82.8% (N) | 0        | Im lặng
+[01m 39s] | 🔇 SILENCE       | 84.6% (N) | 225      | Im lặng
+[01m 39s] | 🔇 SILENCE       | 80.6% (N) | 0        | Im lặng
+[01m 40s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[01m 40s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[01m 41s] | 🔊 NOISE/OTHER   | 75.0% (N) | 1500     | Tiếng ồn/Nói khác
+[01m 41s] | ⚡ DETECTED!    | 90.4%     | 409      | BẮT ĐƯỢC LỆNH!
+[01m 42s] | 🔇 SILENCE       | 81.6% (N) | 0        | Im lặng
+[01m 43s] | 🔊 NOISE/OTHER   | 12.9% (N) | 1796     | Tiếng ồn/Nói khác
+[01m 43s] | 🔇 SILENCE       | 47.2% (N) | 91       | Im lặng
+[01m 44s] | 🔇 SILENCE       | 86.2% (N) | 0        | Im lặng
+[01m 44s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[01m 45s] | 🔇 SILENCE       | 6.7% (N) | 363      | Im lặng
+[01m 45s] | ⚡ DETECTED!    | 93.4%     | 2593     | BẮT ĐƯỢC LỆNH!
+[01m 46s] | 🔇 SILENCE       | 73.3% (N) | 0        | Im lặng
+[01m 47s] | 🔇 SILENCE       | 84.4% (N) | 197      | Im lặng
+[01m 47s] | 🔇 SILENCE       | 51.0% (N) | 293      | Im lặng
+[01m 48s] | 🔇 SILENCE       | 85.1% (N) | 0        | Im lặng
+[01m 48s] | 🔇 SILENCE       | 92.4% (N) | 0        | Im lặng
+[01m 49s] | 🔊 NOISE/OTHER   | 72.3% (N) | 1438     | Tiếng ồn/Nói khác
+[01m 49s] | 🔇 SILENCE       | 80.8% (N) | 12       | Im lặng
+[01m 50s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[01m 50s] | 🔇 SILENCE       | 80.9% (N) | 0        | Im lặng
+[01m 51s] | 🔇 SILENCE       | 71.7% (N) | 14       | Im lặng
+[01m 51s] | 🔊 NOISE/OTHER   | 23.3% (N) | 732      | Tiếng ồn/Nói khác
+[01m 51s] | ⚡ DETECTED!    | 91.6%     | 0        | BẮT ĐƯỢC LỆNH!
+[01m 53s] | 🔊 NOISE/OTHER   | 86.5% (N) | 1527     | Tiếng ồn/Nói khác
+[01m 53s] | 🔊 NOISE/OTHER   | 18.9% (N) | 9383     | Tiếng ồn/Nói khác
+[01m 54s] | 🔇 SILENCE       | 89.9% (N) | 0        | Im lặng
+[01m 54s] | 🔇 SILENCE       | 90.7% (N) | 0        | Im lặng
+[01m 55s] | 🔊 NOISE/OTHER   | 91.1% (N) | 1258     | Tiếng ồn/Nói khác
+[01m 55s] | 🔊 NOISE/OTHER   | 6.7% (N) | 2028     | Tiếng ồn/Nói khác
+[01m 56s] | 🔇 SILENCE       | 81.7% (N) | 0        | Im lặng
+[01m 56s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[01m 57s] | 🔇 SILENCE       | 67.9% (N) | 51       | Im lặng
+[01m 57s] | 🔇 SILENCE       | 28.5% (N) | 221      | Im lặng
+[01m 58s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[01m 58s] | 🔇 SILENCE       | 87.8% (N) | 0        | Im lặng
+[01m 59s] | 🔇 SILENCE       | 76.1% (N) | 96       | Im lặng
+[01m 59s] | ⚡ DETECTED!    | 90.7%     | 96       | BẮT ĐƯỢC LỆNH!
+[02m 00s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[02m 00s] | 🔇 SILENCE       | 85.9% (N) | 3        | Im lặng
+[02m 01s] | 🔊 NOISE/OTHER   | 52.8% (N) | 2146     | Tiếng ồn/Nói khác
+[02m 01s] | ⚡ DETECTED!    | 99.5%     | 0        | BẮT ĐƯỢC LỆNH!
+[02m 03s] | 🔊 NOISE/OTHER   | 34.4% (N) | 588      | Tiếng ồn/Nói khác
+[02m 04s] | 🔇 SILENCE       | 76.1% (N) | 0        | Im lặng
+[02m 04s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[02m 05s] | 🔇 SILENCE       | 47.4% (N) | 15       | Im lặng
+[02m 05s] | ⚡ DETECTED!    | 91.6%     | 404      | BẮT ĐƯỢC LỆNH!
+[02m 06s] | 🔇 SILENCE       | 85.4% (N) | 0        | Im lặng
+[02m 06s] | 🔇 SILENCE       | 86.3% (N) | 13       | Im lặng
+[02m 07s] | 🔇 SILENCE       | 13.5% (N) | 302      | Im lặng
+[02m 07s] | ⚡ DETECTED!    | 93.6%     | 0        | BẮT ĐƯỢC LỆNH!
+[02m 09s] | 🔊 NOISE/OTHER   | 36.5% (N) | 975      | Tiếng ồn/Nói khác
+[02m 10s] | 🔇 SILENCE       | 36.9% (N) | 0        | Im lặng
+[02m 10s] | 🔇 SILENCE       | 92.8% (N) | 0        | Im lặng
+[02m 11s] | 🔊 NOISE/OTHER   | 85.4% (N) | 561      | Tiếng ồn/Nói khác
+[02m 11s] | 🔇 SILENCE       | 88.2% (N) | 9        | Im lặng
+[02m 12s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[02m 12s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[02m 13s] | 🔊 NOISE/OTHER   | 25.1% (N) | 3461     | Tiếng ồn/Nói khác
+[02m 13s] | ⚡ DETECTED!    | 95.3%     | 2077     | BẮT ĐƯỢC LỆNH!
+[02m 14s] | 🔇 SILENCE       | 80.1% (N) | 0        | Im lặng
+[02m 14s] | 🔇 SILENCE       | 85.6% (N) | 145      | Im lặng
+[02m 15s] | 🔇 SILENCE       | 80.1% (N) | 0        | Im lặng
+[02m 16s] | 🔇 SILENCE       | 90.7% (N) | 0        | Im lặng
+[02m 16s] | 🔇 SILENCE       | 83.7% (N) | 333      | Im lặng
+[02m 17s] | 🔇 SILENCE       | 90.6% (N) | 204      | Im lặng
+[02m 17s] | 🔇 SILENCE       | 85.4% (N) | 0        | Im lặng
+[02m 18s] | 🔇 SILENCE       | 86.5% (N) | 0        | Im lặng
+[02m 18s] | 🔇 SILENCE       | 87.1% (N) | 1        | Im lặng
+[02m 19s] | 🔇 SILENCE       | 37.3% (N) | 14       | Im lặng
+[02m 19s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[02m 20s] | 🔇 SILENCE       | 86.0% (N) | 0        | Im lặng
+[02m 20s] | 🔇 SILENCE       | 85.7% (N) | 1        | Im lặng
+[02m 21s] | 🔇 SILENCE       | 25.4% (N) | 166      | Im lặng
+[02m 21s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[02m 22s] | 🔇 SILENCE       | 91.9% (N) | 0        | Im lặng
+[02m 22s] | 🔊 NOISE/OTHER   | 84.3% (N) | 921      | Tiếng ồn/Nói khác
+[02m 23s] | 🔊 NOISE/OTHER   | 78.7% (N) | 6438     | Tiếng ồn/Nói khác
+[02m 23s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[02m 24s] | 🔇 SILENCE       | 86.0% (N) | 0        | Im lặng
+[02m 24s] | 🔇 SILENCE       | 88.5% (N) | 128      | Im lặng
+[02m 25s] | ⚡ DETECTED!    | 93.6%     | 5055     | BẮT ĐƯỢC LỆNH!
+[02m 26s] | 🔇 SILENCE       | 76.8% (N) | 0        | Im lặng
+[02m 27s] | 🔇 SILENCE       | 65.1% (N) | 1        | Im lặng
+[02m 27s] | 🔊 NOISE/OTHER   | 4.7% (N) | 808      | Tiếng ồn/Nói khác
+[02m 28s] | 🔇 SILENCE       | 74.9% (N) | 0        | Im lặng
+[02m 28s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[02m 29s] | 🔇 SILENCE       | 79.3% (N) | 413      | Im lặng
+[02m 29s] | 🔊 NOISE/OTHER   | 90.4% (N) | 2048     | Tiếng ồn/Nói khác
+[02m 30s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[02m 30s] | 🔇 SILENCE       | 87.6% (N) | 0        | Im lặng
+[02m 31s] | 🔊 NOISE/OTHER   | 84.8% (N) | 902      | Tiếng ồn/Nói khác
+[02m 31s] | ⚡ DETECTED!    | 97.8%     | 13       | BẮT ĐƯỢC LỆNH!
+[02m 32s] | 🔇 SILENCE       | 87.5% (N) | 0        | Im lặng
+[02m 33s] | 🔇 SILENCE       | 15.2% (N) | 16       | Im lặng
+[02m 33s] | 🔊 NOISE/OTHER   | 90.6% (N) | 1161     | Tiếng ồn/Nói khác
+[02m 34s] | 🔇 SILENCE       | 89.3% (N) | 0        | Im lặng
+[02m 34s] | 🔇 SILENCE       | 90.4% (N) | 0        | Im lặng
+[02m 35s] | 🔊 NOISE/OTHER   | 78.4% (N) | 6128     | Tiếng ồn/Nói khác
+[02m 35s] | 🔇 SILENCE       | 59.4% (N) | 256      | Im lặng
+[02m 36s] | 🔇 SILENCE       | 69.7% (N) | 0        | Im lặng
+[02m 36s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[02m 37s] | 🔇 SILENCE       | 85.0% (N) | 68       | Im lặng
+[02m 37s] | 🔇 SILENCE       | 12.9% (N) | 0        | Im lặng
+[02m 38s] | 🔇 SILENCE       | 81.8% (N) | 0        | Im lặng
+[02m 38s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[02m 39s] | 🔊 NOISE/OTHER   | 12.5% (N) | 811      | Tiếng ồn/Nói khác
+[02m 39s] | ⚡ DETECTED!    | 93.9%     | 2720     | BẮT ĐƯỢC LỆNH!
+[02m 40s] | 🔇 SILENCE       | 77.9% (N) | 0        | Im lặng
+[02m 40s] | 🔇 SILENCE       | 81.4% (N) | 6        | Im lặng
+[02m 41s] | 🔊 NOISE/OTHER   | 76.2% (N) | 530      | Tiếng ồn/Nói khác
+[02m 41s] | 🔇 SILENCE       | 92.5% (N) | 0        | Im lặng
+[02m 42s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[02m 42s] | 🔊 NOISE/OTHER   | 78.9% (N) | 514      | Tiếng ồn/Nói khác
+[02m 43s] | ⚡ DETECTED!    | 95.0%     | 959      | BẮT ĐƯỢC LỆNH!
+[02m 44s] | 🔇 SILENCE       | 89.2% (N) | 0        | Im lặng
+[02m 44s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[02m 45s] | ⚡ DETECTED!    | 90.9%     | 0        | BẮT ĐƯỢC LỆNH!
+[02m 47s] | 🔇 SILENCE       | 55.2% (N) | 24       | Im lặng
+[02m 47s] | 🔇 SILENCE       | 89.5% (N) | 53       | Im lặng
+[02m 48s] | 🔇 SILENCE       | 71.3% (N) | 0        | Im lặng
+[02m 48s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[02m 49s] | 🔇 SILENCE       | 37.4% (N) | 38       | Im lặng
+[02m 49s] | ⚡ DETECTED!    | 91.1%     | 1031     | BẮT ĐƯỢC LỆNH!
+[02m 50s] | 🔇 SILENCE       | 82.7% (N) | 0        | Im lặng
+[02m 51s] | 🔇 SILENCE       | 16.9% (N) | 25       | Im lặng
+[02m 51s] | 🔊 NOISE/OTHER   | 88.9% (N) | 1582     | Tiếng ồn/Nói khác
+[02m 52s] | 🔇 SILENCE       | 92.8% (N) | 0        | Im lặng
+[02m 52s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[02m 53s] | 🔇 SILENCE       | 59.5% (N) | 0        | Im lặng
+[02m 53s] | 🔇 SILENCE       | 3.3% (N) | 419      | Im lặng
+[02m 53s] | ⚡ DETECTED!    | 91.9%     | 3662     | BẮT ĐƯỢC LỆNH!
+[02m 54s] | 🔇 SILENCE       | 90.7% (N) | 0        | Im lặng
+[02m 55s] | 🔊 NOISE/OTHER   | 90.2% (N) | 1318     | Tiếng ồn/Nói khác
+[02m 55s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[02m 56s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[02m 56s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[02m 57s] | 🔊 NOISE/OTHER   | 4.3% (N) | 2833     | Tiếng ồn/Nói khác
+[02m 57s] | ⚡ DETECTED!    | 91.7%     | 2330     | BẮT ĐƯỢC LỆNH!
+[02m 58s] | 🔇 SILENCE       | 86.3% (N) | 0        | Im lặng
+[02m 59s] | 🔇 SILENCE       | 54.0% (N) | 106      | Im lặng
+[03m 00s] | 🔇 SILENCE       | 45.5% (N) | 0        | Im lặng
+[03m 00s] | 🔇 SILENCE       | 80.6% (N) | 0        | Im lặng
+[03m 01s] | 🔊 NOISE/OTHER   | 41.7% (N) | 2139     | Tiếng ồn/Nói khác
+[03m 01s] | ⚡ DETECTED!    | 90.7%     | 4786     | BẮT ĐƯỢC LỆNH!
+[03m 02s] | 🔇 SILENCE       | 90.2% (N) | 0        | Im lặng
+[03m 02s] | 🔇 SILENCE       | 62.4% (N) | 33       | Im lặng
+[03m 03s] | ⚡ DETECTED!    | 98.2%     | 0        | BẮT ĐƯỢC LỆNH!
+[03m 05s] | 🔇 SILENCE       | 19.8% (N) | 71       | Im lặng
+[03m 06s] | 🔇 SILENCE       | 82.0% (N) | 0        | Im lặng
+[03m 06s] | 🔇 SILENCE       | 87.5% (N) | 1        | Im lặng
+[03m 07s] | 🔊 NOISE/OTHER   | 88.5% (N) | 748      | Tiếng ồn/Nói khác
+[03m 07s] | 🔇 SILENCE       | 88.2% (N) | 1        | Im lặng
+[03m 08s] | 🔇 SILENCE       | 82.6% (N) | 0        | Im lặng
+[03m 08s] | 🔇 SILENCE       | 86.9% (N) | 106      | Im lặng
+[03m 09s] | ⚡ DETECTED!    | 94.2%     | 155      | BẮT ĐƯỢC LỆNH!
+[03m 10s] | 🔇 SILENCE       | 89.2% (N) | 0        | Im lặng
+[03m 10s] | 🔇 SILENCE       | 85.1% (N) | 236      | Im lặng
+[03m 11s] | 🔇 SILENCE       | 84.1% (N) | 0        | Im lặng
+[03m 12s] | 🔇 SILENCE       | 85.1% (N) | 0        | Im lặng
+[03m 12s] | 🔇 SILENCE       | 10.2% (N) | 124      | Im lặng
+[03m 12s] | ⚡ DETECTED!    | 93.5%     | 109      | BẮT ĐƯỢC LỆNH!
+[03m 13s] | 🔇 SILENCE       | 93.6% (N) | 0        | Im lặng
+[03m 14s] | 🔇 SILENCE       | 83.1% (N) | 16       | Im lặng
+[03m 14s] | 🔊 NOISE/OTHER   | 93.7% (N) | 5058     | Tiếng ồn/Nói khác
+[03m 15s] | 🔇 SILENCE       | 94.1% (N) | 0        | Im lặng
+[03m 15s] | 🔇 SILENCE       | 85.4% (N) | 0        | Im lặng
+[03m 16s] | 🔇 SILENCE       | 79.5% (N) | 455      | Im lặng
+[03m 16s] | ⚡ DETECTED!    | 95.2%     | 2273     | BẮT ĐƯỢC LỆNH!
+[03m 18s] | 🔇 SILENCE       | 83.2% (N) | 0        | Im lặng
+[03m 18s] | 🔇 SILENCE       | 56.2% (N) | 77       | Im lặng
+[03m 19s] | 🔇 SILENCE       | 46.6% (N) | 0        | Im lặng
+[03m 20s] | 🔇 SILENCE       | 90.3% (N) | 0        | Im lặng
+[03m 20s] | 🔊 NOISE/OTHER   | 39.6% (N) | 1309     | Tiếng ồn/Nói khác
+[03m 20s] | ⚡ DETECTED!    | 91.4%     | 1844     | BẮT ĐƯỢC LỆNH!
+[03m 21s] | 🔇 SILENCE       | 86.6% (N) | 0        | Im lặng
+[03m 22s] | 🔊 NOISE/OTHER   | 92.0% (N) | 2082     | Tiếng ồn/Nói khác
+[03m 22s] | 🔊 NOISE/OTHER   | 86.2% (N) | 804      | Tiếng ồn/Nói khác
+[03m 23s] | 🔇 SILENCE       | 66.2% (N) | 0        | Im lặng
+[03m 23s] | 🔇 SILENCE       | 91.9% (N) | 0        | Im lặng
+[03m 24s] | 🔇 SILENCE       | 85.9% (N) | 29       | Im lặng
+[03m 24s] | ⚡ DETECTED!    | 90.3%     | 3502     | BẮT ĐƯỢC LỆNH!
+[03m 26s] | 🔇 SILENCE       | 88.0% (N) | 0        | Im lặng
+[03m 26s] | 🔇 SILENCE       | 74.9% (N) | 4        | Im lặng
+[03m 27s] | 🔊 NOISE/OTHER   | 24.5% (N) | 2345     | Tiếng ồn/Nói khác
+[03m 27s] | 🔇 SILENCE       | 60.5% (N) | 0        | Im lặng
+[03m 28s] | 🔇 SILENCE       | 86.6% (N) | 0        | Im lặng
+[03m 28s] | 🔇 SILENCE       | 63.9% (N) | 209      | Im lặng
+[03m 29s] | ⚡ DETECTED!    | 97.0%     | 1110     | BẮT ĐƯỢC LỆNH!
+[03m 30s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[03m 30s] | 🔊 NOISE/OTHER   | 16.3% (N) | 5422     | Tiếng ồn/Nói khác
+[03m 31s] | 🔇 SILENCE       | 72.4% (N) | 0        | Im lặng
+[03m 32s] | 🔇 SILENCE       | 84.6% (N) | 0        | Im lặng
+[03m 32s] | 🔊 NOISE/OTHER   | 51.9% (N) | 5071     | Tiếng ồn/Nói khác
+[03m 32s] | ⚡ DETECTED!    | 94.0%     | 2646     | BẮT ĐƯỢC LỆNH!
+[03m 34s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[03m 34s] | 🔇 SILENCE       | 66.9% (N) | 189      | Im lặng
+[03m 35s] | 🔇 SILENCE       | 56.7% (N) | 132      | Im lặng
+[03m 35s] | 🔇 SILENCE       | 84.1% (N) | 0        | Im lặng
+[03m 36s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[03m 36s] | 🔇 SILENCE       | 84.3% (N) | 344      | Im lặng
+[03m 37s] | 🔇 SILENCE       | 91.4% (N) | 161      | Im lặng
+[03m 37s] | 🔇 SILENCE       | 88.3% (N) | 0        | Im lặng
+[03m 38s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[03m 38s] | 🔇 SILENCE       | 79.0% (N) | 3        | Im lặng
+[03m 39s] | 🔇 SILENCE       | 88.0% (N) | 416      | Im lặng
+[03m 39s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[03m 40s] | 🔇 SILENCE       | 84.4% (N) | 0        | Im lặng
+[03m 40s] | 🔇 SILENCE       | 58.0% (N) | 21       | Im lặng
+[03m 41s] | 🔊 NOISE/OTHER   | 87.7% (N) | 2466     | Tiếng ồn/Nói khác
+[03m 41s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[03m 42s] | 🔇 SILENCE       | 76.2% (N) | 0        | Im lặng
+[03m 42s] | 🔇 SILENCE       | 55.2% (N) | 114      | Im lặng
+[03m 43s] | 🔇 SILENCE       | 87.9% (N) | 19       | Im lặng
+[03m 43s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[03m 44s] | 🔇 SILENCE       | 88.0% (N) | 0        | Im lặng
+[03m 44s] | 🔇 SILENCE       | 40.1% (N) | 355      | Im lặng
+[03m 44s] | ⚡ DETECTED!    | 92.3%     | 129      | BẮT ĐƯỢC LỆNH!
+[03m 45s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[03m 46s] | 🔇 SILENCE       | 83.7% (N) | 145      | Im lặng
+[03m 46s] | 🔊 NOISE/OTHER   | 41.6% (N) | 1937     | Tiếng ồn/Nói khác
+[03m 47s] | 🔇 SILENCE       | 92.9% (N) | 0        | Im lặng
+[03m 47s] | 🔇 SILENCE       | 83.4% (N) | 0        | Im lặng
+[03m 48s] | 🔊 NOISE/OTHER   | 76.1% (N) | 661      | Tiếng ồn/Nói khác
+[03m 48s] | ⚡ DETECTED!    | 94.2%     | 610      | BẮT ĐƯỢC LỆNH!
+[03m 49s] | 🔇 SILENCE       | 72.4% (N) | 0        | Im lặng
+[03m 50s] | 🔊 NOISE/OTHER   | 18.0% (N) | 6408     | Tiếng ồn/Nói khác
+[03m 51s] | 🔇 SILENCE       | 55.5% (N) | 0        | Im lặng
+[03m 51s] | 🔇 SILENCE       | 79.8% (N) | 0        | Im lặng
+[03m 52s] | 🔊 NOISE/OTHER   | 24.7% (N) | 1163     | Tiếng ồn/Nói khác
+[03m 52s] | ⚡ DETECTED!    | 96.1%     | 690      | BẮT ĐƯỢC LỆNH!
+[03m 53s] | 🔇 SILENCE       | 87.2% (N) | 0        | Im lặng
+[03m 54s] | 🔇 SILENCE       | 29.6% (N) | 55       | Im lặng
+[03m 55s] | ⚡ DETECTED!    | 96.1%     | 0        | BẮT ĐƯỢC LỆNH!
+[03m 56s] | 🔊 NOISE/OTHER   | 79.3% (N) | 1812     | Tiếng ồn/Nói khác
+[03m 57s] | 🔇 SILENCE       | 64.0% (N) | 0        | Im lặng
+[03m 57s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[03m 58s] | 🔊 NOISE/OTHER   | 36.2% (N) | 627      | Tiếng ồn/Nói khác
+[03m 58s] | ⚡ DETECTED!    | 94.9%     | 465      | BẮT ĐƯỢC LỆNH!
+[03m 59s] | 🔇 SILENCE       | 89.0% (N) | 0        | Im lặng
+[04m 00s] | 🔊 NOISE/OTHER   | 11.5% (N) | 2788     | Tiếng ồn/Nói khác
+[04m 01s] | 🔇 SILENCE       | 91.8% (N) | 0        | Im lặng
+[04m 02s] | 🔇 SILENCE       | 57.1% (N) | 2        | Im lặng
+[04m 02s] | 🔊 NOISE/OTHER   | 88.2% (N) | 3352     | Tiếng ồn/Nói khác
+[04m 03s] | 🔇 SILENCE       | 89.3% (N) | 0        | Im lặng
+[04m 03s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[04m 04s] | 🔊 NOISE/OTHER   | 9.5% (N) | 4392     | Tiếng ồn/Nói khác
+[04m 04s] | ⚡ DETECTED!    | 94.8%     | 4830     | BẮT ĐƯỢC LỆNH!
+[04m 05s] | 🔇 SILENCE       | 78.5% (N) | 0        | Im lặng
+[04m 06s] | 🔇 SILENCE       | 83.7% (N) | 181      | Im lặng
+[04m 07s] | 🔇 SILENCE       | 85.8% (N) | 0        | Im lặng
+[04m 08s] | 🔇 SILENCE       | 72.2% (N) | 71       | Im lặng
+[04m 08s] | 🔊 NOISE/OTHER   | 16.6% (N) | 1545     | Tiếng ồn/Nói khác
+[04m 09s] | 🔇 SILENCE       | 91.6% (N) | 0        | Im lặng
+[04m 09s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[04m 10s] | 🔇 SILENCE       | 82.5% (N) | 124      | Im lặng
+[04m 10s] | ⚡ DETECTED!    | 96.0%     | 12       | BẮT ĐƯỢC LỆNH!
+[04m 11s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[04m 12s] | 🔇 SILENCE       | 86.6% (N) | 76       | Im lặng
+[04m 13s] | 🔇 SILENCE       | 64.5% (N) | 0        | Im lặng
+[04m 13s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[04m 14s] | 🔇 SILENCE       | 61.8% (N) | 92       | Im lặng
+[04m 14s] | ⚡ DETECTED!    | 90.8%     | 89       | BẮT ĐƯỢC LỆNH!
+[04m 16s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[04m 16s] | 🔊 NOISE/OTHER   | 45.2% (N) | 2084     | Tiếng ồn/Nói khác
+[04m 17s] | 🔇 SILENCE       | 80.4% (N) | 0        | Im lặng
+[04m 17s] | 🔇 SILENCE       | 88.2% (N) | 0        | Im lặng
+[04m 18s] | 🔇 SILENCE       | 83.3% (N) | 90       | Im lặng
+[04m 18s] | ⚡ DETECTED!    | 96.2%     | 659      | BẮT ĐƯỢC LỆNH!
+[04m 19s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[04m 20s] | 🔊 NOISE/OTHER   | 51.9% (N) | 2519     | Tiếng ồn/Nói khác
+[04m 21s] | 🔇 SILENCE       | 72.0% (N) | 0        | Im lặng
+[04m 21s] | 🔇 SILENCE       | 85.2% (N) | 0        | Im lặng
+[04m 22s] | 🔇 SILENCE       | 82.4% (N) | 17       | Im lặng
+[04m 22s] | ⚡ DETECTED!    | 95.6%     | 666      | BẮT ĐƯỢC LỆNH!
+[04m 23s] | 🔇 SILENCE       | 89.3% (N) | 0        | Im lặng
+[04m 24s] | 🔇 SILENCE       | 88.4% (N) | 330      | Im lặng
+[04m 24s] | 🔇 SILENCE       | 90.6% (N) | 7        | Im lặng
+[04m 25s] | 🔇 SILENCE       | 85.8% (N) | 0        | Im lặng
+[04m 25s] | 🔇 SILENCE       | 80.9% (N) | 0        | Im lặng
+[04m 26s] | 🔇 SILENCE       | 23.1% (N) | 25       | Im lặng
+[04m 26s] | 🔊 NOISE/OTHER   | 83.3% (N) | 712      | Tiếng ồn/Nói khác
+[04m 27s] | 🔇 SILENCE       | 87.7% (N) | 0        | Im lặng
+[04m 27s] | 🔇 SILENCE       | 87.8% (N) | 18       | Im lặng
+[04m 28s] | 🔊 NOISE/OTHER   | 79.9% (N) | 2438     | Tiếng ồn/Nói khác
+[04m 28s] | 🔇 SILENCE       | 93.1% (N) | 139      | Im lặng
+[04m 29s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[04m 29s] | 🔇 SILENCE       | 86.3% (N) | 15       | Im lặng
+[04m 30s] | ⚡ DETECTED!    | 91.9%     | 3088     | BẮT ĐƯỢC LỆNH!
+[04m 31s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[04m 31s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[04m 32s] | 🔊 NOISE/OTHER   | 66.4% (N) | 512      | Tiếng ồn/Nói khác
+[04m 32s] | 🔇 SILENCE       | 88.9% (N) | 0        | Im lặng
+[04m 33s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[04m 33s] | 🔇 SILENCE       | 86.0% (N) | 12       | Im lặng
+[04m 34s] | 🔇 SILENCE       | 84.0% (N) | 239      | Im lặng
+[04m 34s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[04m 35s] | 🔇 SILENCE       | 86.5% (N) | 0        | Im lặng
+[04m 35s] | 🔇 SILENCE       | 87.2% (N) | 7        | Im lặng
+[04m 36s] | 🔇 SILENCE       | 79.0% (N) | 135      | Im lặng
+[04m 36s] | 🔇 SILENCE       | 91.9% (N) | 0        | Im lặng
+[04m 37s] | 🔇 SILENCE       | 91.1% (N) | 0        | Im lặng
+[04m 37s] | 🔇 SILENCE       | 84.9% (N) | 23       | Im lặng
+[04m 38s] | ⚡ DETECTED!    | 95.5%     | 98       | BẮT ĐƯỢC LỆNH!
+[04m 39s] | 🔇 SILENCE       | 92.2% (N) | 0        | Im lặng
+[04m 40s] | 🔇 SILENCE       | 55.7% (N) | 365      | Im lặng
+[04m 41s] | 🔇 SILENCE       | 27.3% (N) | 0        | Im lặng
+[04m 41s] | 🔇 SILENCE       | 89.5% (N) | 0        | Im lặng
+[04m 42s] | 🔊 NOISE/OTHER   | 42.2% (N) | 1412     | Tiếng ồn/Nói khác
+[04m 42s] | ⚡ DETECTED!    | 93.4%     | 894      | BẮT ĐƯỢC LỆNH!
+[04m 43s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[04m 43s] | 🔇 SILENCE       | 84.0% (N) | 0        | Im lặng
+[04m 44s] | 🔊 NOISE/OTHER   | 91.3% (N) | 1182     | Tiếng ồn/Nói khác
+[04m 44s] | 🔇 SILENCE       | 90.2% (N) | 0        | Im lặng
+[04m 45s] | 🔇 SILENCE       | 81.2% (N) | 0        | Im lặng
+[04m 45s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[04m 46s] | 🔊 NOISE/OTHER   | 18.8% (N) | 655      | Tiếng ồn/Nói khác
+[04m 46s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[04m 47s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[04m 47s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[04m 48s] | 🔊 NOISE/OTHER   | 23.3% (N) | 3471     | Tiếng ồn/Nói khác
+[04m 48s] | ⚡ DETECTED!    | 94.0%     | 0        | BẮT ĐƯỢC LỆNH!
+[04m 49s] | 🔇 SILENCE       | 86.9% (N) | 5        | Im lặng
+[04m 50s] | 🔇 SILENCE       | 31.1% (N) | 28       | Im lặng
+[04m 50s] | 🔊 NOISE/OTHER   | 23.7% (N) | 552      | Tiếng ồn/Nói khác
+[04m 51s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[04m 51s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[04m 52s] | 🔊 NOISE/OTHER   | 24.4% (N) | 722      | Tiếng ồn/Nói khác
+[04m 52s] | ⚡ DETECTED!    | 90.3%     | 508      | BẮT ĐƯỢC LỆNH!
+[04m 53s] | 🔇 SILENCE       | 89.3% (N) | 0        | Im lặng
+[04m 54s] | 🔊 NOISE/OTHER   | 12.3% (N) | 1497     | Tiếng ồn/Nói khác
+[04m 55s] | 🔇 SILENCE       | 92.5% (N) | 0        | Im lặng
+[04m 55s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[04m 56s] | 🔇 SILENCE       | 13.4% (N) | 148      | Im lặng
+[04m 56s] | ⚡ DETECTED!    | 92.4%     | 142      | BẮT ĐƯỢC LỆNH!
+[04m 57s] | 🔇 SILENCE       | 82.7% (N) | 0        | Im lặng
+[04m 57s] | 🔊 NOISE/OTHER   | 57.5% (N) | 1004     | Tiếng ồn/Nói khác
+[04m 58s] | 🔇 SILENCE       | 46.8% (N) | 0        | Im lặng
+[04m 59s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[04m 59s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[05m 00s] | 🔇 SILENCE       | 22.6% (N) | 26       | Im lặng
+[05m 00s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[05m 01s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[05m 01s] | 🔊 NOISE/OTHER   | 24.8% (N) | 2927     | Tiếng ồn/Nói khác
+[05m 02s] | ⚡ DETECTED!    | 91.5%     | 276      | BẮT ĐƯỢC LỆNH!
+[05m 03s] | 🔇 SILENCE       | 79.4% (N) | 0        | Im lặng
+[05m 03s] | 🔇 SILENCE       | 81.6% (N) | 0        | Im lặng
+[05m 04s] | 🔊 NOISE/OTHER   | 89.7% (N) | 1922     | Tiếng ồn/Nói khác
+[05m 04s] | 🔇 SILENCE       | 87.4% (N) | 0        | Im lặng
+[05m 05s] | 🔇 SILENCE       | 83.0% (N) | 0        | Im lặng
+[05m 05s] | 🔇 SILENCE       | 87.2% (N) | 3        | Im lặng
+[05m 06s] | 🔊 NOISE/OTHER   | 43.3% (N) | 815      | Tiếng ồn/Nói khác
+[05m 06s] | 🔇 SILENCE       | 80.0% (N) | 0        | Im lặng
+[05m 07s] | 🔇 SILENCE       | 84.7% (N) | 0        | Im lặng
+[05m 07s] | 🔇 SILENCE       | 83.3% (N) | 3        | Im lặng
+[05m 08s] | 🔊 NOISE/OTHER   | 91.5% (N) | 3706     | Tiếng ồn/Nói khác
+[05m 08s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[05m 09s] | 🔇 SILENCE       | 73.9% (N) | 0        | Im lặng
+[05m 09s] | 🔊 NOISE/OTHER   | 78.2% (N) | 830      | Tiếng ồn/Nói khác
+[05m 10s] | 🔇 SILENCE       | 88.6% (N) | 25       | Im lặng
+[05m 10s] | 🔇 SILENCE       | 83.9% (N) | 0        | Im lặng
+[05m 11s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[05m 11s] | 🔇 SILENCE       | 75.2% (N) | 154      | Im lặng
+[05m 12s] | ⚡ DETECTED!    | 94.4%     | 2264     | BẮT ĐƯỢC LỆNH!
+[05m 13s] | 🔇 SILENCE       | 88.0% (N) | 0        | Im lặng
+[05m 13s] | 🔊 NOISE/OTHER   | 75.2% (N) | 2245     | Tiếng ồn/Nói khác
+[05m 14s] | 🔇 SILENCE       | 82.8% (N) | 0        | Im lặng
+[05m 15s] | 🔇 SILENCE       | 83.2% (N) | 0        | Im lặng
+[05m 15s] | 🔊 NOISE/OTHER   | 71.4% (N) | 4774     | Tiếng ồn/Nói khác
+[05m 16s] | ⚡ DETECTED!    | 94.1%     | 2585     | BẮT ĐƯỢC LỆNH!
+[05m 17s] | 🔇 SILENCE       | 82.7% (N) | 0        | Im lặng
+[05m 17s] | 🔇 SILENCE       | 55.8% (N) | 108      | Im lặng
+[05m 18s] | 🔇 SILENCE       | 52.3% (N) | 0        | Im lặng
+[05m 19s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[05m 19s] | 🔇 SILENCE       | 34.6% (N) | 78       | Im lặng
+[05m 20s] | ⚡ DETECTED!    | 92.2%     | 3956     | BẮT ĐƯỢC LỆNH!
+[05m 21s] | 🔇 SILENCE       | 67.3% (N) | 0        | Im lặng
+[05m 21s] | 🔊 NOISE/OTHER   | 35.3% (N) | 3481     | Tiếng ồn/Nói khác
+[05m 22s] | ⚡ DETECTED!    | 94.0%     | 0        | BẮT ĐƯỢC LỆNH!
+[05m 23s] | 🔇 SILENCE       | 35.4% (N) | 26       | Im lặng
+[05m 24s] | 🔇 SILENCE       | 81.1% (N) | 244      | Im lặng
+[05m 24s] | 🔇 SILENCE       | 84.7% (N) | 0        | Im lặng
+[05m 25s] | 🔇 SILENCE       | 89.4% (N) | 174      | Im lặng
+[05m 25s] | 🔊 NOISE/OTHER   | 9.1% (N) | 511      | Tiếng ồn/Nói khác
+[05m 26s] | 🔊 NOISE/OTHER   | 83.4% (N) | 3595     | Tiếng ồn/Nói khác
+[05m 26s] | 🔇 SILENCE       | 93.2% (N) | 0        | Im lặng
+[05m 27s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[05m 27s] | 🔊 NOISE/OTHER   | 90.5% (N) | 4297     | Tiếng ồn/Nói khác
+[05m 28s] | 🔇 SILENCE       | 90.6% (N) | 19       | Im lặng
+[05m 28s] | 🔇 SILENCE       | 85.9% (N) | 0        | Im lặng
+[05m 29s] | 🔇 SILENCE       | 88.1% (N) | 16       | Im lặng
+[05m 29s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[05m 30s] | 🔇 SILENCE       | 89.7% (N) | 0        | Im lặng
+[05m 30s] | 🔊 NOISE/OTHER   | 91.2% (N) | 5030     | Tiếng ồn/Nói khác
+[05m 31s] | 🔇 SILENCE       | 83.7% (N) | 366      | Im lặng
+[05m 31s] | 🔇 SILENCE       | 87.6% (N) | 0        | Im lặng
+[05m 32s] | 🔇 SILENCE       | 90.3% (N) | 0        | Im lặng
+[05m 32s] | 🔇 SILENCE       | 54.7% (N) | 42       | Im lặng
+[05m 33s] | ⚡ DETECTED!    | 94.8%     | 136      | BẮT ĐƯỢC LỆNH!
+[05m 34s] | 🔇 SILENCE       | 46.7% (N) | 0        | Im lặng
+[05m 34s] | 🔊 NOISE/OTHER   | 18.9% (N) | 749      | Tiếng ồn/Nói khác
+[05m 35s] | 🔇 SILENCE       | 62.4% (N) | 0        | Im lặng
+[05m 36s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[05m 36s] | 🔇 SILENCE       | 89.7% (N) | 148      | Im lặng
+[05m 37s] | 🔇 SILENCE       | 90.7% (N) | 1        | Im lặng
+[05m 37s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[05m 38s] | 🔇 SILENCE       | 74.6% (N) | 0        | Im lặng
+[05m 38s] | 🔊 NOISE/OTHER   | 16.8% (N) | 3222     | Tiếng ồn/Nói khác
+[05m 39s] | ⚡ DETECTED!    | 92.4%     | 2137     | BẮT ĐƯỢC LỆNH!
+[05m 40s] | 🔇 SILENCE       | 84.5% (N) | 0        | Im lặng
+[05m 40s] | 🔇 SILENCE       | 87.0% (N) | 1        | Im lặng
+[05m 41s] | ⚡ DETECTED!    | 98.2%     | 0        | BẮT ĐƯỢC LỆNH!
+[05m 42s] | 🔊 NOISE/OTHER   | 88.9% (N) | 1661     | Tiếng ồn/Nói khác
+[05m 43s] | 🔇 SILENCE       | 88.2% (N) | 35       | Im lặng
+[05m 43s] | 🔇 SILENCE       | 86.0% (N) | 0        | Im lặng
+[05m 44s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[05m 44s] | 🔊 NOISE/OTHER   | 87.6% (N) | 720      | Tiếng ồn/Nói khác
+[05m 45s] | 🔇 SILENCE       | 79.0% (N) | 175      | Im lặng
+[05m 45s] | 🔇 SILENCE       | 87.7% (N) | 0        | Im lặng
+[05m 46s] | 🔇 SILENCE       | 84.9% (N) | 0        | Im lặng
+[05m 46s] | 🔇 SILENCE       | 65.7% (N) | 5        | Im lặng
+[05m 47s] | ⚡ DETECTED!    | 91.8%     | 33       | BẮT ĐƯỢC LỆNH!
+[05m 48s] | 🔇 SILENCE       | 83.6% (N) | 0        | Im lặng
+[05m 49s] | 🔇 SILENCE       | 23.7% (N) | 213      | Im lặng
+[05m 49s] | 🔇 SILENCE       | 91.3% (N) | 3        | Im lặng
+[05m 50s] | 🔇 SILENCE       | 89.3% (N) | 0        | Im lặng
+[05m 50s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[05m 51s] | 🔊 NOISE/OTHER   | 9.9% (N) | 3380     | Tiếng ồn/Nói khác
+[05m 51s] | ⚡ DETECTED!    | 90.1%     | 6656     | BẮT ĐƯỢC LỆNH!
+[05m 52s] | 🔇 SILENCE       | 70.1% (N) | 0        | Im lặng
+[05m 52s] | 🔊 NOISE/OTHER   | 83.8% (N) | 960      | Tiếng ồn/Nói khác
+[05m 53s] | 🔇 SILENCE       | 73.6% (N) | 0        | Im lặng
+[05m 54s] | 🔇 SILENCE       | 93.7% (N) | 0        | Im lặng
+[05m 54s] | 🔇 SILENCE       | 82.3% (N) | 246      | Im lặng
+[05m 55s] | ⚡ DETECTED!    | 92.5%     | 2571     | BẮT ĐƯỢC LỆNH!
+[05m 56s] | 🔇 SILENCE       | 79.4% (N) | 0        | Im lặng
+[05m 56s] | 🔊 NOISE/OTHER   | 88.6% (N) | 638      | Tiếng ồn/Nói khác
+[05m 57s] | 🔊 NOISE/OTHER   | 22.9% (N) | 1026     | Tiếng ồn/Nói khác
+[05m 57s] | ⚡ DETECTED!    | 93.9%     | 0        | BẮT ĐƯỢC LỆNH!
+[05m 58s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[05m 59s] | 🔊 NOISE/OTHER   | 90.1% (N) | 4255     | Tiếng ồn/Nói khác
+[05m 59s] | 🔇 SILENCE       | 93.5% (N) | 0        | Im lặng
+[06m 00s] | 🔇 SILENCE       | 83.2% (N) | 0        | Im lặng
+[06m 00s] | 🔇 SILENCE       | 50.3% (N) | 44       | Im lặng
+[06m 01s] | ⚡ DETECTED!    | 90.1%     | 589      | BẮT ĐƯỢC LỆNH!
+[06m 02s] | 🔇 SILENCE       | 73.8% (N) | 0        | Im lặng
+[06m 02s] | 🔇 SILENCE       | 87.7% (N) | 0        | Im lặng
+[06m 03s] | 🔇 SILENCE       | 94.7% (N) | 69       | Im lặng
+[06m 03s] | 🔇 SILENCE       | 92.7% (N) | 0        | Im lặng
+[06m 04s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[06m 04s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[06m 05s] | 🔊 NOISE/OTHER   | 4.5% (N) | 1451     | Tiếng ồn/Nói khác
+[06m 05s] | ⚡ DETECTED!    | 97.5%     | 1343     | BẮT ĐƯỢC LỆNH!
+[06m 06s] | 🔇 SILENCE       | 90.7% (N) | 0        | Im lặng
+[06m 07s] | 🔇 SILENCE       | 4.6% (N) | 161      | Im lặng
+[06m 07s] | 🔇 SILENCE       | 30.1% (N) | 263      | Im lặng
+[06m 08s] | 🔇 SILENCE       | 85.1% (N) | 0        | Im lặng
+[06m 08s] | 🔇 SILENCE       | 88.3% (N) | 0        | Im lặng
+[06m 09s] | 🔊 NOISE/OTHER   | 87.4% (N) | 1859     | Tiếng ồn/Nói khác
+[06m 09s] | 🔇 SILENCE       | 90.4% (N) | 5        | Im lặng
+[06m 10s] | 🔇 SILENCE       | 78.1% (N) | 0        | Im lặng
+[06m 10s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[06m 11s] | 🔊 NOISE/OTHER   | 71.7% (N) | 1880     | Tiếng ồn/Nói khác
+[06m 11s] | 🔇 SILENCE       | 91.9% (N) | 16       | Im lặng
+[06m 12s] | 🔇 SILENCE       | 92.6% (N) | 0        | Im lặng
+[06m 12s] | 🔇 SILENCE       | 87.2% (N) | 0        | Im lặng
+[06m 13s] | 🔊 NOISE/OTHER   | 44.9% (N) | 1449     | Tiếng ồn/Nói khác
+[06m 13s] | 🔇 SILENCE       | 67.2% (N) | 9        | Im lặng
+[06m 14s] | 🔇 SILENCE       | 90.3% (N) | 0        | Im lặng
+[06m 14s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[06m 15s] | 🔊 NOISE/OTHER   | 37.3% (N) | 3268     | Tiếng ồn/Nói khác
+[06m 15s] | 🔇 SILENCE       | 88.1% (N) | 81       | Im lặng
+[06m 16s] | 🔇 SILENCE       | 81.6% (N) | 0        | Im lặng
+[06m 16s] | 🔇 SILENCE       | 89.0% (N) | 0        | Im lặng
+[06m 17s] | 🔇 SILENCE       | 43.0% (N) | 159      | Im lặng
+[06m 17s] | ⚡ DETECTED!    | 92.6%     | 3        | BẮT ĐƯỢC LỆNH!
+[06m 18s] | 🔇 SILENCE       | 87.7% (N) | 0        | Im lặng
+[06m 20s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[06m 20s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[06m 21s] | ⚡ DETECTED!    | 96.9%     | 4273     | BẮT ĐƯỢC LỆNH!
+[06m 22s] | 🔇 SILENCE       | 93.0% (N) | 0        | Im lặng
+[06m 22s] | 🔊 NOISE/OTHER   | 91.2% (N) | 6989     | Tiếng ồn/Nói khác
+[06m 23s] | 🔊 NOISE/OTHER   | 68.0% (N) | 733      | Tiếng ồn/Nói khác
+[06m 23s] | 🔇 SILENCE       | 17.6% (N) | 0        | Im lặng
+[06m 24s] | 🔇 SILENCE       | 92.1% (N) | 0        | Im lặng
+[06m 24s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[06m 25s] | 🔊 NOISE/OTHER   | 3.4% (N) | 2465     | Tiếng ồn/Nói khác
+[06m 25s] | ⚡ DETECTED!    | 91.7%     | 2315     | BẮT ĐƯỢC LỆNH!
+[06m 26s] | 🔇 SILENCE       | 90.0% (N) | 0        | Im lặng
+[06m 26s] | 🔇 SILENCE       | 4.7% (N) | 182      | Im lặng
+[06m 27s] | 🔊 NOISE/OTHER   | 68.6% (N) | 684      | Tiếng ồn/Nói khác
+[06m 27s] | 🔇 SILENCE       | 91.0% (N) | 0        | Im lặng
+[06m 28s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[06m 28s] | 🔇 SILENCE       | 14.4% (N) | 406      | Im lặng
+[06m 29s] | ⚡ DETECTED!    | 91.4%     | 62       | BẮT ĐƯỢC LỆNH!
+[06m 30s] | 🔇 SILENCE       | 69.6% (N) | 113      | Im lặng
+[06m 32s] | 🔇 SILENCE       | 75.1% (N) | 0        | Im lặng
+[06m 32s] | 🔊 NOISE/OTHER   | 51.0% (N) | 661      | Tiếng ồn/Nói khác
+[06m 33s] | ⚡ DETECTED!    | 93.0%     | 757      | BẮT ĐƯỢC LỆNH!
+[06m 34s] | 🔇 SILENCE       | 92.7% (N) | 0        | Im lặng
+[06m 34s] | 🔇 SILENCE       | 85.0% (N) | 2        | Im lặng
+[06m 35s] | 🔇 SILENCE       | 91.3% (N) | 339      | Im lặng
+[06m 35s] | 🔇 SILENCE       | 91.8% (N) | 0        | Im lặng
+[06m 36s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[06m 36s] | 🔇 SILENCE       | 83.0% (N) | 153      | Im lặng
+[06m 37s] | ⚡ DETECTED!    | 97.5%     | 1379     | BẮT ĐƯỢC LỆNH!
+[06m 38s] | 🔇 SILENCE       | 85.7% (N) | 0        | Im lặng
+[06m 38s] | 🔇 SILENCE       | 31.8% (N) | 17       | Im lặng
+[06m 39s] | 🔇 SILENCE       | 90.4% (N) | 180      | Im lặng
+[06m 39s] | 🔇 SILENCE       | 90.4% (N) | 0        | Im lặng
+[06m 40s] | 🔇 SILENCE       | 84.8% (N) | 0        | Im lặng
+[06m 40s] | 🔊 NOISE/OTHER   | 35.6% (N) | 1065     | Tiếng ồn/Nói khác
+[06m 41s] | 🔇 SILENCE       | 78.1% (N) | 8        | Im lặng
+[06m 41s] | 🔇 SILENCE       | 92.4% (N) | 0        | Im lặng
+[06m 42s] | 🔇 SILENCE       | 90.2% (N) | 0        | Im lặng
+[06m 42s] | 🔊 NOISE/OTHER   | 17.2% (N) | 1405     | Tiếng ồn/Nói khác
+[06m 43s] | 🔇 SILENCE       | 85.4% (N) | 0        | Im lặng
+[06m 43s] | 🔇 SILENCE       | 84.8% (N) | 0        | Im lặng
+[06m 44s] | 🔊 NOISE/OTHER   | 3.7% (N) | 2391     | Tiếng ồn/Nói khác
+[06m 44s] | ⚡ DETECTED!    | 92.7%     | 7746     | BẮT ĐƯỢC LỆNH!
+[06m 45s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[06m 46s] | 🔇 SILENCE       | 18.7% (N) | 381      | Im lặng
+[06m 47s] | 🔇 SILENCE       | 89.1% (N) | 0        | Im lặng
+[06m 47s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[06m 48s] | 🔊 NOISE/OTHER   | 72.6% (N) | 1476     | Tiếng ồn/Nói khác
+[06m 48s] | 🔇 SILENCE       | 89.6% (N) | 3        | Im lặng
+[06m 49s] | 🔇 SILENCE       | 85.8% (N) | 0        | Im lặng
+[06m 49s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[06m 50s] | 🔊 NOISE/OTHER   | 33.8% (N) | 6968     | Tiếng ồn/Nói khác
+[06m 50s] | 🔇 SILENCE       | 25.6% (N) | 209      | Im lặng
+[06m 51s] | 🔇 SILENCE       | 75.2% (N) | 0        | Im lặng
+[06m 51s] | 🔇 SILENCE       | 87.4% (N) | 0        | Im lặng
+[06m 52s] | 🔇 SILENCE       | 79.9% (N) | 0        | Im lặng
+[06m 52s] | 🔊 NOISE/OTHER   | 87.4% (N) | 1420     | Tiếng ồn/Nói khác
+[06m 53s] | 🔇 SILENCE       | 84.7% (N) | 0        | Im lặng
+[06m 53s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[06m 54s] | 🔊 NOISE/OTHER   | 34.7% (N) | 1152     | Tiếng ồn/Nói khác
+[06m 54s] | ⚡ DETECTED!    | 92.6%     | 142      | BẮT ĐƯỢC LỆNH!
+[06m 55s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[06m 55s] | 🔇 SILENCE       | 41.2% (N) | 101      | Im lặng
+[06m 56s] | 🔇 SILENCE       | 36.3% (N) | 0        | Im lặng
+[06m 57s] | 🔇 SILENCE       | 90.0% (N) | 0        | Im lặng
+[06m 57s] | 🔊 NOISE/OTHER   | 42.6% (N) | 2238     | Tiếng ồn/Nói khác
+[06m 58s] | ⚡ DETECTED!    | 95.0%     | 197      | BẮT ĐƯỢC LỆNH!
+[06m 59s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[06m 59s] | 🔊 NOISE/OTHER   | 50.9% (N) | 1553     | Tiếng ồn/Nói khác
+[07m 00s] | 🔇 SILENCE       | 55.2% (N) | 0        | Im lặng
+[07m 01s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[07m 01s] | 🔇 SILENCE       | 54.2% (N) | 118      | Im lặng
+[07m 02s] | ⚡ DETECTED!    | 91.0%     | 165      | BẮT ĐƯỢC LỆNH!
+[07m 03s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[07m 03s] | 🔇 SILENCE       | 86.5% (N) | 41       | Im lặng
+[07m 04s] | 🔊 NOISE/OTHER   | 6.6% (N) | 4361     | Tiếng ồn/Nói khác
+[07m 04s] | ⚡ DETECTED!    | 95.5%     | 0        | BẮT ĐƯỢC LỆNH!
+[07m 05s] | 🔊 NOISE/OTHER   | 57.1% (N) | 548      | Tiếng ồn/Nói khác
+[07m 06s] | 🔇 SILENCE       | 19.5% (N) | 0        | Im lặng
+[07m 07s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[07m 07s] | 🔊 NOISE/OTHER   | 91.5% (N) | 1701     | Tiếng ồn/Nói khác
+[07m 08s] | 🔇 SILENCE       | 91.1% (N) | 37       | Im lặng
+[07m 08s] | 🔇 SILENCE       | 82.7% (N) | 0        | Im lặng
+[07m 09s] | 🔇 SILENCE       | 90.4% (N) | 0        | Im lặng
+[07m 09s] | 🔇 SILENCE       | 55.7% (N) | 44       | Im lặng
+[07m 10s] | 🔇 SILENCE       | 56.8% (N) | 65       | Im lặng
+[07m 10s] | 🔇 SILENCE       | 93.1% (N) | 0        | Im lặng
+[07m 11s] | 🔇 SILENCE       | 91.9% (N) | 0        | Im lặng
+[07m 11s] | 🔇 SILENCE       | 45.1% (N) | 52       | Im lặng
+[07m 12s] | ⚡ DETECTED!    | 96.3%     | 884      | BẮT ĐƯỢC LỆNH!
+[07m 13s] | 🔇 SILENCE       | 88.6% (N) | 0        | Im lặng
+[07m 14s] | 🔇 SILENCE       | 21.0% (N) | 145      | Im lặng
+[07m 15s] | 🔇 SILENCE       | 89.1% (N) | 0        | Im lặng
+[07m 16s] | 🔊 NOISE/OTHER   | 20.3% (N) | 4215     | Tiếng ồn/Nói khác
+[07m 16s] | ⚡ DETECTED!    | 91.9%     | 922      | BẮT ĐƯỢC LỆNH!
+[07m 17s] | 🔇 SILENCE       | 87.8% (N) | 0        | Im lặng
+[07m 17s] | 🔇 SILENCE       | 86.1% (N) | 384      | Im lặng
+[07m 18s] | 🔇 SILENCE       | 79.1% (N) | 0        | Im lặng
+[07m 19s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[07m 19s] | 🔇 SILENCE       | 83.7% (N) | 215      | Im lặng
+[07m 20s] | ⚡ DETECTED!    | 93.7%     | 4751     | BẮT ĐƯỢC LỆNH!
+[07m 21s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[07m 21s] | 🔇 SILENCE       | 45.6% (N) | 184      | Im lặng
+[07m 22s] | 🔇 SILENCE       | 94.6% (N) | 0        | Im lặng
+[07m 23s] | 🔇 SILENCE       | 86.4% (N) | 0        | Im lặng
+[07m 23s] | 🔊 NOISE/OTHER   | 32.6% (N) | 764      | Tiếng ồn/Nói khác
+[07m 24s] | ⚡ DETECTED!    | 94.5%     | 1908     | BẮT ĐƯỢC LỆNH!
+[07m 25s] | 🔇 SILENCE       | 93.2% (N) | 0        | Im lặng
+[07m 25s] | 🔇 SILENCE       | 87.5% (N) | 16       | Im lặng
+[07m 26s] | ⚡ DETECTED!    | 91.7%     | 0        | BẮT ĐƯỢC LỆNH!
+[07m 27s] | 🔇 SILENCE       | 75.3% (N) | 3        | Im lặng
+[07m 28s] | 🔊 NOISE/OTHER   | 87.7% (N) | 4296     | Tiếng ồn/Nói khác
+[07m 29s] | 🔇 SILENCE       | 70.2% (N) | 0        | Im lặng
+[07m 29s] | 🔇 SILENCE       | 66.1% (N) | 458      | Im lặng
+[07m 30s] | ⚡ DETECTED!    | 91.6%     | 445      | BẮT ĐƯỢC LỆNH!
+[07m 31s] | 🔇 SILENCE       | 92.7% (N) | 0        | Im lặng
+[07m 31s] | 🔇 SILENCE       | 87.9% (N) | 129      | Im lặng
+[07m 32s] | 🔊 NOISE/OTHER   | 9.3% (N) | 3907     | Tiếng ồn/Nói khác
+[07m 32s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[07m 33s] | 🔇 SILENCE       | 92.1% (N) | 0        | Im lặng
+[07m 33s] | 🔇 SILENCE       | 87.1% (N) | 1        | Im lặng
+[07m 34s] | 🔇 SILENCE       | 44.5% (N) | 33       | Im lặng
+[07m 34s] | 🔇 SILENCE       | 85.9% (N) | 0        | Im lặng
+[07m 35s] | 🔇 SILENCE       | 87.2% (N) | 0        | Im lặng
+[07m 35s] | 🔇 SILENCE       | 85.1% (N) | 14       | Im lặng
+[07m 36s] | 🔇 SILENCE       | 49.3% (N) | 133      | Im lặng
+[07m 36s] | 🔇 SILENCE       | 90.2% (N) | 0        | Im lặng
+[07m 37s] | 🔇 SILENCE       | 88.3% (N) | 0        | Im lặng
+[07m 37s] | 🔇 SILENCE       | 79.7% (N) | 311      | Im lặng
+[07m 38s] | ⚡ DETECTED!    | 92.9%     | 4062     | BẮT ĐƯỢC LỆNH!
+[07m 39s] | 🔇 SILENCE       | 84.1% (N) | 0        | Im lặng
+[07m 39s] | 🔇 SILENCE       | 85.3% (N) | 1        | Im lặng
+[07m 40s] | 🔊 NOISE/OTHER   | 90.5% (N) | 558      | Tiếng ồn/Nói khác
+[07m 40s] | 🔇 SILENCE       | 90.3% (N) | 0        | Im lặng
+[07m 41s] | 🔇 SILENCE       | 85.2% (N) | 0        | Im lặng
+[07m 41s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[07m 42s] | 🔇 SILENCE       | 32.0% (N) | 328      | Im lặng
+[07m 42s] | 🔇 SILENCE       | 93.1% (N) | 0        | Im lặng
+[07m 43s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[07m 43s] | 🔇 SILENCE       | 82.9% (N) | 372      | Im lặng
+[07m 44s] | ⚡ DETECTED!    | 94.4%     | 2794     | BẮT ĐƯỢC LỆNH!
+[07m 45s] | 🔇 SILENCE       | 83.0% (N) | 0        | Im lặng
+[07m 45s] | 🔇 SILENCE       | 87.7% (N) | 355      | Im lặng
+[07m 46s] | 🔇 SILENCE       | 83.8% (N) | 0        | Im lặng
+[07m 47s] | 🔇 SILENCE       | 92.6% (N) | 0        | Im lặng
+[07m 47s] | 🔇 SILENCE       | 50.4% (N) | 282      | Im lặng
+[07m 48s] | 🔇 SILENCE       | 85.3% (N) | 0        | Im lặng
+[07m 49s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[07m 49s] | 🔇 SILENCE       | 61.6% (N) | 30       | Im lặng
+[07m 50s] | ⚡ DETECTED!    | 91.0%     | 9        | BẮT ĐƯỢC LỆNH!
+[07m 51s] | 🔇 SILENCE       | 80.0% (N) | 0        | Im lặng
+[07m 51s] | 🔇 SILENCE       | 55.4% (N) | 179      | Im lặng
+[07m 52s] | 🔇 SILENCE       | 49.7% (N) | 0        | Im lặng
+[07m 53s] | 🔇 SILENCE       | 91.8% (N) | 0        | Im lặng
+[07m 53s] | 🔊 NOISE/OTHER   | 85.0% (N) | 955      | Tiếng ồn/Nói khác
+[07m 54s] | ⚡ DETECTED!    | 90.1%     | 8845     | BẮT ĐƯỢC LỆNH!
+[07m 55s] | 🔇 SILENCE       | 90.3% (N) | 0        | Im lặng
+[07m 55s] | 🔇 SILENCE       | 64.5% (N) | 27       | Im lặng
+[07m 56s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[07m 57s] | 🔇 SILENCE       | 90.7% (N) | 0        | Im lặng
+[07m 57s] | ⚡ DETECTED!    | 90.8%     | 44       | BẮT ĐƯỢC LỆNH!
+[07m 59s] | 🔇 SILENCE       | 72.3% (N) | 0        | Im lặng
+[07m 59s] | 🔇 SILENCE       | 87.3% (N) | 147      | Im lặng
+[08m 00s] | 🔇 SILENCE       | 84.9% (N) | 49       | Im lặng
+[08m 01s] | 🔇 SILENCE       | 86.6% (N) | 0        | Im lặng
+[08m 01s] | 🔇 SILENCE       | 90.7% (N) | 2        | Im lặng
+[08m 02s] | 🔊 NOISE/OTHER   | 91.0% (N) | 1531     | Tiếng ồn/Nói khác
+[08m 02s] | 🔇 SILENCE       | 86.6% (N) | 178      | Im lặng
+[08m 03s] | 🔇 SILENCE       | 91.1% (N) | 0        | Im lặng
+[08m 03s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[08m 04s] | 🔊 NOISE/OTHER   | 24.4% (N) | 634      | Tiếng ồn/Nói khác
+[08m 04s] | ⚡ DETECTED!    | 96.1%     | 179      | BẮT ĐƯỢC LỆNH!
+[08m 05s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[08m 05s] | 🔊 NOISE/OTHER   | 16.0% (N) | 1035     | Tiếng ồn/Nói khác
+[08m 06s] | 🔇 SILENCE       | 86.9% (N) | 0        | Im lặng
+[08m 07s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[08m 08s] | ⚡ DETECTED!    | 93.5%     | 345      | BẮT ĐƯỢC LỆNH!
+[08m 09s] | 🔇 SILENCE       | 80.9% (N) | 0        | Im lặng
+[08m 09s] | 🔊 NOISE/OTHER   | 90.6% (N) | 989      | Tiếng ồn/Nói khác
+[08m 10s] | 🔇 SILENCE       | 88.2% (N) | 6        | Im lặng
+[08m 10s] | 🔇 SILENCE       | 74.4% (N) | 0        | Im lặng
+[08m 11s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[08m 11s] | 🔇 SILENCE       | 78.5% (N) | 9        | Im lặng
+[08m 12s] | 🔊 NOISE/OTHER   | 6.6% (N) | 2041     | Tiếng ồn/Nói khác
+[08m 12s] | ⚡ DETECTED!    | 90.1%     | 1626     | BẮT ĐƯỢC LỆNH!
+[08m 13s] | 🔇 SILENCE       | 87.0% (N) | 0        | Im lặng
+[08m 13s] | 🔇 SILENCE       | 7.6% (N) | 304      | Im lặng
+[08m 14s] | 🔇 SILENCE       | 21.6% (N) | 374      | Im lặng
+[08m 14s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[08m 15s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[08m 15s] | 🔇 SILENCE       | 81.0% (N) | 0        | Im lặng
+[08m 16s] | 🔇 SILENCE       | 91.6% (N) | 6        | Im lặng
+[08m 16s] | 🔇 SILENCE       | 85.7% (N) | 0        | Im lặng
+[08m 17s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[08m 17s] | 🔊 NOISE/OTHER   | 8.0% (N) | 4189     | Tiếng ồn/Nói khác
+[08m 18s] | ⚡ DETECTED!    | 96.0%     | 3283     | BẮT ĐƯỢC LỆNH!
+[08m 19s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[08m 19s] | 🔇 SILENCE       | 54.8% (N) | 252      | Im lặng
+[08m 20s] | 🔇 SILENCE       | 94.3% (N) | 0        | Im lặng
+[08m 21s] | 🔇 SILENCE       | 78.7% (N) | 0        | Im lặng
+[08m 21s] | 🔊 NOISE/OTHER   | 86.8% (N) | 962      | Tiếng ồn/Nói khác
+[08m 22s] | 🔇 SILENCE       | 86.9% (N) | 0        | Im lặng
+[08m 23s] | 🔇 SILENCE       | 92.6% (N) | 0        | Im lặng
+[08m 23s] | 🔊 NOISE/OTHER   | 84.7% (N) | 1965     | Tiếng ồn/Nói khác
+[08m 24s] | ⚡ DETECTED!    | 91.9%     | 452      | BẮT ĐƯỢC LỆNH!
+[08m 25s] | 🔇 SILENCE       | 86.1% (N) | 0        | Im lặng
+[08m 25s] | 🔇 SILENCE       | 86.9% (N) | 355      | Im lặng
+[08m 26s] | 🔇 SILENCE       | 82.3% (N) | 12       | Im lặng
+[08m 26s] | 🔇 SILENCE       | 82.7% (N) | 0        | Im lặng
+[08m 27s] | 🔇 SILENCE       | 82.7% (N) | 0        | Im lặng
+[08m 27s] | 🔇 SILENCE       | 68.9% (N) | 303      | Im lặng
+[08m 28s] | 🔇 SILENCE       | 70.7% (N) | 201      | Im lặng
+[08m 28s] | 🔇 SILENCE       | 78.9% (N) | 0        | Im lặng
+[08m 29s] | 🔇 SILENCE       | 91.0% (N) | 0        | Im lặng
+[08m 29s] | 🔇 SILENCE       | 74.4% (N) | 23       | Im lặng
+[08m 30s] | 🔊 NOISE/OTHER   | 76.2% (N) | 2016     | Tiếng ồn/Nói khác
+[08m 30s] | 🔇 SILENCE       | 94.7% (N) | 0        | Im lặng
+[08m 31s] | 🔇 SILENCE       | 73.8% (N) | 0        | Im lặng
+[08m 31s] | 🔊 NOISE/OTHER   | 49.3% (N) | 1875     | Tiếng ồn/Nói khác
+[08m 32s] | ⚡ DETECTED!    | 96.6%     | 3463     | BẮT ĐƯỢC LỆNH!
+[08m 33s] | 🔇 SILENCE       | 84.7% (N) | 0        | Im lặng
+[08m 33s] | 🔇 SILENCE       | 80.5% (N) | 20       | Im lặng
+[08m 34s] | 🔊 NOISE/OTHER   | 54.4% (N) | 581      | Tiếng ồn/Nói khác
+[08m 34s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[08m 35s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[08m 35s] | 🔊 NOISE/OTHER   | 87.6% (N) | 13054    | Tiếng ồn/Nói khác
+[08m 36s] | 🔇 SILENCE       | 85.2% (N) | 0        | Im lặng
+[08m 36s] | 🔇 SILENCE       | 61.7% (N) | 0        | Im lặng
+[08m 37s] | 🔊 NOISE/OTHER   | 79.6% (N) | 564      | Tiếng ồn/Nói khác
+[08m 37s] | ⚡ DETECTED!    | 93.2%     | 6        | BẮT ĐƯỢC LỆNH!
+[08m 38s] | 🔇 SILENCE       | 80.5% (N) | 0        | Im lặng
+[08m 39s] | 🔊 NOISE/OTHER   | 88.2% (N) | 2541     | Tiếng ồn/Nói khác
+[08m 40s] | 🔇 SILENCE       | 75.8% (N) | 0        | Im lặng
+[08m 40s] | 🔇 SILENCE       | 91.9% (N) | 0        | Im lặng
+[08m 41s] | 🔊 NOISE/OTHER   | 27.8% (N) | 1356     | Tiếng ồn/Nói khác
+[08m 41s] | 🔇 SILENCE       | 44.2% (N) | 291      | Im lặng
+[08m 42s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[08m 42s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[08m 43s] | 🔇 SILENCE       | 78.4% (N) | 0        | Im lặng
+[08m 43s] | 🔊 NOISE/OTHER   | 62.4% (N) | 3974     | Tiếng ồn/Nói khác
+[08m 44s] | ⚡ DETECTED!    | 96.9%     | 0        | BẮT ĐƯỢC LỆNH!
+[08m 45s] | 🔊 NOISE/OTHER   | 12.2% (N) | 8104     | Tiếng ồn/Nói khác
+[08m 46s] | 🔇 SILENCE       | 74.4% (N) | 0        | Im lặng
+[08m 47s] | 🔇 SILENCE       | 7.0% (N) | 37       | Im lặng
+[08m 47s] | ⚡ DETECTED!    | 94.3%     | 663      | BẮT ĐƯỢC LỆNH!
+[08m 48s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[08m 49s] | 🔇 SILENCE       | 75.0% (N) | 13       | Im lặng
+[08m 50s] | 🔇 SILENCE       | 61.8% (N) | 0        | Im lặng
+[08m 50s] | 🔇 SILENCE       | 82.0% (N) | 0        | Im lặng
+[08m 51s] | 🔇 SILENCE       | 82.6% (N) | 20       | Im lặng
+[08m 51s] | 🔊 NOISE/OTHER   | 84.9% (N) | 3924     | Tiếng ồn/Nói khác
+[08m 52s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[08m 52s] | 🔇 SILENCE       | 75.9% (N) | 0        | Im lặng
+[08m 53s] | 🔇 SILENCE       | 72.4% (N) | 304      | Im lặng
+[08m 54s] | 🔇 SILENCE       | 62.9% (N) | 0        | Im lặng
+[08m 54s] | 🔇 SILENCE       | 79.0% (N) | 0        | Im lặng
+[08m 55s] | 🔊 NOISE/OTHER   | 84.5% (N) | 1223     | Tiếng ồn/Nói khác
+[08m 55s] | ⚡ DETECTED!    | 94.3%     | 1370     | BẮT ĐƯỢC LỆNH!
+[08m 56s] | 🔇 SILENCE       | 89.7% (N) | 0        | Im lặng
+[08m 57s] | 🔇 SILENCE       | 82.9% (N) | 3        | Im lặng
+[08m 58s] | 🔇 SILENCE       | 83.9% (N) | 0        | Im lặng
+[08m 59s] | 🔇 SILENCE       | 86.6% (N) | 346      | Im lặng
+[08m 59s] | ⚡ DETECTED!    | 94.6%     | 1828     | BẮT ĐƯỢC LỆNH!
+[09m 00s] | 🔇 SILENCE       | 88.7% (N) | 15       | Im lặng
+[09m 01s] | 🔇 SILENCE       | 76.0% (N) | 0        | Im lặng
+[09m 02s] | 🔇 SILENCE       | 64.2% (N) | 0        | Im lặng
+[09m 02s] | 🔇 SILENCE       | 76.1% (N) | 44       | Im lặng
+[09m 02s] | ⚡ DETECTED!    | 94.7%     | 369      | BẮT ĐƯỢC LỆNH!
+[09m 04s] | 🔇 SILENCE       | 68.6% (N) | 0        | Im lặng
+[09m 04s] | 🔇 SILENCE       | 76.2% (N) | 2        | Im lặng
+[09m 05s] | 🔊 NOISE/OTHER   | 40.7% (N) | 8545     | Tiếng ồn/Nói khác
+[09m 05s] | ⚡ DETECTED!    | 98.7%     | 0        | BẮT ĐƯỢC LỆNH!
+[09m 06s] | 🔊 NOISE/OTHER   | 93.2% (N) | 3090     | Tiếng ồn/Nói khác
+[09m 07s] | 🔇 SILENCE       | 91.5% (N) | 260      | Im lặng
+[09m 07s] | 🔇 SILENCE       | 72.8% (N) | 0        | Im lặng
+[09m 08s] | 🔇 SILENCE       | 91.0% (N) | 0        | Im lặng
+[09m 08s] | 🔇 SILENCE       | 88.6% (N) | 406      | Im lặng
+[09m 09s] | 🔊 NOISE/OTHER   | 89.7% (N) | 2496     | Tiếng ồn/Nói khác
+[09m 09s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[09m 10s] | 🔇 SILENCE       | 82.2% (N) | 0        | Im lặng
+[09m 10s] | 🔊 NOISE/OTHER   | 85.4% (N) | 4542     | Tiếng ồn/Nói khác
+[09m 11s] | 🔊 NOISE/OTHER   | 83.8% (N) | 843      | Tiếng ồn/Nói khác
+[09m 11s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[09m 12s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[09m 12s] | 🔇 SILENCE       | 25.3% (N) | 83       | Im lặng
+[09m 12s] | ⚡ DETECTED!    | 94.7%     | 1093     | BẮT ĐƯỢC LỆNH!
+[09m 14s] | 🔇 SILENCE       | 69.9% (N) | 0        | Im lặng
+[09m 14s] | 🔇 SILENCE       | 77.0% (N) | 2        | Im lặng
+[09m 15s] | 🔇 SILENCE       | 25.0% (N) | 147      | Im lặng
+[09m 15s] | 🔇 SILENCE       | 84.5% (N) | 0        | Im lặng
+[09m 16s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[09m 16s] | 🔊 NOISE/OTHER   | 79.6% (N) | 2987     | Tiếng ồn/Nói khác
+[09m 17s] | 🔊 NOISE/OTHER   | 80.1% (N) | 772      | Tiếng ồn/Nói khác
+[09m 17s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[09m 18s] | 🔇 SILENCE       | 84.7% (N) | 0        | Im lặng
+[09m 18s] | 🔇 SILENCE       | 78.9% (N) | 139      | Im lặng
+[09m 19s] | 🔇 SILENCE       | 84.9% (N) | 493      | Im lặng
+[09m 19s] | 🔇 SILENCE       | 80.5% (N) | 0        | Im lặng
+[09m 20s] | 🔇 SILENCE       | 79.8% (N) | 0        | Im lặng
+[09m 20s] | 🔇 SILENCE       | 75.7% (N) | 20       | Im lặng
+[09m 21s] | 🔊 NOISE/OTHER   | 90.1% (N) | 1997     | Tiếng ồn/Nói khác
+[09m 21s] | 🔇 SILENCE       | 93.7% (N) | 0        | Im lặng
+[09m 22s] | 🔇 SILENCE       | 81.3% (N) | 0        | Im lặng
+[09m 22s] | 🔇 SILENCE       | 81.5% (N) | 3        | Im lặng
+[09m 23s] | 🔇 SILENCE       | 38.1% (N) | 421      | Im lặng
+[09m 23s] | ⚡ DETECTED!    | 90.8%     | 108      | BẮT ĐƯỢC LỆNH!
+[09m 24s] | 🔇 SILENCE       | 86.6% (N) | 204      | Im lặng
+[09m 25s] | 🔇 SILENCE       | 77.5% (N) | 0        | Im lặng
+[09m 26s] | 🔇 SILENCE       | 87.6% (N) | 1        | Im lặng
+[09m 26s] | 🔊 NOISE/OTHER   | 91.0% (N) | 4930     | Tiếng ồn/Nói khác
+[09m 27s] | 🔇 SILENCE       | 88.9% (N) | 14       | Im lặng
+[09m 27s] | 🔇 SILENCE       | 79.8% (N) | 0        | Im lặng
+[09m 28s] | 🔇 SILENCE       | 89.7% (N) | 5        | Im lặng
+[09m 29s] | ⚡ DETECTED!    | 95.2%     | 138      | BẮT ĐƯỢC LỆNH!
+[09m 30s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[09m 30s] | 🔊 NOISE/OTHER   | 53.9% (N) | 2939     | Tiếng ồn/Nói khác
+[09m 31s] | 🔇 SILENCE       | 82.5% (N) | 14       | Im lặng
+[09m 31s] | 🔇 SILENCE       | 88.9% (N) | 0        | Im lặng
+[09m 32s] | 🔇 SILENCE       | 87.2% (N) | 0        | Im lặng
+[09m 32s] | 🔇 SILENCE       | 80.8% (N) | 312      | Im lặng
+[09m 33s] | ⚡ DETECTED!    | 93.0%     | 2132     | BẮT ĐƯỢC LỆNH!
+[09m 34s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[09m 34s] | 🔇 SILENCE       | 57.8% (N) | 4        | Im lặng
+[09m 35s] | 🔊 NOISE/OTHER   | 90.5% (N) | 3407     | Tiếng ồn/Nói khác
+[09m 35s] | 🔇 SILENCE       | 90.2% (N) | 0        | Im lặng
+[09m 36s] | 🔇 SILENCE       | 83.6% (N) | 0        | Im lặng
+[09m 36s] | 🔇 SILENCE       | 76.8% (N) | 462      | Im lặng
+[09m 37s] | 🔊 NOISE/OTHER   | 47.1% (N) | 4472     | Tiếng ồn/Nói khác
+[09m 37s] | 🔇 SILENCE       | 87.6% (N) | 0        | Im lặng
+[09m 38s] | 🔇 SILENCE       | 82.5% (N) | 0        | Im lặng
+[09m 38s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[09m 39s] | 🔇 SILENCE       | 13.4% (N) | 12       | Im lặng
+[09m 39s] | 🔇 SILENCE       | 92.7% (N) | 0        | Im lặng
+[09m 40s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[09m 40s] | 🔇 SILENCE       | 44.9% (N) | 4        | Im lặng
+[09m 41s] | 🔊 NOISE/OTHER   | 5.7% (N) | 1826     | Tiếng ồn/Nói khác
+[09m 41s] | ⚡ DETECTED!    | 95.4%     | 1334     | BẮT ĐƯỢC LỆNH!
+[09m 42s] | 🔇 SILENCE       | 88.8% (N) | 56       | Im lặng
+[09m 42s] | 🔊 NOISE/OTHER   | 64.6% (N) | 1088     | Tiếng ồn/Nói khác
+[09m 43s] | 🔇 SILENCE       | 88.9% (N) | 2        | Im lặng
+[09m 43s] | 🔇 SILENCE       | 92.1% (N) | 0        | Im lặng
+[09m 44s] | 🔇 SILENCE       | 85.5% (N) | 10       | Im lặng
+[09m 44s] | 🔊 NOISE/OTHER   | 91.5% (N) | 1323     | Tiếng ồn/Nói khác
+[09m 45s] | 🔇 SILENCE       | 91.7% (N) | 2        | Im lặng
+[09m 45s] | 🔇 SILENCE       | 89.5% (N) | 0        | Im lặng
+[09m 46s] | 🔇 SILENCE       | 87.4% (N) | 17       | Im lặng
+[09m 46s] | ⚡ DETECTED!    | 95.0%     | 514      | BẮT ĐƯỢC LỆNH!
+[09m 48s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[09m 48s] | 🔇 SILENCE       | 89.8% (N) | 6        | Im lặng
+[09m 49s] | 🔇 SILENCE       | 28.2% (N) | 401      | Im lặng
+[09m 49s] | ⚡ DETECTED!    | 96.5%     | 0        | BẮT ĐƯỢC LỆNH!
+[09m 50s] | 🔇 SILENCE       | 84.8% (N) | 188      | Im lặng
+[09m 51s] | 🔊 NOISE/OTHER   | 72.0% (N) | 1120     | Tiếng ồn/Nói khác
+[09m 51s] | 🔇 SILENCE       | 85.0% (N) | 0        | Im lặng
+[09m 52s] | 🔇 SILENCE       | 87.1% (N) | 0        | Im lặng
+[09m 52s] | 🔇 SILENCE       | 22.3% (N) | 206      | Im lặng
+[09m 52s] | ⚡ DETECTED!    | 90.2%     | 178      | BẮT ĐƯỢC LỆNH!
+[09m 53s] | 🔇 SILENCE       | 82.4% (N) | 0        | Im lặng
+[09m 54s] | 🔇 SILENCE       | 88.1% (N) | 27       | Im lặng
+[09m 54s] | 🔊 NOISE/OTHER   | 90.0% (N) | 3576     | Tiếng ồn/Nói khác
+[09m 55s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[09m 55s] | 🔇 SILENCE       | 75.9% (N) | 0        | Im lặng
+[09m 56s] | 🔇 SILENCE       | 87.2% (N) | 32       | Im lặng
+[09m 56s] | ⚡ DETECTED!    | 97.2%     | 297      | BẮT ĐƯỢC LỆNH!
+[09m 58s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[09m 58s] | 🔊 NOISE/OTHER   | 80.8% (N) | 644      | Tiếng ồn/Nói khác
+[09m 59s] | 🔇 SILENCE       | 75.2% (N) | 0        | Im lặng
+[10m 00s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[10m 00s] | 🔇 SILENCE       | 83.0% (N) | 80       | Im lặng
+[10m 01s] | 🔊 NOISE/OTHER   | 90.7% (N) | 3064     | Tiếng ồn/Nói khác
+[10m 01s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[10m 02s] | 🔇 SILENCE       | 60.6% (N) | 0        | Im lặng
+[10m 02s] | 🔊 NOISE/OTHER   | 50.4% (N) | 1082     | Tiếng ồn/Nói khác
+[10m 02s] | ⚡ DETECTED!    | 95.9%     | 3533     | BẮT ĐƯỢC LỆNH!
+[10m 04s] | 🔇 SILENCE       | 91.1% (N) | 0        | Im lặng
+[10m 04s] | 🔇 SILENCE       | 75.3% (N) | 14       | Im lặng
+[10m 05s] | 🔇 SILENCE       | 11.5% (N) | 107      | Im lặng
+[10m 05s] | 🔇 SILENCE       | 92.0% (N) | 0        | Im lặng
+[10m 06s] | 🔇 SILENCE       | 88.2% (N) | 0        | Im lặng
+[10m 06s] | 🔇 SILENCE       | 88.4% (N) | 7        | Im lặng
+[10m 07s] | 🔇 SILENCE       | 87.5% (N) | 5        | Im lặng
+[10m 07s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[10m 08s] | 🔇 SILENCE       | 86.6% (N) | 0        | Im lặng
+[10m 08s] | 🔇 SILENCE       | 81.6% (N) | 7        | Im lặng
+[10m 09s] | 🔇 SILENCE       | 89.7% (N) | 77       | Im lặng
+[10m 09s] | 🔇 SILENCE       | 86.3% (N) | 0        | Im lặng
+[10m 10s] | 🔇 SILENCE       | 82.3% (N) | 0        | Im lặng
+[10m 10s] | 🔇 SILENCE       | 76.2% (N) | 73       | Im lặng
+[10m 11s] | 🔊 NOISE/OTHER   | 28.9% (N) | 925      | Tiếng ồn/Nói khác
+[10m 11s] | 🔇 SILENCE       | 62.2% (N) | 0        | Im lặng
+[10m 12s] | 🔇 SILENCE       | 87.2% (N) | 0        | Im lặng
+[10m 12s] | 🔇 SILENCE       | 79.5% (N) | 441      | Im lặng
+[10m 12s] | ⚡ DETECTED!    | 95.7%     | 2702     | BẮT ĐƯỢC LỆNH!
+[10m 14s] | 🔇 SILENCE       | 90.0% (N) | 0        | Im lặng
+[10m 14s] | 🔊 NOISE/OTHER   | 86.1% (N) | 5004     | Tiếng ồn/Nói khác
+[10m 15s] | 🔇 SILENCE       | 34.6% (N) | 0        | Im lặng
+[10m 16s] | 🔇 SILENCE       | 93.6% (N) | 0        | Im lặng
+[10m 16s] | 🔇 SILENCE       | 71.9% (N) | 274      | Im lặng
+[10m 16s] | ⚡ DETECTED!    | 90.2%     | 778      | BẮT ĐƯỢC LỆNH!
+[10m 17s] | 🔇 SILENCE       | 89.9% (N) | 0        | Im lặng
+[10m 18s] | 🔇 SILENCE       | 87.5% (N) | 7        | Im lặng
+[10m 19s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[10m 20s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[10m 20s] | 🔊 NOISE/OTHER   | 92.4% (N) | 4153     | Tiếng ồn/Nói khác
+[10m 21s] | 🔇 SILENCE       | 92.4% (N) | 1        | Im lặng
+[10m 21s] | 🔇 SILENCE       | 71.8% (N) | 0        | Im lặng
+[10m 22s] | 🔇 SILENCE       | 86.5% (N) | 115      | Im lặng
+[10m 22s] | ⚡ DETECTED!    | 96.5%     | 2998     | BẮT ĐƯỢC LỆNH!
+[10m 24s] | 🔇 SILENCE       | 83.7% (N) | 0        | Im lặng
+[10m 24s] | 🔇 SILENCE       | 86.9% (N) | 256      | Im lặng
+[10m 25s] | 🔇 SILENCE       | 77.6% (N) | 0        | Im lặng
+[10m 26s] | 🔇 SILENCE       | 87.4% (N) | 0        | Im lặng
+[10m 26s] | 🔇 SILENCE       | 78.6% (N) | 3        | Im lặng
+[10m 27s] | 🔊 NOISE/OTHER   | 87.7% (N) | 9378     | Tiếng ồn/Nói khác
+[10m 27s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[10m 28s] | 🔇 SILENCE       | 76.7% (N) | 0        | Im lặng
+[10m 28s] | 🔇 SILENCE       | 72.9% (N) | 118      | Im lặng
+[10m 28s] | ⚡ DETECTED!    | 96.5%     | 1422     | BẮT ĐƯỢC LỆNH!
+[10m 30s] | 🔇 SILENCE       | 91.9% (N) | 0        | Im lặng
+[10m 30s] | 🔊 NOISE/OTHER   | 41.8% (N) | 1107     | Tiếng ồn/Nói khác
+[10m 31s] | ⚡ DETECTED!    | 93.4%     | 0        | BẮT ĐƯỢC LỆNH!
+[10m 32s] | 🔊 NOISE/OTHER   | 90.9% (N) | 1347     | Tiếng ồn/Nói khác
+[10m 33s] | 🔇 SILENCE       | 86.0% (N) | 0        | Im lặng
+[10m 33s] | 🔇 SILENCE       | 64.5% (N) | 0        | Im lặng
+[10m 34s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[10m 34s] | 🔊 NOISE/OTHER   | 92.2% (N) | 5821     | Tiếng ồn/Nói khác
+[10m 35s] | 🔇 SILENCE       | 93.3% (N) | 11       | Im lặng
+[10m 35s] | 🔇 SILENCE       | 80.5% (N) | 0        | Im lặng
+[10m 36s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[10m 36s] | 🔊 NOISE/OTHER   | 39.2% (N) | 4330     | Tiếng ồn/Nói khác
+[10m 37s] | ⚡ DETECTED!    | 93.0%     | 400      | BẮT ĐƯỢC LỆNH!
+[10m 38s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[10m 38s] | 🔊 NOISE/OTHER   | 92.7% (N) | 4334     | Tiếng ồn/Nói khác
+[10m 39s] | 🔇 SILENCE       | 92.4% (N) | 24       | Im lặng
+[10m 39s] | 🔇 SILENCE       | 80.7% (N) | 0        | Im lặng
+[10m 40s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[10m 40s] | 🔇 SILENCE       | 40.6% (N) | 96       | Im lặng
+[10m 41s] | 🔇 SILENCE       | 82.2% (N) | 294      | Im lặng
+[10m 41s] | 🔇 SILENCE       | 88.2% (N) | 0        | Im lặng
+[10m 42s] | 🔇 SILENCE       | 87.7% (N) | 0        | Im lặng
+[10m 42s] | 🔇 SILENCE       | 83.0% (N) | 67       | Im lặng
+[10m 43s] | 🔇 SILENCE       | 5.0% (N) | 499      | Im lặng
+[10m 43s] | ⚡ DETECTED!    | 91.0%     | 166      | BẮT ĐƯỢC LỆNH!
+[10m 44s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[10m 44s] | 🔇 SILENCE       | 6.2% (N) | 29       | Im lặng
+[10m 45s] | 🔊 NOISE/OTHER   | 93.6% (N) | 530      | Tiếng ồn/Nói khác
+[10m 45s] | 🔇 SILENCE       | 93.8% (N) | 0        | Im lặng
+[10m 46s] | 🔇 SILENCE       | 87.4% (N) | 0        | Im lặng
+[10m 46s] | 🔇 SILENCE       | 90.3% (N) | 323      | Im lặng
+[10m 47s] | 🔇 SILENCE       | 90.6% (N) | 7        | Im lặng
+[10m 47s] | 🔇 SILENCE       | 88.0% (N) | 0        | Im lặng
+[10m 48s] | 🔇 SILENCE       | 84.4% (N) | 0        | Im lặng
+[10m 48s] | 🔇 SILENCE       | 36.0% (N) | 426      | Im lặng
+[10m 49s] | 🔇 SILENCE       | 89.1% (N) | 11       | Im lặng
+[10m 49s] | 🔇 SILENCE       | 86.9% (N) | 0        | Im lặng
+[10m 50s] | 🔇 SILENCE       | 83.1% (N) | 0        | Im lặng
+[10m 50s] | 🔊 NOISE/OTHER   | 79.6% (N) | 6132     | Tiếng ồn/Nói khác
+[10m 51s] | ⚡ DETECTED!    | 93.2%     | 1092     | BẮT ĐƯỢC LỆNH!
+[10m 52s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[10m 52s] | 🔊 NOISE/OTHER   | 43.0% (N) | 2233     | Tiếng ồn/Nói khác
+[10m 53s] | 🔇 SILENCE       | 87.8% (N) | 10       | Im lặng
+[10m 53s] | 🔇 SILENCE       | 82.4% (N) | 0        | Im lặng
+[10m 54s] | 🔇 SILENCE       | 83.2% (N) | 0        | Im lặng
+[10m 54s] | 🔇 SILENCE       | 3.2% (N) | 201      | Im lặng
+[10m 54s] | ⚡ DETECTED!    | 93.3%     | 585      | BẮT ĐƯỢC LỆNH!
+[10m 55s] | 🔇 SILENCE       | 92.4% (N) | 0        | Im lặng
+[10m 56s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[10m 56s] | 🔇 SILENCE       | 4.9% (N) | 436      | Im lặng
+[10m 57s] | 🔇 SILENCE       | 54.6% (N) | 0        | Im lặng
+[10m 57s] | 🔇 SILENCE       | 92.2% (N) | 0        | Im lặng
+[10m 58s] | 🔇 SILENCE       | 86.5% (N) | 13       | Im lặng
+[10m 58s] | 🔇 SILENCE       | 51.8% (N) | 99       | Im lặng
+[10m 59s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[10m 59s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[11m 00s] | 🔇 SILENCE       | 85.7% (N) | 38       | Im lặng
+[11m 01s] | ⚡ DETECTED!    | 91.3%     | 0        | BẮT ĐƯỢC LỆNH!
+[11m 03s] | 🔇 SILENCE       | 51.0% (N) | 394      | Im lặng
+[11m 03s] | 🔇 SILENCE       | 71.2% (N) | 0        | Im lặng
+[11m 04s] | 🔇 SILENCE       | 88.9% (N) | 0        | Im lặng
+[11m 04s] | 🔊 NOISE/OTHER   | 57.8% (N) | 3714     | Tiếng ồn/Nói khác
+[11m 04s] | ⚡ DETECTED!    | 90.7%     | 2235     | BẮT ĐƯỢC LỆNH!
+[11m 05s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[11m 06s] | 🔇 SILENCE       | 9.2% (N) | 168      | Im lặng
+[11m 06s] | 🔇 SILENCE       | 30.4% (N) | 141      | Im lặng
+[11m 07s] | 🔇 SILENCE       | 92.6% (N) | 0        | Im lặng
+[11m 07s] | 🔇 SILENCE       | 92.0% (N) | 0        | Im lặng
+[11m 08s] | 🔊 NOISE/OTHER   | 35.6% (N) | 1446     | Tiếng ồn/Nói khác
+[11m 08s] | 🔇 SILENCE       | 82.3% (N) | 0        | Im lặng
+[11m 09s] | 🔇 SILENCE       | 84.3% (N) | 0        | Im lặng
+[11m 09s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[11m 10s] | 🔇 SILENCE       | 81.4% (N) | 174      | Im lặng
+[11m 10s] | 🔇 SILENCE       | 84.3% (N) | 0        | Im lặng
+[11m 11s] | 🔇 SILENCE       | 86.5% (N) | 0        | Im lặng
+[11m 11s] | 🔇 SILENCE       | 78.0% (N) | 416      | Im lặng
+[11m 12s] | ⚡ DETECTED!    | 91.3%     | 1636     | BẮT ĐƯỢC LỆNH!
+[11m 13s] | 🔇 SILENCE       | 91.0% (N) | 0        | Im lặng
+[11m 13s] | 🔇 SILENCE       | 86.8% (N) | 131      | Im lặng
+[11m 14s] | 🔇 SILENCE       | 47.0% (N) | 0        | Im lặng
+[11m 15s] | 🔇 SILENCE       | 82.0% (N) | 0        | Im lặng
+[11m 15s] | 🔇 SILENCE       | 85.1% (N) | 240      | Im lặng
+[11m 16s] | ⚡ DETECTED!    | 91.6%     | 497      | BẮT ĐƯỢC LỆNH!
+[11m 17s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[11m 18s] | 🔊 NOISE/OTHER   | 90.6% (N) | 3857     | Tiếng ồn/Nói khác
+[11m 18s] | 🔇 SILENCE       | 93.5% (N) | 8        | Im lặng
+[11m 19s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[11m 19s] | 🔇 SILENCE       | 81.2% (N) | 0        | Im lặng
+[11m 20s] | 🔇 SILENCE       | 42.9% (N) | 41       | Im lặng
+[11m 20s] | 🔇 SILENCE       | 67.5% (N) | 224      | Im lặng
+[11m 21s] | 🔇 SILENCE       | 87.0% (N) | 0        | Im lặng
+[11m 21s] | 🔇 SILENCE       | 86.9% (N) | 0        | Im lặng
+[11m 22s] | 🔊 NOISE/OTHER   | 9.9% (N) | 3491     | Tiếng ồn/Nói khác
+[11m 22s] | ⚡ DETECTED!    | 90.6%     | 2913     | BẮT ĐƯỢC LỆNH!
+[11m 23s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[11m 23s] | 🔊 NOISE/OTHER   | 92.7% (N) | 3227     | Tiếng ồn/Nói khác
+[11m 24s] | 🔇 SILENCE       | 91.1% (N) | 27       | Im lặng
+[11m 24s] | 🔇 SILENCE       | 75.6% (N) | 0        | Im lặng
+[11m 25s] | 🔇 SILENCE       | 84.2% (N) | 0        | Im lặng
+[11m 25s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[11m 26s] | 🔊 NOISE/OTHER   | 2.5% (N) | 853      | Tiếng ồn/Nói khác
+[11m 26s] | ⚡ DETECTED!    | 94.0%     | 66       | BẮT ĐƯỢC LỆNH!
+[11m 27s] | 🔇 SILENCE       | 87.8% (N) | 0        | Im lặng
+[11m 27s] | 🔇 SILENCE       | 6.1% (N) | 110      | Im lặng
+[11m 28s] | 🔇 SILENCE       | 57.1% (N) | 0        | Im lặng
+[11m 29s] | 🔇 SILENCE       | 90.7% (N) | 0        | Im lặng
+[11m 29s] | 🔊 NOISE/OTHER   | 5.8% (N) | 837      | Tiếng ồn/Nói khác
+[11m 30s] | 🔇 SILENCE       | 27.3% (N) | 423      | Im lặng
+[11m 30s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[11m 31s] | 🔇 SILENCE       | 91.8% (N) | 0        | Im lặng
+[11m 31s] | 🔊 NOISE/OTHER   | 10.2% (N) | 2048     | Tiếng ồn/Nói khác
+[11m 32s] | ⚡ DETECTED!    | 94.5%     | 4601     | BẮT ĐƯỢC LỆNH!
+[11m 33s] | 🔇 SILENCE       | 81.3% (N) | 0        | Im lặng
+[11m 33s] | 🔇 SILENCE       | 85.7% (N) | 126      | Im lặng
+[11m 34s] | 🔊 NOISE/OTHER   | 65.5% (N) | 3882     | Tiếng ồn/Nói khác
+[11m 34s] | 🔇 SILENCE       | 84.9% (N) | 0        | Im lặng
+[11m 35s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[11m 35s] | 🔇 SILENCE       | 87.5% (N) | 175      | Im lặng
+[11m 36s] | ⚡ DETECTED!    | 98.3%     | 4        | BẮT ĐƯỢC LỆNH!
+[11m 37s] | 🔇 SILENCE       | 87.1% (N) | 0        | Im lặng
+[11m 37s] | 🔇 SILENCE       | 20.3% (N) | 23       | Im lặng
+[11m 38s] | 🔇 SILENCE       | 67.5% (N) | 323      | Im lặng
+[11m 38s] | 🔇 SILENCE       | 86.4% (N) | 0        | Im lặng
+[11m 39s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[11m 39s] | 🔇 SILENCE       | 5.8% (N) | 329      | Im lặng
+[11m 40s] | ⚡ DETECTED!    | 95.0%     | 283      | BẮT ĐƯỢC LỆNH!
+[11m 41s] | 🔇 SILENCE       | 94.5% (N) | 0        | Im lặng
+[11m 41s] | 🔇 SILENCE       | 77.2% (N) | 38       | Im lặng
+[11m 42s] | 🔊 NOISE/OTHER   | 37.1% (N) | 2974     | Tiếng ồn/Nói khác
+[11m 42s] | 🔇 SILENCE       | 71.3% (N) | 0        | Im lặng
+[11m 43s] | 🔇 SILENCE       | 89.9% (N) | 0        | Im lặng
+[11m 43s] | 🔇 SILENCE       | 87.2% (N) | 1        | Im lặng
+[11m 44s] | 🔊 NOISE/OTHER   | 89.7% (N) | 4079     | Tiếng ồn/Nói khác
+[11m 44s] | 🔇 SILENCE       | 92.2% (N) | 0        | Im lặng
+[11m 45s] | 🔇 SILENCE       | 78.4% (N) | 0        | Im lặng
+[11m 45s] | 🔊 NOISE/OTHER   | 85.7% (N) | 740      | Tiếng ồn/Nói khác
+[11m 46s] | 🔇 SILENCE       | 61.1% (N) | 133      | Im lặng
+[11m 46s] | 🔇 SILENCE       | 83.6% (N) | 0        | Im lặng
+[11m 47s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[11m 47s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[11m 48s] | 🔇 SILENCE       | 1.5% (N) | 54       | Im lặng
+[11m 48s] | ⚡ DETECTED!    | 95.0%     | 14       | BẮT ĐƯỢC LỆNH!
+[11m 49s] | 🔇 SILENCE       | 89.7% (N) | 0        | Im lặng
+[11m 49s] | 🔇 SILENCE       | 88.6% (N) | 93       | Im lặng
+[11m 50s] | 🔇 SILENCE       | 78.0% (N) | 0        | Im lặng
+[11m 50s] | 🔇 SILENCE       | 91.8% (N) | 0        | Im lặng
+[11m 51s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[11m 51s] | 🔊 NOISE/OTHER   | 7.8% (N) | 3205     | Tiếng ồn/Nói khác
+[11m 52s] | ⚡ DETECTED!    | 95.0%     | 5517     | BẮT ĐƯỢC LỆNH!
+[11m 53s] | 🔇 SILENCE       | 85.1% (N) | 0        | Im lặng
+[11m 53s] | 🔇 SILENCE       | 87.1% (N) | 133      | Im lặng
+[11m 54s] | 🔇 SILENCE       | 60.3% (N) | 0        | Im lặng
+[11m 55s] | 🔇 SILENCE       | 90.2% (N) | 0        | Im lặng
+[11m 55s] | 🔇 SILENCE       | 85.4% (N) | 137      | Im lặng
+[11m 56s] | 🔊 NOISE/OTHER   | 33.5% (N) | 1870     | Tiếng ồn/Nói khác
+[11m 56s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[11m 57s] | 🔇 SILENCE       | 92.7% (N) | 0        | Im lặng
+[11m 57s] | 🔊 NOISE/OTHER   | 40.4% (N) | 2484     | Tiếng ồn/Nói khác
+[11m 58s] | ⚡ DETECTED!    | 90.9%     | 1579     | BẮT ĐƯỢC LỆNH!
+[11m 59s] | 🔇 SILENCE       | 66.8% (N) | 0        | Im lặng
+[11m 59s] | 🔇 SILENCE       | 83.6% (N) | 290      | Im lặng
+[12m 00s] | 🔇 SILENCE       | 68.6% (N) | 39       | Im lặng
+[12m 01s] | 🔇 SILENCE       | 93.6% (N) | 0        | Im lặng
+[12m 01s] | 🔇 SILENCE       | 85.6% (N) | 113      | Im lặng
+[12m 02s] | ⚡ DETECTED!    | 91.1%     | 9635     | BẮT ĐƯỢC LỆNH!
+[12m 03s] | 🔇 SILENCE       | 72.0% (N) | 0        | Im lặng
+[12m 03s] | 🔇 SILENCE       | 89.2% (N) | 15       | Im lặng
+[12m 04s] | 🔇 SILENCE       | 40.8% (N) | 0        | Im lặng
+[12m 05s] | 🔇 SILENCE       | 88.0% (N) | 0        | Im lặng
+[12m 05s] | 🔇 SILENCE       | 89.0% (N) | 3        | Im lặng
+[12m 06s] | 🔊 NOISE/OTHER   | 83.0% (N) | 1185     | Tiếng ồn/Nói khác
+[12m 06s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[12m 07s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[12m 07s] | 🔇 SILENCE       | 86.6% (N) | 46       | Im lặng
+[12m 08s] | 🔇 SILENCE       | 81.1% (N) | 0        | Im lặng
+[12m 08s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[12m 09s] | 🔇 SILENCE       | 37.6% (N) | 288      | Im lặng
+[12m 09s] | ⚡ DETECTED!    | 92.6%     | 1295     | BẮT ĐƯỢC LỆNH!
+[12m 10s] | 🔇 SILENCE       | 91.9% (N) | 0        | Im lặng
+[12m 11s] | 🔊 NOISE/OTHER   | 80.5% (N) | 520      | Tiếng ồn/Nói khác
+[12m 12s] | 🔇 SILENCE       | 67.5% (N) | 0        | Im lặng
+[12m 12s] | 🔇 SILENCE       | 89.5% (N) | 0        | Im lặng
+[12m 13s] | 🔇 SILENCE       | 86.0% (N) | 147      | Im lặng
+[12m 13s] | ⚡ DETECTED!    | 92.4%     | 2378     | BẮT ĐƯỢC LỆNH!
+[12m 14s] | 🔇 SILENCE       | 89.5% (N) | 0        | Im lặng
+[12m 15s] | 🔇 SILENCE       | 90.6% (N) | 142      | Im lặng
+[12m 15s] | 🔇 SILENCE       | 91.6% (N) | 12       | Im lặng
+[12m 16s] | 🔇 SILENCE       | 84.3% (N) | 0        | Im lặng
+[12m 16s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[12m 17s] | 🔊 NOISE/OTHER   | 3.9% (N) | 3079     | Tiếng ồn/Nói khác
+[12m 17s] | ⚡ DETECTED!    | 92.5%     | 1187     | BẮT ĐƯỢC LỆNH!
+[12m 18s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[12m 18s] | 🔇 SILENCE       | 75.3% (N) | 47       | Im lặng
+[12m 19s] | 🔇 SILENCE       | 93.9% (N) | 0        | Im lặng
+[12m 20s] | 🔇 SILENCE       | 83.9% (N) | 263      | Im lặng
+[12m 20s] | ⚡ DETECTED!    | 93.1%     | 712      | BẮT ĐƯỢC LỆNH!
+[12m 21s] | 🔇 SILENCE       | 89.9% (N) | 0        | Im lặng
+[12m 22s] | 🔇 SILENCE       | 82.6% (N) | 21       | Im lặng
+[12m 22s] | 🔇 SILENCE       | 89.4% (N) | 17       | Im lặng
+[12m 23s] | 🔇 SILENCE       | 88.6% (N) | 0        | Im lặng
+[12m 23s] | 🔇 SILENCE       | 82.2% (N) | 0        | Im lặng
+[12m 24s] | 🔇 SILENCE       | 82.7% (N) | 3        | Im lặng
+[12m 24s] | 🔇 SILENCE       | 21.5% (N) | 432      | Im lặng
+[12m 25s] | ⚡ DETECTED!    | 96.0%     | 0        | BẮT ĐƯỢC LỆNH!
+[12m 26s] | 🔇 SILENCE       | 58.7% (N) | 2        | Im lặng
+[12m 26s] | 🔊 NOISE/OTHER   | 92.3% (N) | 5937     | Tiếng ồn/Nói khác
+[12m 27s] | 🔇 SILENCE       | 91.0% (N) | 0        | Im lặng
+[12m 27s] | 🔇 SILENCE       | 83.1% (N) | 0        | Im lặng
+[12m 28s] | 🔇 SILENCE       | 24.3% (N) | 135      | Im lặng
+[12m 28s] | 🔇 SILENCE       | 65.0% (N) | 92       | Im lặng
+[12m 29s] | 🔇 SILENCE       | 81.4% (N) | 0        | Im lặng
+[12m 29s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[12m 30s] | 🔊 NOISE/OTHER   | 5.9% (N) | 2435     | Tiếng ồn/Nói khác
+[12m 30s] | ⚡ DETECTED!    | 96.9%     | 2246     | BẮT ĐƯỢC LỆNH!
+[12m 31s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[12m 31s] | 🔊 NOISE/OTHER   | 89.0% (N) | 2126     | Tiếng ồn/Nói khác
+[12m 32s] | 🔊 NOISE/OTHER   | 48.8% (N) | 1620     | Tiếng ồn/Nói khác
+[12m 32s] | 🔇 SILENCE       | 76.7% (N) | 0        | Im lặng
+[12m 33s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[12m 33s] | 🔇 SILENCE       | 34.7% (N) | 80       | Im lặng
+[12m 34s] | ⚡ DETECTED!    | 93.9%     | 176      | BẮT ĐƯỢC LỆNH!
+[12m 35s] | 🔇 SILENCE       | 89.3% (N) | 0        | Im lặng
+[12m 35s] | 🔇 SILENCE       | 86.5% (N) | 7        | Im lặng
+[12m 36s] | 🔊 NOISE/OTHER   | 59.3% (N) | 527      | Tiếng ồn/Nói khác
+[12m 36s] | 🔇 SILENCE       | 92.2% (N) | 0        | Im lặng
+[12m 37s] | 🔇 SILENCE       | 85.2% (N) | 0        | Im lặng
+[12m 37s] | 🔇 SILENCE       | 78.4% (N) | 363      | Im lặng
+[12m 38s] | ⚡ DETECTED!    | 94.0%     | 155      | BẮT ĐƯỢC LỆNH!
+[12m 39s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[12m 39s] | 🔇 SILENCE       | 80.9% (N) | 56       | Im lặng
+[12m 40s] | ⚡ DETECTED!    | 98.3%     | 0        | BẮT ĐƯỢC LỆNH!
+[12m 41s] | 🔊 NOISE/OTHER   | 29.3% (N) | 2722     | Tiếng ồn/Nói khác
+[12m 42s] | 🔇 SILENCE       | 50.0% (N) | 332      | Im lặng
+[12m 42s] | 🔇 SILENCE       | 83.3% (N) | 0        | Im lặng
+[12m 43s] | 🔇 SILENCE       | 91.2% (N) | 0        | Im lặng
+[12m 43s] | 🔊 NOISE/OTHER   | 37.7% (N) | 2200     | Tiếng ồn/Nói khác
+[12m 44s] | ⚡ DETECTED!    | 91.7%     | 109      | BẮT ĐƯỢC LỆNH!
+[12m 45s] | 🔇 SILENCE       | 84.3% (N) | 0        | Im lặng
+[12m 45s] | 🔊 NOISE/OTHER   | 75.9% (N) | 3443     | Tiếng ồn/Nói khác
+[12m 47s] | 🔇 SILENCE       | 84.8% (N) | 0        | Im lặng
+[12m 47s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[12m 48s] | 🔇 SILENCE       | 8.9% (N) | 437      | Im lặng
+[12m 48s] | ⚡ DETECTED!    | 93.9%     | 27       | BẮT ĐƯỢC LỆNH!
+[12m 49s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[12m 50s] | 🔇 SILENCE       | 35.1% (N) | 150      | Im lặng
+[12m 50s] | 🔇 SILENCE       | 78.5% (N) | 1        | Im lặng
+[12m 51s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[12m 51s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[12m 52s] | 🔇 SILENCE       | 85.0% (N) | 173      | Im lặng
+[12m 52s] | 🔇 SILENCE       | 82.5% (N) | 5        | Im lặng
+[12m 53s] | 🔇 SILENCE       | 81.8% (N) | 0        | Im lặng
+[12m 53s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[12m 54s] | ⚡ DETECTED!    | 94.5%     | 146      | BẮT ĐƯỢC LỆNH!
+[12m 55s] | 🔇 SILENCE       | 91.6% (N) | 0        | Im lặng
+[12m 55s] | 🔊 NOISE/OTHER   | 91.3% (N) | 794      | Tiếng ồn/Nói khác
+[12m 56s] | 🔇 SILENCE       | 79.3% (N) | 5        | Im lặng
+[12m 56s] | 🔇 SILENCE       | 81.7% (N) | 0        | Im lặng
+[12m 57s] | 🔇 SILENCE       | 77.8% (N) | 0        | Im lặng
+[12m 57s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[12m 58s] | 🔇 SILENCE       | 21.1% (N) | 209      | Im lặng
+[12m 58s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[12m 59s] | 🔇 SILENCE       | 92.8% (N) | 0        | Im lặng
+[12m 59s] | 🔇 SILENCE       | 78.4% (N) | 192      | Im lặng
+[13m 00s] | ⚡ DETECTED!    | 93.8%     | 254      | BẮT ĐƯỢC LỆNH!
+[13m 01s] | 🔇 SILENCE       | 85.5% (N) | 0        | Im lặng
+[13m 01s] | 🔇 SILENCE       | 81.0% (N) | 71       | Im lặng
+[13m 02s] | 🔇 SILENCE       | 43.3% (N) | 171      | Im lặng
+[13m 02s] | 🔇 SILENCE       | 79.8% (N) | 0        | Im lặng
+[13m 03s] | 🔇 SILENCE       | 75.5% (N) | 0        | Im lặng
+[13m 03s] | 🔊 NOISE/OTHER   | 85.1% (N) | 761      | Tiếng ồn/Nói khác
+[13m 04s] | 🔇 SILENCE       | 91.2% (N) | 41       | Im lặng
+[13m 04s] | 🔇 SILENCE       | 86.5% (N) | 0        | Im lặng
+[13m 05s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[13m 05s] | 🔇 SILENCE       | 6.0% (N) | 141      | Im lặng
+[13m 05s] | ⚡ DETECTED!    | 91.7%     | 166      | BẮT ĐƯỢC LỆNH!
+[13m 07s] | 🔇 SILENCE       | 87.1% (N) | 0        | Im lặng
+[13m 07s] | 🔇 SILENCE       | 85.1% (N) | 129      | Im lặng
+[13m 08s] | 🔇 SILENCE       | 37.7% (N) | 0        | Im lặng
+[13m 09s] | 🔇 SILENCE       | 87.2% (N) | 0        | Im lặng
+[13m 09s] | 🔇 SILENCE       | 77.5% (N) | 335      | Im lặng
+[13m 09s] | ⚡ DETECTED!    | 92.9%     | 537      | BẮT ĐƯỢC LỆNH!
+[13m 11s] | 🔇 SILENCE       | 77.3% (N) | 0        | Im lặng
+[13m 11s] | 🔊 NOISE/OTHER   | 83.0% (N) | 1736     | Tiếng ồn/Nói khác
+[13m 12s] | 🔇 SILENCE       | 55.1% (N) | 192      | Im lặng
+[13m 12s] | 🔇 SILENCE       | 65.7% (N) | 0        | Im lặng
+[13m 13s] | 🔇 SILENCE       | 89.0% (N) | 0        | Im lặng
+[13m 13s] | 🔇 SILENCE       | 85.9% (N) | 132      | Im lặng
+[13m 13s] | ⚡ DETECTED!    | 91.7%     | 304      | BẮT ĐƯỢC LỆNH!
+[13m 15s] | 🔇 SILENCE       | 92.0% (N) | 0        | Im lặng
+[13m 15s] | 🔇 SILENCE       | 84.6% (N) | 470      | Im lặng
+[13m 16s] | 🔇 SILENCE       | 80.6% (N) | 0        | Im lặng
+[13m 17s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[13m 17s] | 🔇 SILENCE       | 87.1% (N) | 17       | Im lặng
+[13m 18s] | 🔊 NOISE/OTHER   | 4.9% (N) | 5802     | Tiếng ồn/Nói khác
+[13m 18s] | ⚡ DETECTED!    | 91.6%     | 3867     | BẮT ĐƯỢC LỆNH!
+[13m 19s] | 🔇 SILENCE       | 90.4% (N) | 0        | Im lặng
+[13m 19s] | 🔊 NOISE/OTHER   | 29.7% (N) | 1669     | Tiếng ồn/Nói khác
+[13m 20s] | 🔇 SILENCE       | 90.0% (N) | 0        | Im lặng
+[13m 21s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[13m 21s] | 🔇 SILENCE       | 84.0% (N) | 18       | Im lặng
+[13m 22s] | ⚡ DETECTED!    | 95.7%     | 5        | BẮT ĐƯỢC LỆNH!
+[13m 23s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[13m 23s] | 🔇 SILENCE       | 7.7% (N) | 367      | Im lặng
+[13m 24s] | 🔇 SILENCE       | 8.6% (N) | 316      | Im lặng
+[13m 24s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[13m 25s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[13m 25s] | 🔇 SILENCE       | 4.8% (N) | 119      | Im lặng
+[13m 25s] | ⚡ DETECTED!    | 92.4%     | 189      | BẮT ĐƯỢC LỆNH!
+[13m 27s] | 🔇 SILENCE       | 55.3% (N) | 0        | Im lặng
+[13m 27s] | 🔇 SILENCE       | 84.9% (N) | 130      | Im lặng
+[13m 28s] | 🔇 SILENCE       | 67.6% (N) | 0        | Im lặng
+[13m 29s] | 🔇 SILENCE       | 87.7% (N) | 0        | Im lặng
+[13m 29s] | 🔇 SILENCE       | 87.5% (N) | 4        | Im lặng
+[13m 30s] | 🔇 SILENCE       | 88.2% (N) | 6        | Im lặng
+[13m 30s] | 🔇 SILENCE       | 86.8% (N) | 0        | Im lặng
+[13m 31s] | 🔇 SILENCE       | 83.9% (N) | 0        | Im lặng
+[13m 31s] | 🔇 SILENCE       | 91.3% (N) | 360      | Im lặng
+[13m 31s] | ⚡ DETECTED!    | 92.5%     | 7200     | BẮT ĐƯỢC LỆNH!
+[13m 33s] | 🔇 SILENCE       | 86.4% (N) | 0        | Im lặng
+[13m 33s] | 🔇 SILENCE       | 88.0% (N) | 56       | Im lặng
+[13m 34s] | ⚡ DETECTED!    | 93.1%     | 0        | BẮT ĐƯỢC LỆNH!
+[13m 35s] | 🔇 SILENCE       | 84.9% (N) | 161      | Im lặng
+[13m 36s] | 🔊 NOISE/OTHER   | 89.1% (N) | 2728     | Tiếng ồn/Nói khác
+[13m 36s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[13m 37s] | 🔇 SILENCE       | 73.5% (N) | 0        | Im lặng
+[13m 37s] | 🔇 SILENCE       | 54.4% (N) | 12       | Im lặng
+[13m 38s] | 🔊 NOISE/OTHER   | 37.9% (N) | 2096     | Tiếng ồn/Nói khác
+[13m 38s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[13m 39s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[13m 39s] | 🔇 SILENCE       | 45.9% (N) | 176      | Im lặng
+[13m 39s] | ⚡ DETECTED!    | 91.2%     | 187      | BẮT ĐƯỢC LỆNH!
+[13m 41s] | 🔇 SILENCE       | 76.1% (N) | 0        | Im lặng
+[13m 41s] | 🔇 SILENCE       | 87.8% (N) | 4        | Im lặng
+[13m 42s] | 🔇 SILENCE       | 3.3% (N) | 233      | Im lặng
+[13m 43s] | 🔇 SILENCE       | 81.1% (N) | 0        | Im lặng
+[13m 43s] | 🔇 SILENCE       | 89.7% (N) | 1        | Im lặng
+[13m 44s] | 🔊 NOISE/OTHER   | 27.2% (N) | 1996     | Tiếng ồn/Nói khác
+[13m 44s] | ⚡ DETECTED!    | 95.8%     | 48       | BẮT ĐƯỢC LỆNH!
+[13m 45s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[13m 45s] | 🔊 NOISE/OTHER   | 60.6% (N) | 930      | Tiếng ồn/Nói khác
+[13m 46s] | 🔇 SILENCE       | 94.6% (N) | 0        | Im lặng
+[13m 46s] | 🔇 SILENCE       | 83.5% (N) | 0        | Im lặng
+[13m 47s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[13m 47s] | 🔇 SILENCE       | 63.4% (N) | 187      | Im lặng
+[13m 48s] | 🔇 SILENCE       | 67.8% (N) | 0        | Im lặng
+[13m 48s] | 🔇 SILENCE       | 93.3% (N) | 0        | Im lặng
+[13m 49s] | 🔇 SILENCE       | 86.9% (N) | 93       | Im lặng
+[13m 49s] | 🔇 SILENCE       | 14.2% (N) | 127      | Im lặng
+[13m 50s] | 🔇 SILENCE       | 88.3% (N) | 191      | Im lặng
+[13m 50s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[13m 51s] | 🔇 SILENCE       | 89.1% (N) | 0        | Im lặng
+[13m 51s] | 🔊 NOISE/OTHER   | 87.7% (N) | 2323     | Tiếng ồn/Nói khác
+[13m 52s] | 🔇 SILENCE       | 87.1% (N) | 3        | Im lặng
+[13m 52s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[13m 53s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[13m 53s] | 🔊 NOISE/OTHER   | 67.2% (N) | 2180     | Tiếng ồn/Nói khác
+[13m 54s] | 🔇 SILENCE       | 89.4% (N) | 69       | Im lặng
+[13m 54s] | 🔇 SILENCE       | 88.3% (N) | 0        | Im lặng
+[13m 55s] | 🔇 SILENCE       | 89.1% (N) | 2        | Im lặng
+[13m 55s] | 🔊 NOISE/OTHER   | 83.4% (N) | 1034     | Tiếng ồn/Nói khác
+[13m 56s] | 🔇 SILENCE       | 85.3% (N) | 4        | Im lặng
+[13m 56s] | 🔇 SILENCE       | 75.1% (N) | 0        | Im lặng
+[13m 57s] | 🔇 SILENCE       | 89.6% (N) | 60       | Im lặng
+[13m 57s] | ⚡ DETECTED!    | 91.0%     | 120      | BẮT ĐƯỢC LỆNH!
+[13m 59s] | 🔇 SILENCE       | 93.0% (N) | 0        | Im lặng
+[13m 59s] | 🔇 SILENCE       | 89.0% (N) | 422      | Im lặng
+[14m 00s] | ⚡ DETECTED!    | 98.4%     | 0        | BẮT ĐƯỢC LỆNH!
+[14m 01s] | 🔇 SILENCE       | 46.6% (N) | 432      | Im lặng
+[14m 03s] | 🔇 SILENCE       | 90.0% (N) | 0        | Im lặng
+[14m 03s] | 🔇 SILENCE       | 44.8% (N) | 171      | Im lặng
+[14m 03s] | ⚡ DETECTED!    | 91.7%     | 453      | BẮT ĐƯỢC LỆNH!
+[14m 05s] | 🔇 SILENCE       | 89.1% (N) | 21       | Im lặng
+[14m 05s] | 🔇 SILENCE       | 13.4% (N) | 232      | Im lặng
+[14m 06s] | 🔇 SILENCE       | 76.7% (N) | 0        | Im lặng
+[14m 07s] | 🔇 SILENCE       | 90.3% (N) | 0        | Im lặng
+[14m 07s] | 🔊 NOISE/OTHER   | 4.5% (N) | 1841     | Tiếng ồn/Nói khác
+[14m 07s] | ⚡ DETECTED!    | 92.6%     | 732      | BẮT ĐƯỢC LỆNH!
+[14m 08s] | 🔇 SILENCE       | 90.2% (N) | 0        | Im lặng
+[14m 09s] | 🔇 SILENCE       | 78.2% (N) | 0        | Im lặng
+[14m 09s] | 🔊 NOISE/OTHER   | 92.8% (N) | 1479     | Tiếng ồn/Nói khác
+[14m 10s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[14m 10s] | 🔇 SILENCE       | 86.6% (N) | 0        | Im lặng
+[14m 11s] | 🔊 NOISE/OTHER   | 80.2% (N) | 1292     | Tiếng ồn/Nói khác
+[14m 11s] | ⚡ DETECTED!    | 93.7%     | 795      | BẮT ĐƯỢC LỆNH!
+[14m 12s] | 🔇 SILENCE       | 92.8% (N) | 0        | Im lặng
+[14m 13s] | 🔊 NOISE/OTHER   | 28.7% (N) | 727      | Tiếng ồn/Nói khác
+[14m 14s] | 🔇 SILENCE       | 76.0% (N) | 0        | Im lặng
+[14m 14s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[14m 15s] | 🔇 SILENCE       | 54.7% (N) | 4        | Im lặng
+[14m 15s] | 🔊 NOISE/OTHER   | 18.5% (N) | 2372     | Tiếng ồn/Nói khác
+[14m 15s] | ⚡ DETECTED!    | 90.6%     | 134      | BẮT ĐƯỢC LỆNH!
+[14m 17s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[14m 17s] | 🔇 SILENCE       | 59.6% (N) | 291      | Im lặng
+[14m 18s] | 🔇 SILENCE       | 72.4% (N) | 0        | Im lặng
+[14m 19s] | 🔇 SILENCE       | 87.7% (N) | 3        | Im lặng
+[14m 19s] | 🔇 SILENCE       | 48.1% (N) | 165      | Im lặng
+[14m 20s] | ⚡ DETECTED!    | 91.2%     | 19       | BẮT ĐƯỢC LỆNH!
+[14m 21s] | 🔊 NOISE/OTHER   | 61.3% (N) | 1503     | Tiếng ồn/Nói khác
+[14m 22s] | 🔇 SILENCE       | 93.8% (N) | 0        | Im lặng
+[14m 23s] | 🔇 SILENCE       | 83.4% (N) | 29       | Im lặng
+[14m 23s] | ⚡ DETECTED!    | 91.9%     | 2489     | BẮT ĐƯỢC LỆNH!
+[14m 24s] | 🔇 SILENCE       | 87.4% (N) | 0        | Im lặng
+[14m 25s] | 🔊 NOISE/OTHER   | 9.6% (N) | 2344     | Tiếng ồn/Nói khác
+[14m 25s] | 🔇 SILENCE       | 33.6% (N) | 342      | Im lặng
+[14m 26s] | 🔇 SILENCE       | 92.5% (N) | 0        | Im lặng
+[14m 26s] | 🔇 SILENCE       | 91.8% (N) | 0        | Im lặng
+[14m 27s] | 🔊 NOISE/OTHER   | 89.1% (N) | 1203     | Tiếng ồn/Nói khác
+[14m 27s] | 🔇 SILENCE       | 94.4% (N) | 40       | Im lặng
+[14m 28s] | 🔇 SILENCE       | 86.3% (N) | 0        | Im lặng
+[14m 28s] | 🔇 SILENCE       | 69.3% (N) | 0        | Im lặng
+[14m 29s] | 🔇 SILENCE       | 16.1% (N) | 8        | Im lặng
+[14m 29s] | 🔊 NOISE/OTHER   | 91.3% (N) | 2706     | Tiếng ồn/Nói khác
+[14m 30s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[14m 30s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[14m 31s] | 🔊 NOISE/OTHER   | 91.0% (N) | 3469     | Tiếng ồn/Nói khác
+[14m 31s] | 🔇 SILENCE       | 89.6% (N) | 9        | Im lặng
+[14m 32s] | 🔇 SILENCE       | 76.5% (N) | 0        | Im lặng
+[14m 32s] | 🔇 SILENCE       | 83.6% (N) | 0        | Im lặng
+[14m 33s] | 🔇 SILENCE       | 82.3% (N) | 299      | Im lặng
+[14m 33s] | 🔇 SILENCE       | 76.5% (N) | 0        | Im lặng
+[14m 34s] | 🔇 SILENCE       | 92.9% (N) | 0        | Im lặng
+[14m 34s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[14m 35s] | 🔊 NOISE/OTHER   | 90.7% (N) | 1111     | Tiếng ồn/Nói khác
+[14m 35s] | 🔇 SILENCE       | 88.6% (N) | 0        | Im lặng
+[14m 36s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[14m 36s] | 🔇 SILENCE       | 77.3% (N) | 0        | Im lặng
+[14m 37s] | 🔇 SILENCE       | 9.6% (N) | 355      | Im lặng
+[14m 37s] | ⚡ DETECTED!    | 93.3%     | 463      | BẮT ĐƯỢC LỆNH!
+[14m 38s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[14m 39s] | 🔊 NOISE/OTHER   | 69.5% (N) | 1584     | Tiếng ồn/Nói khác
+[14m 39s] | 🔊 NOISE/OTHER   | 77.1% (N) | 7119     | Tiếng ồn/Nói khác
+[14m 40s] | 🔇 SILENCE       | 83.9% (N) | 0        | Im lặng
+[14m 40s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[14m 41s] | 🔊 NOISE/OTHER   | 55.9% (N) | 3005     | Tiếng ồn/Nói khác
+[14m 41s] | ⚡ DETECTED!    | 91.9%     | 438      | BẮT ĐƯỢC LỆNH!
+[14m 42s] | 🔇 SILENCE       | 90.1% (N) | 0        | Im lặng
+[14m 43s] | 🔇 SILENCE       | 44.1% (N) | 69       | Im lặng
+[14m 43s] | 🔊 NOISE/OTHER   | 18.4% (N) | 7842     | Tiếng ồn/Nói khác
+[14m 44s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[14m 45s] | 🔇 SILENCE       | 5.7% (N) | 106      | Im lặng
+[14m 45s] | ⚡ DETECTED!    | 90.5%     | 722      | BẮT ĐƯỢC LỆNH!
+[14m 46s] | 🔇 SILENCE       | 73.1% (N) | 0        | Im lặng
+[14m 47s] | 🔇 SILENCE       | 73.7% (N) | 46       | Im lặng
+[14m 48s] | ⚡ DETECTED!    | 92.9%     | 0        | BẮT ĐƯỢC LỆNH!
+[14m 49s] | 🔇 SILENCE       | 25.7% (N) | 141      | Im lặng
+[14m 49s] | 🔊 NOISE/OTHER   | 79.2% (N) | 4407     | Tiếng ồn/Nói khác
+[14m 50s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[14m 50s] | 🔇 SILENCE       | 82.1% (N) | 0        | Im lặng
+[14m 51s] | 🔇 SILENCE       | 72.1% (N) | 342      | Im lặng
+[14m 51s] | ⚡ DETECTED!    | 94.4%     | 5435     | BẮT ĐƯỢC LỆNH!
+[14m 52s] | 🔇 SILENCE       | 86.2% (N) | 0        | Im lặng
+[14m 53s] | 🔊 NOISE/OTHER   | 89.9% (N) | 1904     | Tiếng ồn/Nói khác
+[14m 53s] | 🔊 NOISE/OTHER   | 83.5% (N) | 587      | Tiếng ồn/Nói khác
+[14m 54s] | 🔇 SILENCE       | 87.4% (N) | 0        | Im lặng
+[14m 54s] | 🔇 SILENCE       | 83.4% (N) | 0        | Im lặng
+[14m 55s] | 🔇 SILENCE       | 82.9% (N) | 0        | Im lặng
+[14m 55s] | ⚡ DETECTED!    | 97.5%     | 407      | BẮT ĐƯỢC LỆNH!
+[14m 56s] | 🔇 SILENCE       | 91.5% (N) | 0        | Im lặng
+[14m 57s] | 🔇 SILENCE       | 4.1% (N) | 374      | Im lặng
+[14m 58s] | 🔇 SILENCE       | 76.8% (N) | 0        | Im lặng
+[14m 58s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[14m 59s] | 🔇 SILENCE       | 89.7% (N) | 117      | Im lặng
+[15m 00s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[15m 00s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[15m 01s] | 🔊 NOISE/OTHER   | 27.2% (N) | 510      | Tiếng ồn/Nói khác
+[15m 01s] | 🔇 SILENCE       | 93.6% (N) | 7        | Im lặng
+[15m 02s] | 🔇 SILENCE       | 81.9% (N) | 0        | Im lặng
+[15m 02s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[15m 03s] | 🔊 NOISE/OTHER   | 4.6% (N) | 1318     | Tiếng ồn/Nói khác
+[15m 03s] | ⚡ DETECTED!    | 91.2%     | 1143     | BẮT ĐƯỢC LỆNH!
+[15m 04s] | 🔇 SILENCE       | 88.7% (N) | 0        | Im lặng
+[15m 05s] | 🔊 NOISE/OTHER   | 82.9% (N) | 581      | Tiếng ồn/Nói khác
+[15m 06s] | 🔇 SILENCE       | 92.7% (N) | 0        | Im lặng
+[15m 06s] | 🔇 SILENCE       | 86.1% (N) | 0        | Im lặng
+[15m 07s] | 🔇 SILENCE       | 86.6% (N) | 60       | Im lặng
+[15m 07s] | 🔇 SILENCE       | 90.9% (N) | 2        | Im lặng
+[15m 08s] | 🔇 SILENCE       | 85.6% (N) | 0        | Im lặng
+[15m 08s] | 🔇 SILENCE       | 86.2% (N) | 0        | Im lặng
+[15m 09s] | 🔇 SILENCE       | 88.2% (N) | 1        | Im lặng
+[15m 09s] | 🔊 NOISE/OTHER   | 87.9% (N) | 1275     | Tiếng ồn/Nói khác
+[15m 10s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[15m 10s] | 🔇 SILENCE       | 83.3% (N) | 0        | Im lặng
+[15m 11s] | 🔊 NOISE/OTHER   | 78.7% (N) | 618      | Tiếng ồn/Nói khác
+[15m 11s] | ⚡ DETECTED!    | 94.0%     | 4146     | BẮT ĐƯỢC LỆNH!
+[15m 12s] | 🔇 SILENCE       | 90.3% (N) | 0        | Im lặng
+[15m 13s] | 🔇 SILENCE       | 80.5% (N) | 3        | Im lặng
+[15m 13s] | 🔊 NOISE/OTHER   | 87.7% (N) | 9449     | Tiếng ồn/Nói khác
+[15m 14s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[15m 14s] | 🔇 SILENCE       | 77.3% (N) | 0        | Im lặng
+[15m 15s] | 🔊 NOISE/OTHER   | 57.5% (N) | 2232     | Tiếng ồn/Nói khác
+[15m 15s] | ⚡ DETECTED!    | 91.9%     | 3171     | BẮT ĐƯỢC LỆNH!
+[15m 16s] | 🔇 SILENCE       | 83.4% (N) | 0        | Im lặng
+[15m 16s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[15m 17s] | 🔊 NOISE/OTHER   | 5.3% (N) | 3456     | Tiếng ồn/Nói khác
+[15m 17s] | 🔇 SILENCE       | 70.7% (N) | 0        | Im lặng
+[15m 18s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[15m 18s] | 🔇 SILENCE       | 85.2% (N) | 11       | Im lặng
+[15m 19s] | ⚡ DETECTED!    | 93.1%     | 306      | BẮT ĐƯỢC LỆNH!
+[15m 20s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[15m 21s] | 🔇 SILENCE       | 77.4% (N) | 133      | Im lặng
+[15m 22s] | ⚡ DETECTED!    | 95.5%     | 0        | BẮT ĐƯỢC LỆNH!
+[15m 23s] | 🔇 SILENCE       | 33.8% (N) | 40       | Im lặng
+[15m 23s] | 🔊 NOISE/OTHER   | 41.5% (N) | 910      | Tiếng ồn/Nói khác
+[15m 24s] | 🔇 SILENCE       | 93.3% (N) | 0        | Im lặng
+[15m 24s] | 🔇 SILENCE       | 82.1% (N) | 0        | Im lặng
+[15m 25s] | 🔇 SILENCE       | 53.7% (N) | 3        | Im lặng
+[15m 25s] | 🔊 NOISE/OTHER   | 14.1% (N) | 506      | Tiếng ồn/Nói khác
+[15m 26s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[15m 26s] | 🔇 SILENCE       | 90.2% (N) | 0        | Im lặng
+[15m 27s] | 🔇 SILENCE       | 32.7% (N) | 46       | Im lặng
+[15m 27s] | ⚡ DETECTED!    | 92.9%     | 640      | BẮT ĐƯỢC LỆNH!
+[15m 28s] | 🔇 SILENCE       | 85.7% (N) | 0        | Im lặng
+[15m 29s] | 🔇 SILENCE       | 89.2% (N) | 0        | Im lặng
+[15m 29s] | 🔊 NOISE/OTHER   | 8.8% (N) | 838      | Tiếng ồn/Nói khác
+[15m 30s] | ⚡ DETECTED!    | 98.4%     | 0        | BẮT ĐƯỢC LỆNH!
+[15m 31s] | 🔇 SILENCE       | 40.7% (N) | 479      | Im lặng
+[15m 31s] | 🔇 SILENCE       | 67.2% (N) | 234      | Im lặng
+[15m 32s] | 🔇 SILENCE       | 81.2% (N) | 0        | Im lặng
+[15m 32s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[15m 33s] | 🔇 SILENCE       | 35.7% (N) | 71       | Im lặng
+[15m 33s] | 🔊 NOISE/OTHER   | 22.0% (N) | 1944     | Tiếng ồn/Nói khác
+[15m 34s] | ⚡ DETECTED!    | 91.7%     | 0        | BẮT ĐƯỢC LỆNH!
+[15m 35s] | 🔊 NOISE/OTHER   | 20.1% (N) | 1976     | Tiếng ồn/Nói khác
+[15m 36s] | 🔇 SILENCE       | 71.1% (N) | 0        | Im lặng
+[15m 36s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[15m 37s] | 🔇 SILENCE       | 46.8% (N) | 2        | Im lặng
+[15m 37s] | 🔇 SILENCE       | 51.0% (N) | 76       | Im lặng
+[15m 38s] | 🔇 SILENCE       | 82.1% (N) | 0        | Im lặng
+[15m 38s] | 🔇 SILENCE       | 88.2% (N) | 0        | Im lặng
+[15m 39s] | 🔇 SILENCE       | 58.2% (N) | 0        | Im lặng
+[15m 39s] | 🔊 NOISE/OTHER   | 86.6% (N) | 557      | Tiếng ồn/Nói khác
+[15m 40s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[15m 40s] | 🔇 SILENCE       | 87.6% (N) | 0        | Im lặng
+[15m 41s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[15m 41s] | 🔇 SILENCE       | 27.8% (N) | 0        | Im lặng
+[15m 42s] | 🔇 SILENCE       | 89.7% (N) | 0        | Im lặng
+[15m 42s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[15m 43s] | 🔇 SILENCE       | 44.2% (N) | 21       | Im lặng
+[15m 43s] | 🔇 SILENCE       | 90.3% (N) | 338      | Im lặng
+[15m 44s] | 🔇 SILENCE       | 90.5% (N) | 0        | Im lặng
+[15m 44s] | 🔇 SILENCE       | 85.2% (N) | 0        | Im lặng
+[15m 45s] | 🔇 SILENCE       | 85.1% (N) | 0        | Im lặng
+[15m 45s] | 🔇 SILENCE       | 85.4% (N) | 87       | Im lặng
+[15m 46s] | 🔇 SILENCE       | 83.1% (N) | 0        | Im lặng
+[15m 46s] | 🔇 SILENCE       | 84.6% (N) | 0        | Im lặng
+[15m 47s] | 🔇 SILENCE       | 15.5% (N) | 414      | Im lặng
+[15m 47s] | ⚡ DETECTED!    | 92.4%     | 311      | BẮT ĐƯỢC LỆNH!
+[15m 48s] | 🔇 SILENCE       | 92.4% (N) | 0        | Im lặng
+[15m 48s] | 🔇 SILENCE       | 88.3% (N) | 6        | Im lặng
+[15m 49s] | 🔊 NOISE/OTHER   | 37.9% (N) | 1384     | Tiếng ồn/Nói khác
+[15m 49s] | ⚡ DETECTED!    | 94.9%     | 0        | BẮT ĐƯỢC LỆNH!
+[15m 51s] | 🔇 SILENCE       | 85.3% (N) | 27       | Im lặng
+[15m 52s] | 🔇 SILENCE       | 54.2% (N) | 0        | Im lặng
+[15m 52s] | 🔇 SILENCE       | 87.2% (N) | 0        | Im lặng
+[15m 53s] | 🔇 SILENCE       | 64.1% (N) | 123      | Im lặng
+[15m 53s] | 🔇 SILENCE       | 56.5% (N) | 121      | Im lặng
+[15m 54s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[15m 54s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[15m 55s] | 🔇 SILENCE       | 78.3% (N) | 64       | Im lặng
+[15m 55s] | 🔊 NOISE/OTHER   | 8.4% (N) | 797      | Tiếng ồn/Nói khác
+[15m 55s] | ⚡ DETECTED!    | 92.5%     | 73       | BẮT ĐƯỢC LỆNH!
+[15m 56s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[15m 57s] | 🔊 NOISE/OTHER   | 69.1% (N) | 3122     | Tiếng ồn/Nói khác
+[15m 57s] | 🔇 SILENCE       | 74.6% (N) | 0        | Im lặng
+[15m 58s] | 🔇 SILENCE       | 86.0% (N) | 0        | Im lặng
+[15m 58s] | 🔇 SILENCE       | 89.0% (N) | 0        | Im lặng
+[15m 59s] | 🔊 NOISE/OTHER   | 38.8% (N) | 2739     | Tiếng ồn/Nói khác
+[15m 59s] | ⚡ DETECTED!    | 92.3%     | 52       | BẮT ĐƯỢC LỆNH!
+[16m 00s] | 🔇 SILENCE       | 88.6% (N) | 0        | Im lặng
+[16m 01s] | 🔊 NOISE/OTHER   | 75.2% (N) | 2829     | Tiếng ồn/Nói khác
+[16m 02s] | 🔇 SILENCE       | 72.2% (N) | 0        | Im lặng
+[16m 02s] | 🔇 SILENCE       | 88.1% (N) | 6        | Im lặng
+[16m 03s] | ⚡ DETECTED!    | 90.7%     | 539      | BẮT ĐƯỢC LỆNH!
+[16m 04s] | 🔇 SILENCE       | 48.8% (N) | 0        | Im lặng
+[16m 05s] | 🔇 SILENCE       | 83.8% (N) | 491      | Im lặng
+[16m 06s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[16m 06s] | 🔇 SILENCE       | 85.9% (N) | 0        | Im lặng
+[16m 07s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[16m 07s] | 🔇 SILENCE       | 9.6% (N) | 85       | Im lặng
+[16m 08s] | 🔇 SILENCE       | 84.5% (N) | 0        | Im lặng
+[16m 08s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[16m 09s] | 🔊 NOISE/OTHER   | 64.3% (N) | 2932     | Tiếng ồn/Nói khác
+[16m 09s] | ⚡ DETECTED!    | 91.7%     | 988      | BẮT ĐƯỢC LỆNH!
+[16m 10s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[16m 10s] | 🔇 SILENCE       | 91.8% (N) | 337      | Im lặng
+[16m 11s] | 🔇 SILENCE       | 90.1% (N) | 3        | Im lặng
+[16m 11s] | 🔇 SILENCE       | 90.0% (N) | 0        | Im lặng
+[16m 12s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[16m 12s] | 🔇 SILENCE       | 88.3% (N) | 20       | Im lặng
+[16m 13s] | 🔇 SILENCE       | 47.9% (N) | 221      | Im lặng
+[16m 13s] | 🔇 SILENCE       | 93.3% (N) | 0        | Im lặng
+[16m 14s] | 🔇 SILENCE       | 91.1% (N) | 0        | Im lặng
+[16m 14s] | 🔇 SILENCE       | 85.0% (N) | 113      | Im lặng
+[16m 15s] | 🔊 NOISE/OTHER   | 53.0% (N) | 752      | Tiếng ồn/Nói khác
+[16m 15s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[16m 16s] | 🔇 SILENCE       | 91.6% (N) | 0        | Im lặng
+[16m 16s] | 🔊 NOISE/OTHER   | 82.9% (N) | 653      | Tiếng ồn/Nói khác
+[16m 17s] | ⚡ DETECTED!    | 93.4%     | 231      | BẮT ĐƯỢC LỆNH!
+[16m 18s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[16m 18s] | 🔊 NOISE/OTHER   | 81.8% (N) | 512      | Tiếng ồn/Nói khác
+[16m 19s] | 🔇 SILENCE       | 24.9% (N) | 0        | Im lặng
+[16m 20s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[16m 20s] | 🔊 NOISE/OTHER   | 81.3% (N) | 805      | Tiếng ồn/Nói khác
+[16m 21s] | 🔇 SILENCE       | 52.2% (N) | 298      | Im lặng
+[16m 21s] | 🔇 SILENCE       | 78.9% (N) | 0        | Im lặng
+[16m 22s] | 🔇 SILENCE       | 87.0% (N) | 0        | Im lặng
+[16m 22s] | 🔊 NOISE/OTHER   | 90.2% (N) | 582      | Tiếng ồn/Nói khác
+[16m 23s] | ⚡ DETECTED!    | 92.5%     | 431      | BẮT ĐƯỢC LỆNH!
+[16m 24s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[16m 25s] | 🔇 SILENCE       | 54.0% (N) | 50       | Im lặng
+[16m 26s] | 🔇 SILENCE       | 31.3% (N) | 0        | Im lặng
+[16m 26s] | 🔇 SILENCE       | 89.3% (N) | 0        | Im lặng
+[16m 27s] | 🔇 SILENCE       | 76.9% (N) | 43       | Im lặng
+[16m 27s] | 🔊 NOISE/OTHER   | 69.3% (N) | 4046     | Tiếng ồn/Nói khác
+[16m 28s] | 🔇 SILENCE       | 84.0% (N) | 0        | Im lặng
+[16m 28s] | 🔇 SILENCE       | 78.9% (N) | 0        | Im lặng
+[16m 29s] | 🔇 SILENCE       | 76.1% (N) | 389      | Im lặng
+[16m 29s] | ⚡ DETECTED!    | 95.5%     | 4104     | BẮT ĐƯỢC LỆNH!
+[16m 30s] | 🔇 SILENCE       | 88.6% (N) | 0        | Im lặng
+[16m 31s] | 🔊 NOISE/OTHER   | 37.3% (N) | 2731     | Tiếng ồn/Nói khác
+[16m 32s] | 🔇 SILENCE       | 44.2% (N) | 0        | Im lặng
+[16m 32s] | 🔇 SILENCE       | 75.6% (N) | 0        | Im lặng
+[16m 33s] | 🔇 SILENCE       | 73.0% (N) | 153      | Im lặng
+[16m 33s] | ⚡ DETECTED!    | 90.5%     | 435      | BẮT ĐƯỢC LỆNH!
+[16m 34s] | 🔇 SILENCE       | 70.6% (N) | 0        | Im lặng
+[16m 35s] | 🔇 SILENCE       | 75.9% (N) | 15       | Im lặng
+[16m 35s] | 🔊 NOISE/OTHER   | 88.1% (N) | 3588     | Tiếng ồn/Nói khác
+[16m 36s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[16m 36s] | 🔇 SILENCE       | 83.8% (N) | 0        | Im lặng
+[16m 37s] | 🔊 NOISE/OTHER   | 92.2% (N) | 7016     | Tiếng ồn/Nói khác
+[16m 37s] | 🔊 NOISE/OTHER   | 72.3% (N) | 2007     | Tiếng ồn/Nói khác
+[16m 38s] | 🔇 SILENCE       | 55.0% (N) | 0        | Im lặng
+[16m 38s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[16m 39s] | 🔊 NOISE/OTHER   | 75.4% (N) | 1686     | Tiếng ồn/Nói khác
+[16m 39s] | 🔇 SILENCE       | 92.8% (N) | 56       | Im lặng
+[16m 40s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[16m 40s] | 🔇 SILENCE       | 84.6% (N) | 0        | Im lặng
+[16m 41s] | 🔇 SILENCE       | 67.6% (N) | 27       | Im lặng
+[16m 41s] | ⚡ DETECTED!    | 95.6%     | 1749     | BẮT ĐƯỢC LỆNH!
+[16m 42s] | 🔇 SILENCE       | 74.2% (N) | 0        | Im lặng
+[16m 43s] | 🔇 SILENCE       | 85.5% (N) | 167      | Im lặng
+[16m 43s] | 🔇 SILENCE       | 81.1% (N) | 131      | Im lặng
+[16m 44s] | 🔇 SILENCE       | 79.0% (N) | 0        | Im lặng
+[16m 44s] | 🔇 SILENCE       | 85.0% (N) | 0        | Im lặng
+[16m 45s] | 🔇 SILENCE       | 73.7% (N) | 70       | Im lặng
+[16m 45s] | ⚡ DETECTED!    | 94.6%     | 1517     | BẮT ĐƯỢC LỆNH!
+[16m 46s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[16m 47s] | 🔇 SILENCE       | 11.3% (N) | 161      | Im lặng
+[16m 48s] | 🔇 SILENCE       | 38.6% (N) | 0        | Im lặng
+[16m 48s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[16m 49s] | 🔊 NOISE/OTHER   | 16.2% (N) | 514      | Tiếng ồn/Nói khác
+[16m 49s] | ⚡ DETECTED!    | 92.6%     | 1293     | BẮT ĐƯỢC LỆNH!
+[16m 50s] | 🔇 SILENCE       | 87.9% (N) | 0        | Im lặng
+[16m 50s] | 🔊 NOISE/OTHER   | 85.1% (N) | 1127     | Tiếng ồn/Nói khác
+[16m 51s] | 🔇 SILENCE       | 91.1% (N) | 0        | Im lặng
+[16m 52s] | 🔇 SILENCE       | 88.0% (N) | 0        | Im lặng
+[16m 52s] | 🔇 SILENCE       | 88.4% (N) | 11       | Im lặng
+[16m 53s] | 🔇 SILENCE       | 93.3% (N) | 11       | Im lặng
+[16m 53s] | 🔇 SILENCE       | 92.6% (N) | 0        | Im lặng
+[16m 54s] | 🔇 SILENCE       | 88.5% (N) | 0        | Im lặng
+[16m 54s] | 🔇 SILENCE       | 90.9% (N) | 45       | Im lặng
+[16m 55s] | ⚡ DETECTED!    | 93.1%     | 303      | BẮT ĐƯỢC LỆNH!
+[16m 56s] | 🔇 SILENCE       | 84.2% (N) | 172      | Im lặng
+[16m 57s] | 🔇 SILENCE       | 46.4% (N) | 5        | Im lặng
+[16m 57s] | 🔇 SILENCE       | 89.0% (N) | 0        | Im lặng
+[16m 58s] | 🔇 SILENCE       | 90.4% (N) | 0        | Im lặng
+[16m 58s] | 🔇 SILENCE       | 84.4% (N) | 308      | Im lặng
+[16m 59s] | 🔇 SILENCE       | 92.8% (N) | 0        | Im lặng
+[16m 59s] | 🔇 SILENCE       | 86.4% (N) | 0        | Im lặng
+[17m 00s] | 🔇 SILENCE       | 86.6% (N) | 12       | Im lặng
+[17m 00s] | 🔊 NOISE/OTHER   | 66.6% (N) | 1360     | Tiếng ồn/Nói khác
+[17m 01s] | 🔇 SILENCE       | 91.8% (N) | 2        | Im lặng
+[17m 01s] | 🔇 SILENCE       | 91.6% (N) | 0        | Im lặng
+[17m 02s] | 🔇 SILENCE       | 86.9% (N) | 82       | Im lặng
+[17m 02s] | ⚡ DETECTED!    | 93.9%     | 98       | BẮT ĐƯỢC LỆNH!
+[17m 04s] | 🔇 SILENCE       | 91.8% (N) | 0        | Im lặng
+[17m 04s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[17m 05s] | 🔇 SILENCE       | 5.6% (N) | 269      | Im lặng
+[17m 05s] | 🔇 SILENCE       | 73.7% (N) | 0        | Im lặng
+[17m 06s] | 🔇 SILENCE       | 85.9% (N) | 0        | Im lặng
+[17m 06s] | 🔇 SILENCE       | 75.8% (N) | 285      | Im lặng
+[17m 06s] | ⚡ DETECTED!    | 93.5%     | 4642     | BẮT ĐƯỢC LỆNH!
+[17m 08s] | 🔇 SILENCE       | 89.8% (N) | 0        | Im lặng
+[17m 08s] | 🔇 SILENCE       | 80.6% (N) | 297      | Im lặng
+[17m 09s] | 🔇 SILENCE       | 45.3% (N) | 0        | Im lặng
+[17m 10s] | 🔇 SILENCE       | 84.7% (N) | 0        | Im lặng
+[17m 10s] | 🔊 NOISE/OTHER   | 83.4% (N) | 2359     | Tiếng ồn/Nói khác
+[17m 10s] | ⚡ DETECTED!    | 95.8%     | 690      | BẮT ĐƯỢC LỆNH!
+[17m 12s] | 🔇 SILENCE       | 87.3% (N) | 0        | Im lặng
+[17m 12s] | 🔊 NOISE/OTHER   | 87.3% (N) | 1160     | Tiếng ồn/Nói khác
+[17m 13s] | 🔇 SILENCE       | 90.3% (N) | 49       | Im lặng
+[17m 13s] | 🔇 SILENCE       | 89.7% (N) | 0        | Im lặng
+[17m 14s] | 🔇 SILENCE       | 87.7% (N) | 0        | Im lặng
+[17m 14s] | 🔇 SILENCE       | 83.7% (N) | 11       | Im lặng
+[17m 15s] | 🔊 NOISE/OTHER   | 39.7% (N) | 528      | Tiếng ồn/Nói khác
+[17m 15s] | 🔇 SILENCE       | 94.8% (N) | 0        | Im lặng
+[17m 16s] | 🔇 SILENCE       | 83.3% (N) | 0        | Im lặng
+[17m 16s] | 🔇 SILENCE       | 83.8% (N) | 174      | Im lặng
+[17m 17s] | ⚡ DETECTED!    | 95.9%     | 3042     | BẮT ĐƯỢC LỆNH!
+[17m 18s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[17m 18s] | 🔇 SILENCE       | 34.1% (N) | 10       | Im lặng
+[17m 19s] | 🔊 NOISE/OTHER   | 76.9% (N) | 8531     | Tiếng ồn/Nói khác
+[17m 19s] | 🔇 SILENCE       | 94.7% (N) | 0        | Im lặng
+[17m 20s] | 🔇 SILENCE       | 85.0% (N) | 0        | Im lặng
+[17m 20s] | 🔇 SILENCE       | 27.5% (N) | 156      | Im lặng
+[17m 20s] | ⚡ DETECTED!    | 90.9%     | 1124     | BẮT ĐƯỢC LỆNH!
+[17m 22s] | 🔇 SILENCE       | 79.9% (N) | 0        | Im lặng
+[17m 22s] | 🔊 NOISE/OTHER   | 31.4% (N) | 5810     | Tiếng ồn/Nói khác
+[17m 23s] | 🔇 SILENCE       | 65.6% (N) | 0        | Im lặng
+[17m 24s] | 🔇 SILENCE       | 83.6% (N) | 0        | Im lặng
+[17m 24s] | 🔇 SILENCE       | 47.9% (N) | 1        | Im lặng
+[17m 25s] | 🔇 SILENCE       | 82.5% (N) | 105      | Im lặng
+[17m 25s] | 🔇 SILENCE       | 92.1% (N) | 0        | Im lặng
+[17m 26s] | 🔇 SILENCE       | 87.6% (N) | 0        | Im lặng
+[17m 26s] | 🔊 NOISE/OTHER   | 72.6% (N) | 1942     | Tiếng ồn/Nói khác
+[17m 26s] | ⚡ DETECTED!    | 95.6%     | 1258     | BẮT ĐƯỢC LỆNH!
+[17m 28s] | 🔇 SILENCE       | 85.9% (N) | 0        | Im lặng
+[17m 28s] | 🔊 NOISE/OTHER   | 23.0% (N) | 2047     | Tiếng ồn/Nói khác
+[17m 29s] | 🔇 SILENCE       | 85.0% (N) | 0        | Im lặng
+[17m 30s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[17m 30s] | 🔇 SILENCE       | 46.0% (N) | 337      | Im lặng
+[17m 30s] | ⚡ DETECTED!    | 92.5%     | 271      | BẮT ĐƯỢC LỆNH!
+[17m 31s] | 🔇 SILENCE       | 77.7% (N) | 0        | Im lặng
+[17m 32s] | 🔇 SILENCE       | 78.6% (N) | 13       | Im lặng
+[17m 32s] | 🔊 NOISE/OTHER   | 17.6% (N) | 1915     | Tiếng ồn/Nói khác
+[17m 33s] | ⚡ DETECTED!    | 99.2%     | 0        | BẮT ĐƯỢC LỆNH!
+[17m 34s] | 🔇 SILENCE       | 36.7% (N) | 28       | Im lặng
+[17m 35s] | 🔇 SILENCE       | 11.9% (N) | 29       | Im lặng
+[17m 35s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[17m 36s] | 🔇 SILENCE       | 87.0% (N) | 0        | Im lặng
+[17m 36s] | 🔇 SILENCE       | 37.7% (N) | 14       | Im lặng
+[17m 37s] | 🔊 NOISE/OTHER   | 4.6% (N) | 1010     | Tiếng ồn/Nói khác
+[17m 37s] | ⚡ DETECTED!    | 92.5%     | 1728     | BẮT ĐƯỢC LỆNH!
+[17m 38s] | 🔇 SILENCE       | 86.9% (N) | 184      | Im lặng
+[17m 39s] | 🔇 SILENCE       | 73.8% (N) | 394      | Im lặng
+[17m 39s] | 🔇 SILENCE       | 80.7% (N) | 0        | Im lặng
+[17m 40s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[17m 40s] | 🔊 NOISE/OTHER   | 46.5% (N) | 5234     | Tiếng ồn/Nói khác
+[17m 41s] | 🔇 SILENCE       | 80.9% (N) | 51       | Im lặng
+[17m 41s] | 🔇 SILENCE       | 79.6% (N) | 0        | Im lặng
+[17m 42s] | 🔇 SILENCE       | 85.4% (N) | 1        | Im lặng
+[17m 42s] | 🔊 NOISE/OTHER   | 37.0% (N) | 668      | Tiếng ồn/Nói khác
+[17m 43s] | 🔇 SILENCE       | 93.5% (N) | 11       | Im lặng
+[17m 43s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[17m 44s] | 🔇 SILENCE       | 88.0% (N) | 9        | Im lặng
+[17m 45s] | 🔇 SILENCE       | 79.4% (N) | 201      | Im lặng
+[17m 45s] | 🔇 SILENCE       | 95.4% (N) | 0        | Im lặng
+[17m 46s] | 🔇 SILENCE       | 83.9% (N) | 8        | Im lặng
+[17m 46s] | 🔇 SILENCE       | 9.6% (N) | 441      | Im lặng
+[17m 47s] | ⚡ DETECTED!    | 90.8%     | 1607     | BẮT ĐƯỢC LỆNH!
+[17m 48s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[17m 48s] | 🔇 SILENCE       | 12.4% (N) | 127      | Im lặng
+[17m 49s] | 🔇 SILENCE       | 74.3% (N) | 0        | Im lặng
+[17m 50s] | 🔇 SILENCE       | 89.7% (N) | 0        | Im lặng
+[17m 50s] | 🔊 NOISE/OTHER   | 21.0% (N) | 3851     | Tiếng ồn/Nói khác
+[17m 50s] | ⚡ DETECTED!    | 93.3%     | 170      | BẮT ĐƯỢC LỆNH!
+[17m 52s] | 🔇 SILENCE       | 89.6% (N) | 0        | Im lặng
+[17m 52s] | 🔊 NOISE/OTHER   | 11.5% (N) | 809      | Tiếng ồn/Nói khác
+[17m 53s] | 🔇 SILENCE       | 64.5% (N) | 0        | Im lặng
+[17m 53s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[17m 54s] | 🔇 SILENCE       | 49.8% (N) | 2        | Im lặng
+[17m 54s] | 🔊 NOISE/OTHER   | 88.5% (N) | 1058     | Tiếng ồn/Nói khác
+[17m 55s] | 🔇 SILENCE       | 85.6% (N) | 0        | Im lặng
+[17m 55s] | 🔇 SILENCE       | 87.7% (N) | 0        | Im lặng
+[17m 56s] | 🔇 SILENCE       | 84.0% (N) | 121      | Im lặng
+[17m 56s] | 🔇 SILENCE       | 26.4% (N) | 256      | Im lặng
+[17m 57s] | 🔇 SILENCE       | 81.3% (N) | 0        | Im lặng
+[17m 57s] | 🔇 SILENCE       | 89.2% (N) | 0        | Im lặng
+[17m 58s] | 🔊 NOISE/OTHER   | 65.3% (N) | 1837     | Tiếng ồn/Nói khác
+[17m 58s] | 🔊 NOISE/OTHER   | 37.0% (N) | 1901     | Tiếng ồn/Nói khác
+[17m 59s] | 🔇 SILENCE       | 93.0% (N) | 0        | Im lặng
+[17m 59s] | 🔇 SILENCE       | 86.1% (N) | 0        | Im lặng
+[18m 00s] | 🔇 SILENCE       | 38.8% (N) | 184      | Im lặng
+[18m 00s] | ⚡ DETECTED!    | 96.5%     | 550      | BẮT ĐƯỢC LỆNH!
+[18m 01s] | 🔇 SILENCE       | 81.4% (N) | 166      | Im lặng
+[18m 02s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[18m 02s] | 🔇 SILENCE       | 87.5% (N) | 0        | Im lặng
+[18m 03s] | 🔇 SILENCE       | 77.7% (N) | 99       | Im lặng
+[18m 03s] | ⚡ DETECTED!    | 96.8%     | 401      | BẮT ĐƯỢC LỆNH!
+[18m 04s] | 🔇 SILENCE       | 92.1% (N) | 0        | Im lặng
+[18m 05s] | 🔇 SILENCE       | 76.9% (N) | 382      | Im lặng
+[18m 06s] | 🔇 SILENCE       | 77.9% (N) | 0        | Im lặng
+[18m 06s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[18m 07s] | 🔇 SILENCE       | 79.5% (N) | 158      | Im lặng
+[18m 07s] | ⚡ DETECTED!    | 95.2%     | 122      | BẮT ĐƯỢC LỆNH!
+[18m 08s] | 🔇 SILENCE       | 82.0% (N) | 0        | Im lặng
+[18m 09s] | 🔊 NOISE/OTHER   | 91.8% (N) | 5614     | Tiếng ồn/Nói khác
+[18m 09s] | 🔇 SILENCE       | 93.3% (N) | 200      | Im lặng
+[18m 10s] | 🔇 SILENCE       | 87.1% (N) | 0        | Im lặng
+[18m 10s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[18m 11s] | 🔊 NOISE/OTHER   | 11.0% (N) | 1090     | Tiếng ồn/Nói khác
+[18m 11s] | ⚡ DETECTED!    | 93.2%     | 885      | BẮT ĐƯỢC LỆNH!
+[18m 12s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[18m 13s] | 🔇 SILENCE       | 81.0% (N) | 21       | Im lặng
+[18m 13s] | 🔇 SILENCE       | 40.9% (N) | 6        | Im lặng
+[18m 14s] | 🔇 SILENCE       | 89.9% (N) | 0        | Im lặng
+[18m 14s] | 🔇 SILENCE       | 87.8% (N) | 0        | Im lặng
+[18m 15s] | 🔇 SILENCE       | 62.9% (N) | 74       | Im lặng
+[18m 15s] | ⚡ DETECTED!    | 93.4%     | 1907     | BẮT ĐƯỢC LỆNH!
+[18m 16s] | 🔇 SILENCE       | 79.9% (N) | 0        | Im lặng
+[18m 17s] | 🔇 SILENCE       | 85.3% (N) | 75       | Im lặng
+[18m 17s] | 🔇 SILENCE       | 28.9% (N) | 85       | Im lặng
+[18m 18s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[18m 18s] | 🔇 SILENCE       | 90.8% (N) | 0        | Im lặng
+[18m 19s] | 🔇 SILENCE       | 83.4% (N) | 78       | Im lặng
+[18m 19s] | ⚡ DETECTED!    | 90.3%     | 66       | BẮT ĐƯỢC LỆNH!
+[18m 20s] | 🔇 SILENCE       | 70.7% (N) | 0        | Im lặng
+[18m 21s] | 🔊 NOISE/OTHER   | 60.5% (N) | 732      | Tiếng ồn/Nói khác
+[18m 22s] | 🔇 SILENCE       | 90.3% (N) | 0        | Im lặng
+[18m 23s] | 🔊 NOISE/OTHER   | 79.2% (N) | 677      | Tiếng ồn/Nói khác
+[18m 23s] | ⚡ DETECTED!    | 93.1%     | 396      | BẮT ĐƯỢC LỆNH!
+[18m 24s] | 🔇 SILENCE       | 57.6% (N) | 0        | Im lặng
+[18m 25s] | 🔇 SILENCE       | 74.7% (N) | 187      | Im lặng
+[18m 26s] | ⚡ DETECTED!    | 97.4%     | 0        | BẮT ĐƯỢC LỆNH!
+[18m 27s] | 🔊 NOISE/OTHER   | 46.9% (N) | 2376     | Tiếng ồn/Nói khác
+[18m 28s] | 🔇 SILENCE       | 63.5% (N) | 0        | Im lặng
+[18m 28s] | 🔇 SILENCE       | 88.0% (N) | 0        | Im lặng
+[18m 29s] | 🔊 NOISE/OTHER   | 91.1% (N) | 5323     | Tiếng ồn/Nói khác
+[18m 29s] | 🔇 SILENCE       | 89.3% (N) | 20       | Im lặng
+[18m 30s] | 🔇 SILENCE       | 89.3% (N) | 0        | Im lặng
+[18m 30s] | 🔇 SILENCE       | 91.4% (N) | 0        | Im lặng
+[18m 31s] | 🔊 NOISE/OTHER   | 35.8% (N) | 2270     | Tiếng ồn/Nói khác
+[18m 31s] | ⚡ DETECTED!    | 93.3%     | 611      | BẮT ĐƯỢC LỆNH!
+[18m 32s] | 🔇 SILENCE       | 88.8% (N) | 0        | Im lặng
+[18m 33s] | 🔇 SILENCE       | 85.8% (N) | 37       | Im lặng
+[18m 33s] | 🔇 SILENCE       | 90.5% (N) | 16       | Im lặng
+[18m 34s] | 🔇 SILENCE       | 85.6% (N) | 0        | Im lặng
+[18m 34s] | 🔇 SILENCE       | 87.8% (N) | 0        | Im lặng
+[18m 35s] | 🔇 SILENCE       | 86.0% (N) | 33       | Im lặng
+[18m 35s] | 🔊 NOISE/OTHER   | 91.1% (N) | 4985     | Tiếng ồn/Nói khác
+[18m 36s] | 🔇 SILENCE       | 92.7% (N) | 0        | Im lặng
+[18m 36s] | 🔇 SILENCE       | 76.6% (N) | 0        | Im lặng
+[18m 37s] | 🔇 SILENCE       | 79.9% (N) | 100      | Im lặng
+[18m 37s] | 🔊 NOISE/OTHER   | 32.7% (N) | 1259     | Tiếng ồn/Nói khác
+[18m 38s] | 🔇 SILENCE       | 92.5% (N) | 0        | Im lặng
+[18m 38s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[18m 39s] | 🔊 NOISE/OTHER   | 77.5% (N) | 2635     | Tiếng ồn/Nói khác
+[18m 39s] | 🔇 SILENCE       | 78.4% (N) | 0        | Im lặng
+[18m 40s] | 🔇 SILENCE       | 84.3% (N) | 0        | Im lặng
+[18m 40s] | 🔇 SILENCE       | 86.4% (N) | 13       | Im lặng
+[18m 41s] | 🔇 SILENCE       | 7.7% (N) | 406      | Im lặng
+[18m 41s] | ⚡ DETECTED!    | 90.2%     | 3620     | BẮT ĐƯỢC LỆNH!
+[18m 42s] | 🔇 SILENCE       | 84.4% (N) | 0        | Im lặng
+[18m 42s] | 🔇 SILENCE       | 79.5% (N) | 15       | Im lặng
+[18m 43s] | 🔊 NOISE/OTHER   | 20.8% (N) | 3680     | Tiếng ồn/Nói khác
+[18m 43s] | ⚡ DETECTED!    | 99.6%     | 0        | BẮT ĐƯỢC LỆNH!
+[18m 45s] | 🔊 NOISE/OTHER   | 33.9% (N) | 2905     | Tiếng ồn/Nói khác
+[18m 46s] | 🔇 SILENCE       | 17.1% (N) | 0        | Im lặng
+[18m 46s] | 🔇 SILENCE       | 86.6% (N) | 0        | Im lặng
+[18m 47s] | 🔇 SILENCE       | 28.2% (N) | 40       | Im lặng
+[18m 47s] | ⚡ DETECTED!    | 91.1%     | 352      | BẮT ĐƯỢC LỆNH!
+[18m 48s] | 🔇 SILENCE       | 89.2% (N) | 0        | Im lặng
+[18m 48s] | 🔊 NOISE/OTHER   | 92.1% (N) | 3285     | Tiếng ồn/Nói khác
+[18m 49s] | 🔇 SILENCE       | 89.1% (N) | 16       | Im lặng
+[18m 49s] | 🔇 SILENCE       | 80.6% (N) | 0        | Im lặng
+[18m 50s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[18m 50s] | 🔊 NOISE/OTHER   | 38.9% (N) | 928      | Tiếng ồn/Nói khác
+[18m 51s] | ⚡ DETECTED!    | 94.3%     | 3205     | BẮT ĐƯỢC LỆNH!
+[18m 52s] | 🔇 SILENCE       | 92.2% (N) | 0        | Im lặng
+[18m 52s] | 🔇 SILENCE       | 84.5% (N) | 70       | Im lặng
+[18m 53s] | ⚡ DETECTED!    | 93.7%     | 0        | BẮT ĐƯỢC LỆNH!
+[18m 54s] | 🔇 SILENCE       | 48.0% (N) | 97       | Im lặng
+[18m 56s] | 🔇 SILENCE       | 86.7% (N) | 0        | Im lặng
+[18m 56s] | 🔇 SILENCE       | 41.3% (N) | 253      | Im lặng
+[18m 57s] | 🔊 NOISE/OTHER   | 69.6% (N) | 1482     | Tiếng ồn/Nói khác
+[18m 57s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[18m 58s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[18m 58s] | 🔊 NOISE/OTHER   | 41.2% (N) | 1580     | Tiếng ồn/Nói khác
+[18m 59s] | ⚡ DETECTED!    | 93.4%     | 3872     | BẮT ĐƯỢC LỆNH!
+[19m 00s] | 🔇 SILENCE       | 79.6% (N) | 0        | Im lặng
+[19m 00s] | 🔇 SILENCE       | 80.2% (N) | 46       | Im lặng
+[19m 01s] | ⚡ DETECTED!    | 91.6%     | 0        | BẮT ĐƯỢC LỆNH!
+[19m 02s] | 🔊 NOISE/OTHER   | 42.1% (N) | 4455     | Tiếng ồn/Nói khác
+[19m 03s] | 🔇 SILENCE       | 83.2% (N) | 0        | Im lặng
+[19m 04s] | 🔇 SILENCE       | 91.3% (N) | 0        | Im lặng
+[19m 04s] | 🔇 SILENCE       | 32.5% (N) | 85       | Im lặng
+[19m 05s] | 🔇 SILENCE       | 86.5% (N) | 42       | Im lặng
+[19m 05s] | 🔇 SILENCE       | 91.0% (N) | 0        | Im lặng
+[19m 06s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[19m 06s] | 🔊 NOISE/OTHER   | 83.5% (N) | 910      | Tiếng ồn/Nói khác
+[19m 07s] | 🔇 SILENCE       | 82.9% (N) | 0        | Im lặng
+[19m 08s] | 🔇 SILENCE       | 91.7% (N) | 0        | Im lặng
+[19m 08s] | 🔊 NOISE/OTHER   | 73.1% (N) | 590      | Tiếng ồn/Nói khác
+[19m 09s] | ⚡ DETECTED!    | 95.8%     | 370      | BẮT ĐƯỢC LỆNH!
+[19m 10s] | 🔇 SILENCE       | 87.1% (N) | 0        | Im lặng
+[19m 10s] | 🔇 SILENCE       | 80.0% (N) | 79       | Im lặng
+[19m 11s] | ⚡ DETECTED!    | 94.7%     | 0        | BẮT ĐƯỢC LỆNH!
+[19m 12s] | 🔇 SILENCE       | 55.3% (N) | 315      | Im lặng
+[19m 14s] | 🔇 SILENCE       | 80.7% (N) | 0        | Im lặng
+[19m 14s] | 🔇 SILENCE       | 43.4% (N) | 50       | Im lặng
+[19m 15s] | ⚡ DETECTED!    | 94.3%     | 1252     | BẮT ĐƯỢC LỆNH!
+[19m 16s] | 🔇 SILENCE       | 90.9% (N) | 0        | Im lặng
+[19m 16s] | 🔊 NOISE/OTHER   | 43.0% (N) | 529      | Tiếng ồn/Nói khác
+[19m 17s] | 🔇 SILENCE       | 91.9% (N) | 22       | Im lặng
+[19m 17s] | 🔇 SILENCE       | 88.4% (N) | 0        | Im lặng
+[19m 18s] | 🔇 SILENCE       | 89.7% (N) | 0        | Im lặng
+[19m 18s] | ⚡ DETECTED!    | 94.0%     | 1065     | BẮT ĐƯỢC LỆNH!
+[19m 19s] | 🔇 SILENCE       | 91.6% (N) | 0        | Im lặng
+[19m 20s] | 🔇 SILENCE       | 82.5% (N) | 187      | Im lặng
+[19m 21s] | 🔇 SILENCE       | 90.3% (N) | 39       | Im lặng
+[19m 21s] | 🔇 SILENCE       | 88.0% (N) | 0        | Im lặng
+[19m 22s] | 🔇 SILENCE       | 86.2% (N) | 5        | Im lặng
+[19m 22s] | 🔊 NOISE/OTHER   | 3.3% (N) | 611      | Tiếng ồn/Nói khác
+[19m 23s] | ⚡ DETECTED!    | 94.0%     | 1209     | BẮT ĐƯỢC LỆNH!
+[19m 24s] | 🔇 SILENCE       | 91.6% (N) | 0        | Im lặng
+[19m 24s] | 🔊 NOISE/OTHER   | 26.1% (N) | 3544     | Tiếng ồn/Nói khác
+[19m 25s] | 🔇 SILENCE       | 65.4% (N) | 0        | Im lặng
+[19m 26s] | 🔇 SILENCE       | 72.2% (N) | 0        | Im lặng
+[19m 26s] | 🔇 SILENCE       | 73.4% (N) | 0        | Im lặng
+[19m 27s] | 🔊 NOISE/OTHER   | 74.6% (N) | 1182     | Tiếng ồn/Nói khác
+[19m 27s] | ⚡ DETECTED!    | 96.7%     | 0        | BẮT ĐƯỢC LỆNH!
+[19m 28s] | 🔊 NOISE/OTHER   | 76.5% (N) | 1075     | Tiếng ồn/Nói khác
+[19m 29s] | 🔇 SILENCE       | 67.1% (N) | 0        | Im lặng
+[19m 30s] | 🔇 SILENCE       | 85.5% (N) | 0        | Im lặng
+[19m 30s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[19m 31s] | 🔇 SILENCE       | 16.3% (N) | 54       | Im lặng
+[19m 31s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[19m 32s] | 🔇 SILENCE       | 92.3% (N) | 0        | Im lặng
+[19m 32s] | 🔊 NOISE/OTHER   | 40.4% (N) | 1206     | Tiếng ồn/Nói khác
+[19m 33s] | ⚡ DETECTED!    | 97.0%     | 1912     | BẮT ĐƯỢC LỆNH!
+[19m 34s] | 🔇 SILENCE       | 89.4% (N) | 0        | Im lặng
+[19m 34s] | 🔊 NOISE/OTHER   | 40.3% (N) | 2007     | Tiếng ồn/Nói khác
+[19m 35s] | 🔇 SILENCE       | 62.1% (N) | 0        | Im lặng
+[19m 36s] | 🔇 SILENCE       | 90.6% (N) | 0        | Im lặng
+[19m 36s] | 🔇 SILENCE       | 74.2% (N) | 1        | Im lặng
+[19m 37s] | 🔊 NOISE/OTHER   | 25.9% (N) | 5309     | Tiếng ồn/Nói khác
+[19m 37s] | ⚡ DETECTED!    | 97.6%     | 1        | BẮT ĐƯỢC LỆNH!
+[19m 38s] | 🔇 SILENCE       | 64.6% (N) | 198      | Im lặng
+[19m 39s] | 🔇 SILENCE       | 82.1% (N) | 0        | Im lặng
+[19m 40s] | 🔇 SILENCE       | 83.5% (N) | 0        | Im lặng
+[19m 40s] | 🔇 SILENCE       | 74.3% (N) | 68       | Im lặng
+[19m 40s] | ⚡ DETECTED!    | 94.8%     | 108      | BẮT ĐƯỢC LỆNH!
+[19m 42s] | 🔇 SILENCE       | 69.4% (N) | 0        | Im lặng
+[19m 42s] | 🔇 SILENCE       | 58.5% (N) | 6        | Im lặng
+[19m 43s] | 🔊 NOISE/OTHER   | 1.2% (N) | 2382     | Tiếng ồn/Nói khác
+[19m 43s] | 🔇 SILENCE       | 49.9% (N) | 0        | Im lặng
+[19m 44s] | 🔇 SILENCE       | 88.1% (N) | 0        | Im lặng
+[19m 44s] | 🔊 NOISE/OTHER   | 62.5% (N) | 2029     | Tiếng ồn/Nói khác
+[19m 45s] | 🔇 SILENCE       | 79.8% (N) | 7        | Im lặng
+[19m 45s] | 🔇 SILENCE       | 87.5% (N) | 0        | Im lặng
+[19m 46s] | 🔇 SILENCE       | 84.3% (N) | 0        | Im lặng
+[19m 46s] | 🔇 SILENCE       | 9.5% (N) | 418      | Im lặng
+[19m 46s] | ⚡ DETECTED!    | 93.3%     | 340      | BẮT ĐƯỢC LỆNH!
+[19m 47s] | 🔇 SILENCE       | 93.7% (N) | 0        | Im lặng
+
+==================================================
+🎯 TỔNG KẾT: Phát hiện 236 lần.
+📍 Tại các mốc: ['00m 03s', '00m 12s', '00m 20s', '00m 24s', '00m 32s', '00m 34s', '00m 43s', '00m 46s', '00m 55s', '00m 58s', '01m 03s', '01m 06s', '01m 11s', '01m 17s', '01m 21s', '01m 25s', '01m 29s', '01m 35s', '01m 41s', '01m 45s', '01m 51s', '01m 59s', '02m 01s', '02m 05s', '02m 07s', '02m 13s', '02m 25s', '02m 31s', '02m 39s', '02m 43s', '02m 45s', '02m 49s', '02m 53s', '02m 57s', '03m 01s', '03m 03s', '03m 09s', '03m 12s', '03m 16s', '03m 20s', '03m 24s', '03m 29s', '03m 32s', '03m 44s', '03m 48s', '03m 52s', '03m 55s', '03m 58s', '04m 04s', '04m 10s', '04m 14s', '04m 18s', '04m 22s', '04m 30s', '04m 38s', '04m 42s', '04m 48s', '04m 52s', '04m 56s', '05m 02s', '05m 12s', '05m 16s', '05m 20s', '05m 22s', '05m 33s', '05m 39s', '05m 41s', '05m 47s', '05m 51s', '05m 55s', '05m 57s', '06m 01s', '06m 05s', '06m 17s', '06m 21s', '06m 25s', '06m 29s', '06m 33s', '06m 37s', '06m 44s', '06m 54s', '06m 58s', '07m 02s', '07m 04s', '07m 12s', '07m 16s', '07m 20s', '07m 24s', '07m 26s', '07m 30s', '07m 38s', '07m 44s', '07m 50s', '07m 54s', '07m 57s', '08m 04s', '08m 08s', '08m 12s', '08m 18s', '08m 24s', '08m 32s', '08m 37s', '08m 44s', '08m 47s', '08m 55s', '08m 59s', '09m 02s', '09m 05s', '09m 12s', '09m 23s', '09m 29s', '09m 33s', '09m 41s', '09m 46s', '09m 49s', '09m 52s', '09m 56s', '10m 02s', '10m 12s', '10m 16s', '10m 22s', '10m 28s', '10m 31s', '10m 37s', '10m 43s', '10m 51s', '10m 54s', '11m 01s', '11m 04s', '11m 12s', '11m 16s', '11m 22s', '11m 26s', '11m 32s', '11m 36s', '11m 40s', '11m 48s', '11m 52s', '11m 58s', '12m 02s', '12m 09s', '12m 13s', '12m 17s', '12m 20s', '12m 25s', '12m 30s', '12m 34s', '12m 38s', '12m 40s', '12m 44s', '12m 48s', '12m 54s', '13m 00s', '13m 05s', '13m 09s', '13m 13s', '13m 18s', '13m 22s', '13m 25s', '13m 31s', '13m 34s', '13m 39s', '13m 44s', '13m 57s', '14m 00s', '14m 03s', '14m 07s', '14m 11s', '14m 15s', '14m 20s', '14m 23s', '14m 37s', '14m 41s', '14m 45s', '14m 48s', '14m 51s', '14m 55s', '15m 03s', '15m 11s', '15m 15s', '15m 19s', '15m 22s', '15m 27s', '15m 30s', '15m 34s', '15m 47s', '15m 49s', '15m 55s', '15m 59s', '16m 03s', '16m 09s', '16m 17s', '16m 23s', '16m 29s', '16m 33s', '16m 41s', '16m 45s', '16m 49s', '16m 55s', '17m 02s', '17m 06s', '17m 10s', '17m 17s', '17m 20s', '17m 26s', '17m 30s', '17m 33s', '17m 37s', '17m 47s', '17m 50s', '18m 00s', '18m 03s', '18m 07s', '18m 11s', '18m 15s', '18m 19s', '18m 23s', '18m 26s', '18m 31s', '18m 41s', '18m 43s', '18m 47s', '18m 51s', '18m 53s', '18m 59s', '19m 01s', '19m 09s', '19m 11s', '19m 15s', '19m 18s', '19m 23s', '19m 27s', '19m 33s', '19m 37s', '19m 40s', '19m 46s']
+==================================================

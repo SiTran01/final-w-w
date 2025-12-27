@@ -1,0 +1,600 @@
+1.00s - 1.51s | NOISE     | d78858d9_nohash_0stop.wav
+2.51s - 3.51s | NOISE     | d21fd169_nohash_2stop.wav
+4.51s - 5.29s | NOISE     | 679e9a95_nohash_0visual.wav
+6.29s - 7.29s | NOISE     | 2aec99ec_nohash_0.wav
+8.29s - 9.29s | NOISE     | trap_eleven_012.wav
+10.29s - 10.84s | NOISE     | 00761705_nohash_0n.wav
+11.84s - 12.84s | WAKE WORD | f0ebef1b_nohash_0.wav
+13.84s - 14.84s | WAKE WORD | 61482e52_nohash_3.wav
+15.84s - 16.84s | NOISE     | 11b1df78_nohash_0.wav
+17.84s - 18.84s | NOISE     | 1dc86f91_nohash_4three.wav
+19.84s - 20.84s | NOISE     | typing_trap_106.wav
+21.84s - 22.84s | NOISE     | 11b1df78_nohash_0house.wav
+23.84s - 24.84s | WAKE WORD | 4c3cddb8_nohash_4.wav
+25.84s - 26.49s | WAKE WORD | 55feffd5_nohash_0.wav
+27.49s - 28.49s | NOISE     | trap_eleven_005.wav
+29.49s - 30.49s | NOISE     | trap_even_017.wav
+31.49s - 32.49s | NOISE     | trap_seventh_057.wav
+33.49s - 34.49s | WAKE WORD | eb0676ec_nohash_3.wav
+35.49s - 36.25s | WAKE WORD | 3ee0fc39_nohash_0.wav
+37.25s - 38.25s | NOISE     | 96cd0255_nohash_0.wav
+39.25s - 40.25s | NOISE     | fb7eb481_nohash_1five.wav
+41.25s - 42.25s | NOISE     | 3aa6f4e2_nohash_0nine.wav
+43.25s - 44.25s | NOISE     | 3aa6f4e2_nohash_1stop.wav
+45.25s - 46.18s | WAKE WORD | 4407ba92_nohash_1.wav
+47.18s - 48.18s | NOISE     | 2aca1e72_nohash_6one.wav
+49.18s - 50.18s | NOISE     | 42a99aec_nohash_4visual.wav
+51.18s - 52.18s | NOISE     | 0a2b400e_nohash_4stop.wav
+53.18s - 53.99s | WAKE WORD | 794cdfc5_nohash_0.wav
+54.99s - 55.99s | WAKE WORD | ca4d5368_nohash_0.wav
+56.99s - 57.99s | NOISE     | trap_second_005.wav
+58.99s - 59.99s | WAKE WORD | fb7eb481_nohash_4.wav
+60.99s - 61.99s | NOISE     | 1eddce1d_nohash_1nine.wav
+62.99s - 63.99s | NOISE     | 0d2bcf9d_nohash_0stop.wav
+64.99s - 65.99s | WAKE WORD | 4c3cddb8_nohash_2.wav
+66.99s - 67.99s | WAKE WORD | 1ba20be2_nohash_0.wav
+68.99s - 69.99s | NOISE     | eb3d8eb1_nohash_0five.wav
+70.99s - 71.99s | NOISE     | 9c59dd28_nohash_0house.wav
+72.99s - 73.99s | NOISE     | 0e5193e6_nohash_0one.wav
+74.99s - 75.99s | NOISE     | d264f7b6_nohash_0.wav
+76.99s - 77.99s | WAKE WORD | e882abb2_nohash_1.wav
+78.99s - 79.99s | NOISE     | 1afd49bf_nohash_1.wav
+80.99s - 81.99s | WAKE WORD | a9ca1818_nohash_0.wav
+82.99s - 83.99s | NOISE     | aba19127_nohash_1one.wav
+84.99s - 85.99s | WAKE WORD | 2927c601_nohash_1.wav
+86.99s - 87.99s | NOISE     | 0f250098_nohash_1nine.wav
+88.99s - 89.99s | NOISE     | trap_september_034.wav
+90.99s - 91.99s | NOISE     | trap_september_006.wav
+92.99s - 93.99s | NOISE     | 234d6a48_nohash_0.wav
+94.99s - 95.99s | NOISE     | d84829e0_nohash_0stop.wav
+96.99s - 97.78s | NOISE     | ab81c9c8_nohash_2.wav
+98.78s - 99.78s | NOISE     | trap_eleven_004.wav
+100.78s - 101.78s | WAKE WORD | a045368c_nohash_2.wav
+102.78s - 103.78s | WAKE WORD | 551e42e8_nohash_1.wav
+104.78s - 105.78s | WAKE WORD | a1dd919f_nohash_0.wav
+106.78s - 107.78s | NOISE     | typing_trap_031.wav
+108.78s - 109.78s | NOISE     | ccca5655_nohash_0stop.wav
+110.78s - 111.78s | NOISE     | 1afd49bf_nohash_2three.wav
+112.78s - 113.78s | NOISE     | 1b627376_nohash_1.wav
+114.78s - 115.78s | NOISE     | trap_eleven_042.wav
+116.78s - 117.78s | NOISE     | 981e2a16_nohash_1n.wav
+118.78s - 119.76s | NOISE     | 1c50d874_nohash_0house.wav
+120.76s - 121.76s | WAKE WORD | 28ed6bc9_nohash_3.wav
+122.76s - 123.76s | NOISE     | trap_seventh_040.wav
+124.76s - 125.76s | WAKE WORD | fd32732a_nohash_0.wav
+126.76s - 127.76s | WAKE WORD | f8f60f59_nohash_1.wav
+128.76s - 129.76s | WAKE WORD | e882abb2_nohash_2.wav
+130.76s - 131.76s | NOISE     | 0f250098_nohash_0.wav
+132.76s - 133.76s | NOISE     | trap_several_015n.wav
+134.76s - 135.76s | NOISE     | trap_eleven_017.wav
+136.76s - 137.76s | NOISE     | 0f250098_nohash_1house.wav
+138.76s - 139.76s | NOISE     | a489191a_nohash_3stop.wav
+140.76s - 141.76s | NOISE     | 87070229_nohash_2.wav
+142.76s - 143.76s | NOISE     | 1dc86f91_nohash_1.wav
+144.76s - 145.76s | WAKE WORD | 56eb74ae_nohash_1.wav
+146.76s - 147.76s | WAKE WORD | f19c1390_nohash_4.wav
+148.76s - 149.76s | NOISE     | 8f0d3c27_nohash_1.wav
+150.76s - 151.76s | WAKE WORD | 64df20d8_nohash_1.wav
+152.76s - 153.76s | NOISE     | 171edea9_nohash_2visual.wav
+154.76s - 155.76s | NOISE     | fb727898_nohash_4five.wav
+156.76s - 157.76s | NOISE     | trap_seventy_030n.wav
+158.76s - 159.76s | NOISE     | trap_september_022.wav
+160.76s - 161.76s | NOISE     | 8c888bbb_nohash_0house.wav
+162.76s - 163.76s | NOISE     | trap_seventy_022.wav
+164.76s - 165.76s | NOISE     | trap_seventh_023.wav
+166.76s - 167.76s | NOISE     | 2aca1e72_nohash_5forward.wav
+168.76s - 169.76s | WAKE WORD | d6360b32_nohash_0.wav
+170.76s - 171.76s | NOISE     | 171edea9_nohash_2forward.wav
+172.76s - 173.76s | WAKE WORD | bd76a7fd_nohash_8.wav
+174.76s - 175.76s | NOISE     | fc3ba625_nohash_0.wav
+176.76s - 177.76s | NOISE     | trap_seventh_011.wav
+178.76s - 179.69s | NOISE     | 0a5636ca_nohash_0nine.wav
+180.69s - 181.69s | NOISE     | trap_second_028n.wav
+182.69s - 183.69s | WAKE WORD | 2313e093_nohash_2.wav
+184.69s - 185.43s | WAKE WORD | e4200516_nohash_0.wav
+186.43s - 187.43s | NOISE     | 2a1f4853_nohash_2eight.wav
+188.43s - 189.27s | NOISE     | 1c76f5f3_nohash_0eight.wav
+190.27s - 191.27s | WAKE WORD | 5a5721f8_nohash_2.wav
+192.27s - 193.27s | NOISE     | a8e25ebb_nohash_1.wav
+194.27s - 195.27s | NOISE     | 171edea9_nohash_0learn.wav
+196.27s - 197.27s | NOISE     | trap_center_008n.wav
+198.27s - 199.27s | WAKE WORD | ab7b5acd_nohash_1.wav
+200.27s - 201.27s | NOISE     | trap_cellphone_018.wav
+202.27s - 203.27s | NOISE     | 8769c34c_nohash_1four.wav
+204.27s - 205.27s | WAKE WORD | a9ca1818_nohash_2.wav
+206.27s - 207.27s | WAKE WORD | 563aa4e6_nohash_0.wav
+208.27s - 209.27s | WAKE WORD | bab36420_nohash_0.wav
+210.27s - 211.27s | WAKE WORD | d9aa8c90_nohash_4.wav
+212.27s - 213.27s | WAKE WORD | b87bdb22_nohash_3.wav
+214.27s - 215.27s | NOISE     | typing_trap_071.wav
+216.27s - 217.27s | NOISE     | 0a2b400e_nohash_1three.wav
+218.27s - 219.27s | NOISE     | 2a1f4853_nohash_4forward.wav
+220.27s - 221.27s | NOISE     | 890cc926_nohash_0forward.wav
+222.27s - 223.27s | NOISE     | 2aca1e72_nohash_3stop.wav
+224.27s - 225.27s | NOISE     | typing_trap_029.wav
+226.27s - 227.27s | NOISE     | 6aafb34f_nohash_1.wav
+228.27s - 229.04s | NOISE     | 2c727642_nohash_0forward.wav
+230.04s - 231.04s | WAKE WORD | a9ca1818_nohash_4.wav
+232.04s - 233.04s | WAKE WORD | d6360b32_nohash_1.wav
+234.04s - 234.97s | WAKE WORD | 7c86c03e_nohash_0.wav
+235.97s - 236.97s | WAKE WORD | fb7eb481_nohash_3.wav
+237.97s - 238.97s | NOISE     | trap_second_020n.wav
+239.97s - 240.97s | WAKE WORD | 9bea2ac7_nohash_1.wav
+241.97s - 242.94s | NOISE     | 6b81fead_nohash_1.wav
+243.94s - 244.94s | NOISE     | trap_september_039.wav
+245.94s - 246.94s | NOISE     | trap_center_029.wav
+247.94s - 248.94s | NOISE     | 1e31353f_nohash_1house.wav
+249.94s - 250.94s | WAKE WORD | f8f60f59_nohash_2.wav
+251.94s - 252.94s | WAKE WORD | 18e910f4_nohash_3.wav
+253.94s - 254.94s | WAKE WORD | 54aecbd5_nohash_0.wav
+255.94s - 256.94s | NOISE     | trap_eleven_018.wav
+257.94s - 258.94s | WAKE WORD | 982babaf_nohash_0.wav
+259.94s - 260.94s | NOISE     | 05b2db80_nohash_0.wav
+261.94s - 262.94s | WAKE WORD | 3c257192_nohash_2.wav
+263.94s - 264.94s | NOISE     | 2aca1e72_nohash_11nine.wav
+265.94s - 266.78s | NOISE     | e76dd1ce_nohash_0five.wav
+267.78s - 268.78s | NOISE     | e805a617_nohash_0.wav
+269.78s - 270.78s | NOISE     | trap_seventy_006.wav
+271.78s - 272.78s | NOISE     | trap_server_012n.wav
+273.78s - 274.78s | NOISE     | 71bf8f48_nohash_1.wav
+275.78s - 276.78s | NOISE     | 2aca1e72_nohash_7stop.wav
+277.78s - 278.78s | WAKE WORD | e882abb2_nohash_3.wav
+279.78s - 280.78s | NOISE     | trap_second_017n.wav
+281.78s - 282.78s | NOISE     | trap_seventy_043.wav
+283.78s - 284.78s | NOISE     | 1dc86f91_nohash_0one.wav
+285.78s - 286.78s | NOISE     | trap_seventh_022.wav
+287.78s - 288.78s | NOISE     | trap_server_021n.wav
+289.78s - 290.78s | WAKE WORD | d2eae23d_nohash_0.wav
+291.78s - 292.78s | WAKE WORD | cc6ee39b_nohash_0.wav
+293.78s - 294.78s | NOISE     | trap_several_014.wav
+295.78s - 296.63s | WAKE WORD | 9fb766d0_nohash_0.wav
+297.63s - 298.63s | NOISE     | trap_sever_016.wav
+299.63s - 300.63s | NOISE     | trap_center_011.wav
+301.63s - 302.63s | NOISE     | trap_seventy_026n.wav
+303.63s - 304.63s | NOISE     | 2da58b32_nohash_2nine.wav
+305.63s - 306.63s | WAKE WORD | 28ce0c58_nohash_0.wav
+307.63s - 308.63s | NOISE     | 2a1f4853_nohash_4learn.wav
+309.63s - 310.63s | NOISE     | 0a2b400e_nohash_4three.wav
+311.63s - 312.63s | NOISE     | b544d4fd_nohash_0n.wav
+313.63s - 314.63s | NOISE     | trap_seventy_011n.wav
+315.63s - 316.63s | NOISE     | trap_several_024n.wav
+317.63s - 318.63s | WAKE WORD | 1dce06e8_nohash_0.wav
+319.63s - 320.63s | WAKE WORD | 332d33b1_nohash_4.wav
+321.63s - 322.63s | WAKE WORD | 3777c08e_nohash_0.wav
+323.63s - 324.38s | NOISE     | f21893dc_nohash_0five.wav
+325.38s - 326.38s | NOISE     | 1b627376_nohash_0stop.wav
+327.38s - 328.38s | NOISE     | fbb56351_nohash_2.wav
+329.38s - 329.70s | NOISE     | 1a0f9c63_nohash_0one.wav
+330.70s - 331.70s | NOISE     | 61e2f74f_nohash_0house.wav
+332.70s - 333.58s | WAKE WORD | b6e6aa2e_nohash_0.wav
+334.58s - 335.58s | WAKE WORD | ca48dc76_nohash_1.wav
+336.58s - 337.58s | NOISE     | 26c54f73_nohash_0visual.wav
+338.58s - 339.58s | WAKE WORD | 56eb74ae_nohash_2.wav
+340.58s - 341.58s | NOISE     | trap_sever_029.wav
+342.58s - 343.58s | NOISE     | 3d9200b9_nohash_0three.wav
+344.58s - 345.58s | NOISE     | 5af0ca83_nohash_0.wav
+346.58s - 347.58s | WAKE WORD | 28ce0c58_nohash_4.wav
+348.58s - 349.58s | NOISE     | 1dc86f91_nohash_3.wav
+350.58s - 351.58s | WAKE WORD | 31f01a8d_nohash_3.wav
+352.58s - 353.58s | NOISE     | trap_heaven_012.wav
+354.58s - 355.58s | NOISE     | trap_several_016.wav
+356.58s - 357.58s | WAKE WORD | 179a61b7_nohash_4.wav
+358.58s - 359.58s | NOISE     | 42f81601_nohash_3learn.wav
+360.58s - 361.58s | WAKE WORD | 54ad8f22_nohash_1.wav
+362.58s - 363.58s | NOISE     | 1dc86f91_nohash_2forward.wav
+364.58s - 365.58s | WAKE WORD | bd76a7fd_nohash_0.wav
+366.58s - 367.51s | NOISE     | 1c76f5f3_nohash_0house.wav
+368.51s - 369.51s | NOISE     | aa80f517_nohash_0n.wav
+370.51s - 371.51s | NOISE     | 72242187_nohash_2.wav
+372.51s - 373.51s | NOISE     | 1eddce1d_nohash_1.wav
+374.51s - 375.51s | WAKE WORD | 54ad8f22_nohash_3.wav
+376.51s - 377.51s | WAKE WORD | dca2797e_nohash_2.wav
+378.51s - 379.51s | NOISE     | trap_seventh_014.wav
+380.51s - 381.51s | NOISE     | trap_second_008.wav
+382.51s - 383.51s | NOISE     | trap_eleven_011n.wav
+384.51s - 385.51s | WAKE WORD | fb7eb481_nohash_2.wav
+386.51s - 387.51s | NOISE     | d264f7b6_nohash_3.wav
+388.51s - 389.51s | NOISE     | 1fd85ee4_nohash_1.wav
+390.51s - 391.51s | WAKE WORD | d264f7b6_nohash_2.wav
+392.51s - 393.51s | NOISE     | a7216980_nohash_2stop.wav
+394.51s - 395.51s | NOISE     | 0f7266cf_nohash_2three.wav
+396.51s - 397.51s | WAKE WORD | bd76a7fd_nohash_2.wav
+398.51s - 399.39s | NOISE     | 91cdef62_nohash_0house.wav
+400.39s - 401.39s | NOISE     | b83c1acf_nohash_3.wav
+402.39s - 402.90s | NOISE     | 1474273a_nohash_1.wav
+403.90s - 404.69s | NOISE     | 81898f68_nohash_0.wav
+405.69s - 406.69s | NOISE     | 2c6446f7_nohash_1stop.wav
+407.69s - 408.69s | NOISE     | 02ade946_nohash_2stop.wav
+409.69s - 410.69s | NOISE     | 1b627376_nohash_0three.wav
+411.69s - 412.69s | NOISE     | 3a33d3a4_nohash_0three.wav
+413.69s - 414.69s | WAKE WORD | e882abb2_nohash_0.wav
+415.69s - 416.69s | WAKE WORD | bf90a57a_nohash_1.wav
+417.69s - 418.69s | WAKE WORD | b4604db4_nohash_0.wav
+419.69s - 420.69s | NOISE     | trap_cellphone_020.wav
+421.69s - 422.69s | NOISE     | typing_trap_078.wav
+423.69s - 424.69s | WAKE WORD | f822b9bf_nohash_3.wav
+425.69s - 426.69s | NOISE     | trap_eleven_000n.wav
+427.69s - 428.69s | NOISE     | 2aca1e72_nohash_8three.wav
+429.69s - 430.69s | NOISE     | 3d9200b9_nohash_1house.wav
+431.69s - 432.69s | WAKE WORD | 879a2b38_nohash_0.wav
+433.69s - 434.69s | WAKE WORD | c33682f0_nohash_1.wav
+435.69s - 436.69s | WAKE WORD | 0a2b400e_nohash_3.wav
+437.69s - 438.69s | NOISE     | typing_trap_081.wav
+439.69s - 440.69s | NOISE     | trap_seventy_013.wav
+441.69s - 442.69s | NOISE     | 4a803e67_nohash_0three.wav
+443.69s - 444.69s | NOISE     | trap_seventh_009.wav
+445.69s - 446.69s | WAKE WORD | 9331d34b_nohash_0.wav
+447.69s - 448.69s | WAKE WORD | eb0676ec_nohash_4.wav
+449.69s - 450.69s | NOISE     | typing_trap_085.wav
+451.69s - 452.69s | NOISE     | trap_even_028.wav
+453.69s - 454.69s | NOISE     | 37dca74f_nohash_0.wav
+455.69s - 456.69s | NOISE     | aa80f517_nohash_2.wav
+457.69s - 458.69s | NOISE     | trap_several_041.wav
+459.69s - 460.69s | NOISE     | 2a1f4853_nohash_3eight.wav
+461.69s - 462.69s | NOISE     | trap_eleven_023n.wav
+463.69s - 464.69s | NOISE     | trap_server_000n.wav
+465.69s - 466.69s | NOISE     | 1fd85ee4_nohash_2.wav
+467.69s - 468.69s | NOISE     | aeb99b1c_nohash_0n.wav
+469.69s - 470.69s | WAKE WORD | 28ce0c58_nohash_5.wav
+471.69s - 472.69s | WAKE WORD | 4fd1443e_nohash_4.wav
+473.69s - 474.69s | NOISE     | 1b627376_nohash_2.wav
+475.69s - 476.41s | NOISE     | 63ae15e4_nohash_1.wav
+477.41s - 478.41s | NOISE     | 659b7fae_nohash_0.wav
+479.41s - 480.41s | NOISE     | typing_trap_010.wav
+481.41s - 482.41s | NOISE     | 878befa7_nohash_0forward.wav
+483.41s - 484.41s | WAKE WORD | 01bb6a2a_nohash_0.wav
+485.41s - 486.41s | WAKE WORD | cc4f9250_nohash_1.wav
+487.41s - 488.41s | NOISE     | a5d485dc_nohash_0one.wav
+489.41s - 490.41s | NOISE     | a5d1becc_nohash_3one.wav
+491.41s - 492.41s | WAKE WORD | 11321027_nohash_0.wav
+493.41s - 494.41s | NOISE     | d3d8fcd0_nohash_1stop.wav
+495.41s - 496.41s | NOISE     | 3d6bee47_nohash_0eight.wav
+497.41s - 498.41s | WAKE WORD | 6cb6eee7_nohash_0.wav
+499.41s - 500.41s | NOISE     | 2e0d80f7_nohash_1three.wav
+501.41s - 502.41s | NOISE     | typing_trap_032.wav
+503.41s - 504.41s | WAKE WORD | 435695e3_nohash_0.wav
+505.41s - 506.41s | NOISE     | 02ade946_nohash_3visual.wav
+507.41s - 508.41s | NOISE     | 73f0c1f7_nohash_0house.wav
+509.41s - 510.41s | NOISE     | 2c6446f7_nohash_2nine.wav
+511.41s - 512.41s | NOISE     | trap_september_017.wav
+513.41s - 514.09s | NOISE     | cdbd6969_nohash_0stop.wav
+515.09s - 515.84s | NOISE     | f21893dc_nohash_1.wav
+516.84s - 517.84s | WAKE WORD | 338dacf5_nohash_2.wav
+518.84s - 519.84s | NOISE     | trap_eleven_030.wav
+520.84s - 521.84s | NOISE     | 0fa1e7a9_nohash_1stop.wav
+522.84s - 523.84s | WAKE WORD | 5fadb538_nohash_2.wav
+524.84s - 525.84s | WAKE WORD | 2927c601_nohash_3.wav
+526.84s - 527.84s | WAKE WORD | baeac2ba_nohash_0.wav
+528.84s - 529.84s | WAKE WORD | 0b77ee66_nohash_2.wav
+530.84s - 531.84s | NOISE     | 5cf1ecce_nohash_2visual.wav
+532.84s - 533.84s | NOISE     | typing_trap_062.wav
+534.84s - 535.81s | NOISE     | 56cd307a_nohash_0house.wav
+536.81s - 537.81s | WAKE WORD | 435695e3_nohash_1.wav
+538.81s - 539.46s | NOISE     | 1474273a_nohash_0.wav
+540.46s - 541.32s | NOISE     | 6414258b_nohash_0.wav
+542.32s - 543.32s | WAKE WORD | 2250f5f2_nohash_1.wav
+544.32s - 545.32s | WAKE WORD | d9aa8c90_nohash_1.wav
+546.32s - 547.32s | NOISE     | 02ade946_nohash_4nine.wav
+548.32s - 549.32s | NOISE     | 890cc926_nohash_1visual.wav
+550.32s - 551.32s | NOISE     | 61e2f74f_nohash_1visual.wav
+552.32s - 553.32s | WAKE WORD | afb9e62e_nohash_0.wav
+554.32s - 555.32s | NOISE     | 1eddce1d_nohash_2.wav
+556.32s - 557.32s | NOISE     | 87070229_nohash_4.wav
+558.32s - 559.32s | NOISE     | 9a7c1f83_nohash_1house.wav
+560.32s - 561.32s | NOISE     | 2c6446f7_nohash_3nine.wav
+562.32s - 563.32s | WAKE WORD | 3e3b65eb_nohash_1.wav
+564.32s - 565.32s | WAKE WORD | 179a61b7_nohash_1.wav
+566.32s - 567.32s | NOISE     | ddedba85_nohash_7.wav
+568.32s - 569.32s | WAKE WORD | 7213ed54_nohash_3.wav
+570.32s - 571.32s | NOISE     | b5cf6ea8_nohash_6stop.wav
+572.32s - 573.32s | NOISE     | trap_seventh_021.wav
+574.32s - 575.32s | NOISE     | 2a1f4853_nohash_0visual.wav
+576.32s - 577.32s | NOISE     | 9d32f10a_nohash_2house.wav
+578.32s - 579.32s | NOISE     | trap_several_023.wav
+580.32s - 581.32s | WAKE WORD | 878befa7_nohash_0.wav
+582.32s - 583.32s | NOISE     | b5cf6ea8_nohash_5.wav
+584.32s - 585.32s | NOISE     | 5cf1ecce_nohash_3.wav
+586.32s - 587.32s | WAKE WORD | 1706c35f_nohash_0.wav
+588.32s - 589.32s | WAKE WORD | bd76a7fd_nohash_1.wav
+590.32s - 591.32s | NOISE     | 0f7266cf_nohash_2nine.wav
+592.32s - 593.32s | NOISE     | 0e5193e6_nohash_1three.wav
+594.32s - 595.32s | NOISE     | 2da58b32_nohash_2one.wav
+596.32s - 597.32s | WAKE WORD | 80f056c0_nohash_0.wav
+598.32s - 599.32s | NOISE     | trap_seventy_005.wav
+600.32s - 601.32s | NOISE     | fbb56351_nohash_0.wav
+602.32s - 603.32s | NOISE     | trap_cellphone_017.wav
+604.32s - 605.32s | NOISE     | a2cc5444_nohash_1.wav
+606.32s - 607.32s | NOISE     | f5e44d34_nohash_1five.wav
+608.32s - 609.32s | NOISE     | 7de97453_nohash_1.wav
+610.32s - 611.32s | NOISE     | 63ae15e4_nohash_0visual.wav
+612.32s - 613.32s | NOISE     | trap_several_010.wav
+614.32s - 615.32s | NOISE     | trap_even_006.wav
+616.32s - 617.32s | NOISE     | typing_trap_019.wav
+618.32s - 619.32s | WAKE WORD | 4c3cddb8_nohash_0.wav
+620.32s - 621.32s | NOISE     | fc3ba625_nohash_2.wav
+622.32s - 623.32s | NOISE     | trap_sever_046.wav
+624.32s - 625.32s | WAKE WORD | 86478fab_nohash_1.wav
+626.32s - 627.32s | NOISE     | ddedba85_nohash_6.wav
+628.32s - 629.32s | NOISE     | 7081436f_nohash_0.wav
+630.32s - 631.32s | NOISE     | trap_september_031.wav
+632.32s - 633.32s | NOISE     | 1dc86f91_nohash_3one.wav
+634.32s - 635.32s | NOISE     | 02ade946_nohash_2forward.wav
+636.32s - 637.32s | WAKE WORD | 54ad8f22_nohash_2.wav
+638.32s - 639.32s | NOISE     | 2aca1e72_nohash_0nine.wav
+640.32s - 641.32s | NOISE     | 2da58b32_nohash_0.wav
+642.32s - 643.32s | WAKE WORD | a045368c_nohash_3.wav
+644.32s - 645.30s | NOISE     | cdbd6969_nohash_0.wav
+646.30s - 647.30s | NOISE     | 5c39594f_nohash_3eight.wav
+648.30s - 649.30s | NOISE     | 4a4e28f1_nohash_2.wav
+650.30s - 651.30s | WAKE WORD | ca4d5368_nohash_2.wav
+652.30s - 653.30s | NOISE     | b5cf6ea8_nohash_1stop.wav
+654.30s - 655.30s | NOISE     | typing_trap_040.wav
+656.30s - 657.30s | NOISE     | trap_even_036.wav
+658.30s - 659.30s | NOISE     | 71bf8f48_nohash_0house.wav
+660.30s - 661.05s | WAKE WORD | ea0cf37f_nohash_1.wav
+662.05s - 663.05s | WAKE WORD | 7ab5b8f7_nohash_1.wav
+664.05s - 665.05s | NOISE     | trap_heaven_032.wav
+666.05s - 667.05s | NOISE     | typing_trap_132.wav
+668.05s - 668.79s | NOISE     | ab81c9c8_nohash_0.wav
+669.79s - 670.79s | NOISE     | 1dc86f91_nohash_3visual.wav
+671.79s - 672.79s | NOISE     | cee22275_nohash_1stop.wav
+673.79s - 674.79s | NOISE     | trap_cellphone_046.wav
+675.79s - 676.52s | NOISE     | ed07d5b7_nohash_1five.wav
+677.52s - 678.52s | NOISE     | 0f7266cf_nohash_1eight.wav
+679.52s - 680.52s | NOISE     | fbb56351_nohash_1five.wav
+681.52s - 682.52s | WAKE WORD | f822b9bf_nohash_2.wav
+683.52s - 684.52s | NOISE     | a77fbcfd_nohash_0one.wav
+685.52s - 686.52s | WAKE WORD | 5a5721f8_nohash_3.wav
+687.52s - 688.52s | WAKE WORD | 460f2bad_nohash_0.wav
+689.52s - 690.52s | NOISE     | trap_several_058.wav
+691.52s - 692.52s | WAKE WORD | c9b653a0_nohash_3.wav
+693.52s - 694.52s | NOISE     | trap_even_047.wav
+695.52s - 696.52s | WAKE WORD | becd5a53_nohash_0.wav
+697.52s - 698.52s | NOISE     | 4d4e17f5_nohash_2.wav
+699.52s - 700.52s | NOISE     | typing_trap_051.wav
+701.52s - 702.52s | NOISE     | 6414258b_nohash_1.wav
+703.52s - 704.52s | NOISE     | da040491_nohash_3stop.wav
+705.52s - 706.52s | NOISE     | fb727898_nohash_3.wav
+707.52s - 708.52s | WAKE WORD | 14872d06_nohash_1.wav
+709.52s - 710.52s | NOISE     | trap_sever_007.wav
+711.52s - 712.52s | WAKE WORD | 9bea2ac7_nohash_0.wav
+713.52s - 714.52s | NOISE     | trap_seventh_006.wav
+715.52s - 716.52s | NOISE     | trap_heaven_041.wav
+717.52s - 718.52s | WAKE WORD | 88e90bc1_nohash_0.wav
+719.52s - 720.52s | NOISE     | typing_trap_005.wav
+721.52s - 722.52s | WAKE WORD | 708b8d51_nohash_0.wav
+723.52s - 724.52s | WAKE WORD | 0a2b400e_nohash_0.wav
+725.52s - 726.52s | NOISE     | aa80f517_nohash_3stop.wav
+727.52s - 727.89s | NOISE     | 1a0f9c63_nohash_0learn.wav
+728.89s - 729.89s | NOISE     | a9b574b3_nohash_0.wav
+730.89s - 731.89s | WAKE WORD | e652590d_nohash_1.wav
+732.89s - 733.53s | NOISE     | 85d2ac4b_nohash_0learn.wav
+734.53s - 735.53s | NOISE     | 2aca1e72_nohash_8eight.wav
+736.53s - 737.53s | NOISE     | trap_seventy_026.wav
+738.53s - 739.04s | NOISE     | da93deb7_nohash_0.wav
+740.04s - 741.04s | NOISE     | trap_seventy_040.wav
+742.04s - 743.04s | NOISE     | 5c39594f_nohash_4eight.wav
+744.04s - 744.81s | WAKE WORD | 3437d72e_nohash_0.wav
+745.81s - 746.81s | NOISE     | da040491_nohash_1.wav
+747.81s - 748.64s | NOISE     | e6e29c47_nohash_0five.wav
+749.64s - 750.64s | NOISE     | trap_several_060.wav
+751.64s - 752.64s | NOISE     | trap_eleven_040.wav
+753.64s - 754.64s | NOISE     | 997867e7_nohash_1.wav
+755.64s - 756.64s | WAKE WORD | 563aa4e6_nohash_4.wav
+757.64s - 758.64s | NOISE     | typing_trap_088.wav
+759.64s - 760.64s | WAKE WORD | bdee441c_nohash_4.wav
+761.64s - 762.64s | NOISE     | 0d2bcf9d_nohash_0.wav
+763.64s - 764.64s | WAKE WORD | d264f7b6_nohash_1.wav
+765.64s - 766.64s | NOISE     | trap_seventy_019n.wav
+767.64s - 768.64s | NOISE     | trap_center_006n.wav
+769.64s - 770.64s | NOISE     | ccca5655_nohash_2stop.wav
+771.64s - 772.64s | NOISE     | 2356b88d_nohash_1visual.wav
+773.64s - 774.64s | NOISE     | a8e25ebb_nohash_0.wav
+775.64s - 776.64s | NOISE     | 02ade946_nohash_0visual.wav
+777.64s - 778.64s | NOISE     | trap_several_011.wav
+779.64s - 780.64s | NOISE     | 5af0ca83_nohash_0three.wav
+781.64s - 782.37s | WAKE WORD | 0c09f202_nohash_0.wav
+783.37s - 784.37s | NOISE     | aa80f517_nohash_0.wav
+785.37s - 786.37s | NOISE     | 85d2ac4b_nohash_0visual.wav
+787.37s - 788.37s | WAKE WORD | 67bdbf56_nohash_2.wav
+789.37s - 790.37s | NOISE     | 72aa7259_nohash_1.wav
+791.37s - 792.37s | NOISE     | 29dce108_nohash_1learn.wav
+793.37s - 794.37s | NOISE     | typing_trap_009.wav
+795.37s - 796.37s | NOISE     | 30137d34_nohash_0.wav
+797.37s - 798.37s | WAKE WORD | 31f01a8d_nohash_4.wav
+799.37s - 800.37s | NOISE     | trap_second_033.wav
+801.37s - 802.37s | WAKE WORD | 18e910f4_nohash_0.wav
+803.37s - 804.37s | NOISE     | typing_trap_046.wav
+805.37s - 806.37s | WAKE WORD | 1706c35f_nohash_1.wav
+807.37s - 808.37s | WAKE WORD | 72d75d96_nohash_2.wav
+809.37s - 810.37s | NOISE     | 1dc86f91_nohash_2one.wav
+811.37s - 812.37s | NOISE     | trap_cell_phone_013n.wav
+813.37s - 814.37s | NOISE     | trap_second_034.wav
+815.37s - 816.37s | NOISE     | 2da58b32_nohash_1nine.wav
+817.37s - 818.37s | NOISE     | a2cc5444_nohash_2.wav
+819.37s - 820.37s | WAKE WORD | 151bfb79_nohash_0.wav
+821.37s - 822.37s | WAKE WORD | adc216c5_nohash_0.wav
+823.37s - 824.37s | WAKE WORD | f19c1390_nohash_1.wav
+825.37s - 826.37s | NOISE     | da15e796_nohash_0stop.wav
+827.37s - 828.37s | NOISE     | trap_several_030.wav
+829.37s - 830.37s | NOISE     | typing_trap_057.wav
+831.37s - 832.37s | NOISE     | 7d6b4b10_nohash_1visual.wav
+833.37s - 834.37s | NOISE     | 0f7266cf_nohash_3.wav
+835.37s - 836.37s | NOISE     | 7de97453_nohash_0.wav
+837.37s - 838.37s | NOISE     | typing_trap_125.wav
+839.37s - 840.37s | NOISE     | trap_cell_phone_014n.wav
+841.37s - 842.37s | WAKE WORD | 6ace4fe1_nohash_1.wav
+843.37s - 843.97s | WAKE WORD | 1a73dcd1_nohash_0.wav
+844.97s - 845.97s | WAKE WORD | cc4f9250_nohash_0.wav
+846.97s - 847.97s | WAKE WORD | 8769c34c_nohash_2.wav
+848.97s - 849.97s | NOISE     | 0a2b400e_nohash_0three.wav
+850.97s - 851.97s | NOISE     | trap_eleven_002n.wav
+852.97s - 853.97s | NOISE     | trap_center_018.wav
+854.97s - 855.97s | WAKE WORD | aa80f517_nohash_2.wav
+856.97s - 857.97s | WAKE WORD | bd76a7fd_nohash_5.wav
+858.97s - 859.97s | WAKE WORD | 28ce0c58_nohash_2.wav
+860.97s - 861.97s | WAKE WORD | c6ca5d01_nohash_0.wav
+862.97s - 863.97s | WAKE WORD | de3fe344_nohash_1.wav
+864.97s - 865.97s | WAKE WORD | c0e8f5a1_nohash_0.wav
+866.97s - 867.97s | NOISE     | 6794a793_nohash_1four.wav
+868.97s - 869.97s | NOISE     | 2aca1e72_nohash_5eight.wav
+870.97s - 871.97s | NOISE     | 81332c92_nohash_0n.wav
+872.97s - 873.97s | NOISE     | trap_cellphone_010.wav
+874.97s - 875.97s | NOISE     | 735845ab_nohash_0n.wav
+876.97s - 877.97s | NOISE     | 65f2531f_nohash_2.wav
+878.97s - 879.97s | NOISE     | 1b627376_nohash_1visual.wav
+880.97s - 881.97s | WAKE WORD | 54ad8f22_nohash_0.wav
+882.97s - 883.82s | WAKE WORD | dcb57584_nohash_0.wav
+884.82s - 885.82s | WAKE WORD | fffcabd1_nohash_0.wav
+886.82s - 887.82s | WAKE WORD | f822b9bf_nohash_0.wav
+888.82s - 889.82s | NOISE     | 7ca023e2_nohash_0.wav
+890.82s - 891.82s | WAKE WORD | 6cb6eee7_nohash_2.wav
+892.82s - 893.82s | NOISE     | 63f7a489_nohash_4visual.wav
+894.82s - 895.82s | WAKE WORD | 01bb6a2a_nohash_1.wav
+896.82s - 897.82s | NOISE     | trap_second_035.wav
+898.82s - 899.82s | NOISE     | ec201020_nohash_2five.wav
+900.82s - 901.82s | NOISE     | e9bc5cc2_nohash_2four.wav
+902.82s - 903.82s | WAKE WORD | 721f767c_nohash_0.wav
+904.82s - 905.82s | NOISE     | a19452d5_nohash_1.wav
+906.82s - 907.82s | NOISE     | 1dc86f91_nohash_0nine.wav
+908.82s - 909.82s | NOISE     | 0132a06d_nohash_0.wav
+910.82s - 911.82s | NOISE     | trap_several_047.wav
+912.82s - 913.82s | NOISE     | ddedba85_nohash_2.wav
+914.82s - 915.82s | WAKE WORD | 31f01a8d_nohash_0.wav
+916.82s - 917.82s | NOISE     | trap_heaven_043.wav
+918.82s - 919.82s | WAKE WORD | f19c1390_nohash_3.wav
+920.82s - 921.82s | WAKE WORD | c9b653a0_nohash_4.wav
+922.82s - 923.82s | NOISE     | a5d1becc_nohash_0n.wav
+924.82s - 925.82s | NOISE     | b83c1acf_nohash_0.wav
+926.82s - 927.82s | NOISE     | 65f2531f_nohash_0house.wav
+928.82s - 929.82s | WAKE WORD | 01bb6a2a_nohash_2.wav
+930.82s - 931.82s | NOISE     | 1e31353f_nohash_0.wav
+932.82s - 933.82s | WAKE WORD | f88f97a7_nohash_0.wav
+934.82s - 935.82s | WAKE WORD | e882abb2_nohash_4.wav
+936.82s - 937.82s | NOISE     | 0a2b400e_nohash_4.wav
+938.82s - 939.82s | NOISE     | 1dc86f91_nohash_4one.wav
+940.82s - 941.82s | NOISE     | trap_sever_004.wav
+942.82s - 943.79s | NOISE     | 41dce6f5_nohash_1.wav
+944.79s - 945.79s | NOISE     | 3d6bee47_nohash_0house.wav
+946.79s - 947.79s | NOISE     | typing_trap_002.wav
+948.79s - 949.79s | WAKE WORD | bab36420_nohash_1.wav
+950.79s - 951.79s | WAKE WORD | fc3ba625_nohash_0.wav
+952.79s - 953.79s | NOISE     | 2aca1e72_nohash_7.wav
+954.79s - 955.79s | WAKE WORD | 54aecbd5_nohash_3.wav
+956.79s - 957.79s | NOISE     | trap_eleven_029.wav
+958.79s - 959.79s | WAKE WORD | 171edea9_nohash_4.wav
+960.79s - 961.79s | WAKE WORD | 28ce0c58_nohash_1.wav
+962.79s - 963.79s | WAKE WORD | d7ca14ef_nohash_0.wav
+964.79s - 965.79s | NOISE     | 28e47b1a_nohash_0house.wav
+966.79s - 967.79s | NOISE     | trap_seventh_041.wav
+968.79s - 969.79s | WAKE WORD | 6565a81d_nohash_2.wav
+970.79s - 971.79s | NOISE     | 29b81b73_nohash_0.wav
+972.79s - 973.79s | NOISE     | 1aeef15e_nohash_1four.wav
+974.79s - 975.79s | NOISE     | 834f03fe_nohash_0.wav
+976.79s - 977.79s | WAKE WORD | d264f7b6_nohash_3.wav
+978.79s - 979.79s | NOISE     | trap_cell_phone_011n.wav
+980.79s - 981.79s | NOISE     | b5cf6ea8_nohash_2stop.wav
+982.79s - 983.79s | NOISE     | typing_trap_084.wav
+984.79s - 985.79s | WAKE WORD | ba59cab3_nohash_0.wav
+986.79s - 987.79s | NOISE     | 0e17f595_nohash_1nine.wav
+988.79s - 989.79s | NOISE     | trap_second_025n.wav
+990.79s - 991.79s | NOISE     | trap_center_010n.wav
+992.79s - 993.79s | WAKE WORD | 8a1c449e_nohash_3.wav
+994.79s - 995.79s | NOISE     | 890cc926_nohash_4forward.wav
+996.79s - 997.79s | NOISE     | trap_eleven_007n.wav
+998.79s - 999.79s | NOISE     | b66f4f93_nohash_0n.wav
+1000.79s - 1001.79s | WAKE WORD | 238c112c_nohash_0.wav
+1002.79s - 1003.79s | NOISE     | 0f250098_nohash_2house.wav
+1004.79s - 1005.79s | WAKE WORD | ef3367d9_nohash_5.wav
+1006.79s - 1007.79s | WAKE WORD | b11a05d2_nohash_2.wav
+1008.79s - 1009.79s | WAKE WORD | 39025b21_nohash_0.wav
+1010.79s - 1011.79s | NOISE     | trap_seventy_009.wav
+1012.79s - 1013.79s | NOISE     | 4a4e28f1_nohash_1eight.wav
+1014.79s - 1015.31s | WAKE WORD | 4954abe8_nohash_0.wav
+1016.31s - 1017.31s | NOISE     | trap_seventy_036.wav
+1018.31s - 1019.31s | NOISE     | e0344f60_nohash_1.wav
+1020.31s - 1021.31s | NOISE     | 2c6446f7_nohash_0nine.wav
+1022.31s - 1023.31s | NOISE     | typing_trap_124.wav
+1024.31s - 1025.31s | WAKE WORD | 4c6944d6_nohash_4.wav
+1026.31s - 1027.31s | NOISE     | trap_second_021.wav
+1028.31s - 1029.31s | NOISE     | trap_seventy_000n.wav
+1030.31s - 1031.31s | WAKE WORD | 0a2b400e_nohash_2.wav
+1032.31s - 1033.31s | NOISE     | 57376a4c_nohash_0n.wav
+1034.31s - 1035.31s | NOISE     | b7a6f709_nohash_0n.wav
+1036.31s - 1037.31s | NOISE     | trap_seventh_038.wav
+1038.31s - 1039.31s | NOISE     | 01bcfc0c_nohash_1stop.wav
+1040.31s - 1041.19s | WAKE WORD | 4407ba92_nohash_0.wav
+1042.19s - 1043.19s | WAKE WORD | 8b25410a_nohash_1.wav
+1044.19s - 1045.19s | NOISE     | d21fd169_nohash_1.wav
+1046.19s - 1047.19s | NOISE     | trap_seventh_029.wav
+1048.19s - 1049.19s | NOISE     | trap_second_016.wav
+1050.19s - 1051.19s | WAKE WORD | 07089da9_nohash_2.wav
+1052.19s - 1053.19s | WAKE WORD | 0397ecda_nohash_1.wav
+1054.19s - 1055.19s | NOISE     | a2cc5444_nohash_3.wav
+1056.19s - 1057.19s | WAKE WORD | 67bdbf56_nohash_1.wav
+1058.19s - 1059.19s | NOISE     | trap_seventy_014n.wav
+1060.19s - 1061.19s | NOISE     | trap_even_055.wav
+1062.19s - 1063.19s | NOISE     | b41a92a3_nohash_0.wav
+1064.19s - 1065.19s | NOISE     | typing_trap_086.wav
+1066.19s - 1067.19s | WAKE WORD | 8b25410a_nohash_3.wav
+1068.19s - 1069.19s | WAKE WORD | fb7c9b3b_nohash_0.wav
+1070.19s - 1071.19s | WAKE WORD | 7213ed54_nohash_0.wav
+1072.19s - 1072.74s | NOISE     | c9e251d2_nohash_0.wav
+1073.74s - 1074.74s | NOISE     | 0f7266cf_nohash_1visual.wav
+1075.74s - 1076.74s | NOISE     | trap_cellphone_054.wav
+1077.74s - 1078.74s | NOISE     | 1d1fe0a0_nohash_0nine.wav
+1079.74s - 1080.25s | NOISE     | ed07d5b7_nohash_0.wav
+1081.26s - 1082.26s | NOISE     | 1c76f5f3_nohash_0stop.wav
+1083.26s - 1084.26s | WAKE WORD | c86d4fd4_nohash_0.wav
+1085.26s - 1086.26s | NOISE     | typing_trap_016.wav
+1087.26s - 1088.07s | NOISE     | 4b3a7ad5_nohash_0.wav
+1089.07s - 1090.07s | NOISE     | 02ade946_nohash_0learn.wav
+1091.07s - 1092.04s | NOISE     | 352ffbe3_nohash_2.wav
+1093.04s - 1094.04s | NOISE     | 2aca1e72_nohash_8one.wav
+1095.04s - 1096.04s | WAKE WORD | e3411931_nohash_1.wav
+1097.04s - 1098.04s | NOISE     | 2da58b32_nohash_1eight.wav
+1099.04s - 1100.04s | WAKE WORD | 723efc4c_nohash_1.wav
+1101.04s - 1102.04s | NOISE     | trap_seventy_033.wav
+1103.04s - 1104.04s | WAKE WORD | 340c8b10_nohash_1.wav
+1105.04s - 1106.04s | WAKE WORD | ff21fb59_nohash_1.wav
+1107.04s - 1108.04s | WAKE WORD | fc3ba625_nohash_2.wav
+1109.04s - 1110.04s | NOISE     | b5cf6ea8_nohash_6.wav
+1111.04s - 1112.04s | NOISE     | trap_seventy_023.wav
+1113.04s - 1114.04s | NOISE     | 2aca1e72_nohash_0one.wav
+1115.04s - 1116.04s | NOISE     | 9db2bfe9_nohash_0.wav
+1117.04s - 1117.69s | NOISE     | 848e7f6e_nohash_0forward.wav
+1118.69s - 1119.69s | NOISE     | trap_heaven_040.wav
+1120.69s - 1121.69s | NOISE     | trap_second_024n.wav
+1122.69s - 1123.69s | WAKE WORD | cd85758f_nohash_3.wav
+1124.69s - 1125.69s | WAKE WORD | 789e4ee7_nohash_0.wav
+1126.69s - 1127.69s | NOISE     | 1b459024_nohash_0one.wav
+1128.69s - 1129.69s | NOISE     | 2aca1e72_nohash_0learn.wav
+1130.69s - 1131.69s | NOISE     | trap_seventh_005.wav
+1132.69s - 1133.69s | NOISE     | trap_second_047.wav
+1134.69s - 1135.67s | WAKE WORD | 7fa5fa1f_nohash_0.wav
+1136.67s - 1137.65s | NOISE     | ced4e2a1_nohash_0.wav
+1138.65s - 1139.65s | NOISE     | trap_sever_014.wav
+1140.65s - 1141.65s | WAKE WORD | 1dce06e8_nohash_2.wav
+1142.65s - 1143.65s | NOISE     | trap_september_018.wav
+1144.65s - 1145.65s | NOISE     | 370844f7_nohash_0n.wav
+1146.65s - 1147.65s | NOISE     | trap_eleven_026.wav
+1148.65s - 1149.65s | NOISE     | 2c727642_nohash_0visual.wav
+1150.65s - 1151.65s | WAKE WORD | de3fe344_nohash_0.wav
+1152.65s - 1153.65s | WAKE WORD | 462e1919_nohash_2.wav
+1154.65s - 1155.33s | WAKE WORD | 2313e093_nohash_0.wav
+1156.33s - 1157.33s | NOISE     | 2e30f9a5_nohash_0nine.wav
+1158.33s - 1159.33s | WAKE WORD | cf8d91cf_nohash_1.wav
+1160.33s - 1161.33s | NOISE     | typing_trap_056.wav
+1162.33s - 1163.33s | WAKE WORD | 2927c601_nohash_0.wav
+1164.33s - 1165.33s | WAKE WORD | 6ace4fe1_nohash_0.wav
+1166.33s - 1167.33s | WAKE WORD | f953e1af_nohash_3.wav
+1168.33s - 1169.33s | WAKE WORD | 64df20d8_nohash_0.wav
+1170.33s - 1171.33s | NOISE     | trap_second_029n.wav
+1172.33s - 1173.33s | WAKE WORD | 8056e897_nohash_0.wav
+1174.33s - 1175.33s | NOISE     | trap_september_027.wav
+1176.33s - 1177.33s | WAKE WORD | d9aa8c90_nohash_2.wav
+1178.33s - 1179.33s | NOISE     | 72aa7259_nohash_2.wav
+1180.33s - 1181.23s | NOISE     | 4b3a7ad5_nohash_0forward.wav
+1182.23s - 1183.12s | WAKE WORD | 48463cbc_nohash_0.wav
+1184.12s - 1185.12s | WAKE WORD | 4c6944d6_nohash_2.wav
+1186.12s - 1187.12s | NOISE     | trap_even_009.wav
